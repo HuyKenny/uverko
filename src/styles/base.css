@@ -286,3 +286,14 @@ main { display: block; }
 .find-results a { font: 750 19px/1.25 var(--f-head); color: var(--ink); }
 .find-results p { margin: 6px 0 0; font-size: 15px; color: var(--ink-2); }
 .find-results mark { background: var(--sun); color: inherit; padding: 0 2px; border-radius: 3px; }
+/* mega panels span the header container (never run off-screen) */
+.hd-in { position: relative; }
+.nav-item:has(.nav-panel--mega) { position: static; }
+.nav-panel--mega, .nav-panel--mega.nav-panel--right { left: var(--pad); right: var(--pad); width: auto; top: calc(100% - 4px); }
+.nav-panel--mega .nav-group--cols ul { columns: 3; column-gap: 34px; }
+@media (min-width: 1240px) { .nav-panel--mega .nav-group--cols ul { columns: 4; } }
+.nav-group--cols li { break-inside: avoid; }
+@media (min-width: 1040px) {
+	.ft-col > summary { pointer-events: none; }
+	.ft-col > summary::after, .ft-col > summary::before { display: none !important; }
+}
