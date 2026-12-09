@@ -1,11 +1,9 @@
 ---
-// Every WordPress URL except the homepage: articles, pages, reviews, situation archives,
-// insurers, accounts, categories. Content is the WordPress-rendered HTML (1:1), the frame is new.
-import Base from '../layouts/Base.astro';
-import Hero from '../components/Hero.astro';
-import { pages, section, type Page } from '../lib/site';
-import { providerBySlug, rpsnText, czk, dateCz, rel, logoFor } from '../lib/providers';
-import { existsSync } from 'node:fs';
+// Every WordPress URL except the homepage, 1:1 as WordPress rendered it (src/data/wp/), head meta
+// from what Google knows (src/data/pages/).
+import Wp from '../layouts/Wp.astro';
+import { pages, type Page } from '../lib/site';
+import { wpShell } from '../lib/wp';
 
 export function getStaticPaths() {
 	return pages
@@ -13,66 +11,5 @@ export function getStaticPaths() {
 		.map((p) => ({ params: { path: p.path.replace(/^\/|\/$/g, '') }, props: { page: p } }));
 }
 const { page } = Astro.props as { page: Page };
-const kind = page.kind;
-const isReview = kind === 'casino';
-const isArchive = kind === 'casino-category';
-const isPost = kind === 'post' && page.path !== '/novinky/';
-const legal = /^\/(zasady-cookies|zasady-ochrany-osobnich-udaju|vseobecne-obchodni-podminky)\/$/.test(page.path);
-
-// Review verdict card from provider data (falls back to what WordPress printed)
-const slug = page.path.split('/')[2];
-const prov = isReview ? providerBySlug.get(slug) : undefined;
-const ended = isReview && /neposkytuje|nepůjčuje/.test(page.verdict_html || '');
-const provLogo = prov && existsSync(`public${logoFor(prov)}`) ? logoFor(prov) : prov ? rel(prov.logo) : '';
-const verdictName = prov?.name || (page.hero.h1 || '').replace(/\s+půjčka$/i, '');
-
-const tone = isArchive ? 'paper' : isPost || legal ? 'plain' : 'cream';
-const body = page.body_html;
-const side = !legal && page.sidebar_html;
 ---
-<Base page={page} active={section(page)}>
-	<Hero hero={page.hero} tone={tone} />
-
-	{page.featured && (
-		<div class="wrap narrow post-cover">
-			<img src={page.featured.src} srcset={page.featured.srcset} sizes="(min-width: 820px) 760px, 100vw" width={page.featured.width} height={page.featured.height} alt={page.featured.alt || ''} fetchpriority="high" />
-		</div>
-	)}
-
-	<div class:list={['page', `page--${kind}`]}>
-		<div class="wrap">
-			{isReview ? (
-				<div class="page-grid page-grid--review">
-					<aside class="review-side" data-pagefind-ignore aria-label={`Parametry ${verdictName}`}>
-						{prov && !ended ? (
-							<div class="verdict" data-verdikt>
-								<div class="verdict-head">
-									<img src={provLogo} alt={prov.name} width="130" height="52" />
-									{prov.rating && <div class="verdict-score"><b>{String(prov.rating.toFixed(1)).replace('.', ',')}</b>/ 5 naše hodnocení</div>}
-								</div>
-								<div class="verdict-nums">
-									<div><span>RPSN</span><b>{rpsnText(prov)}</b></div>
-									<div><span>Až</span><b>{czk(prov.maxA)}</b></div>
-									<div><span>Splatnost</span><b>{prov.term}</b></div>
-								</div>
-								<p>{prov.overeno ? `Parametry ověřeny u poskytovatele ${dateCz(prov.overeno)}.` : 'Parametry právě ověřujeme u poskytovatele.'}</p>
-								<a class="uverko-btn-green" href={rel(prov.url)} target="_blank" rel="sponsored nofollow noopener" data-misto="recenze-karta" data-pozice="1">Přejít na {prov.name}<svg class="uv-i" aria-hidden="true"><use href="#uv-sipka-vpravo"></use></svg></a>
-								<p>Nezávazně, žádost vyřizujete na webu poskytovatele.</p>
-							</div>
-						) : (
-							<div class="verdict verdict-raw" set:html={page.verdict_html} />
-						)}
-					</aside>
-					<div class="prose review-body" set:html={body} />
-				</div>
-			) : side ? (
-				<div class="page-grid page-grid--side">
-					<div class:list={['prose', { 'prose--post': isPost }]} set:html={body} />
-					<aside class="side" data-pagefind-ignore set:html={page.sidebar_html} />
-				</div>
-			) : (
-				<div class:list={['prose', { narrow: legal }]} set:html={body} />
-			)}
-		</div>
-	</div>
-</Base>
+<Wp page={page} shell={wpShell(page.path)} />

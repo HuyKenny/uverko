@@ -1,0 +1,39 @@
+---
+// One WordPress page, 1:1. The head meta (title, description, robots, canonical, social, JSON-LD) is
+// what Google knows (seed/live-meta.json via src/data/pages); everything else is the live theme output.
+import { SITE, type Page } from '../lib/site';
+import { wpHeader, type WpShell } from '../lib/wp';
+
+interface Props {
+	page: Page;
+	shell: WpShell;
+	main?: string; // replaces the WordPress <main> (search page)
+	bodyClass?: string;
+}
+const { page, shell, main, bodyClass } = Astro.props;
+const canonical = page.canonical ? (page.canonical.startsWith('http') ? page.canonical : SITE + page.canonical) : '';
+const ld = (page.ld || []).map((j) => JSON.stringify(j).replace(/</g, '\\u003c'));
+const social = page.social || [];
+// Pagefind indexes only what Google may index
+const indexable = !/noindex/i.test(page.robots || '');
+const mainHtml = (main ?? shell.main).replace(/^<main\b/, indexable ? '<main data-pagefind-body' : '<main');
+const body = wpHeader + mainHtml + shell.tail;
+---
+<!doctype html>
+<html lang="cs" prefix="og: https://ogp.me/ns#">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+	<title>{page.title}</title>
+	{page.description && <meta name="description" content={page.description} />}
+	{page.robots && <meta name="robots" content={page.robots} />}
+	{canonical && <link rel="canonical" href={canonical} />}
+	{social.map(([attr, key, content]) => attr === 'property' ? <meta property={key} content={content} /> : <meta name={key} content={content} />)}
+	<link rel="alternate" type="application/rss+xml" title="Úvěrko » RSS zdroj" href="/feed.xml" />
+	{ld.map((j) => <script type="application/ld+json" set:html={j} />)}
+	<Fragment set:html={shell.head_assets} />
+</head>
+<body class={bodyClass ?? shell.body_class}>
+	<Fragment set:html={body} />
+</body>
+</html>

@@ -84,11 +84,15 @@ https://:project.pages.dev/*
   X-Robots-Tag: noindex, nofollow
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex, nofollow
-/fonts/*
-  Cache-Control: public, max-age=31536000, immutable
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
-/img/*
+/wp-content/cache/*
+  Cache-Control: public, max-age=31536000, immutable
+/wp-content/themes/*
+  Cache-Control: public, max-age=2592000
+/wp-content/plugins/*
+  Cache-Control: public, max-age=604800
+/wp-includes/*
   Cache-Control: public, max-age=2592000
 /wp-content/uploads/*
   Cache-Control: public, max-age=2592000

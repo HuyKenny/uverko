@@ -1,29 +1,26 @@
 ---
-import Base from '../layouts/Base.astro';
+// Search: WordPress searched with /?s=…; the static site answers the same form here via Pagefind.
+// Frame and styles are the WordPress ones (404 shell), only <main> is new.
+import Wp from '../layouts/Wp.astro';
+import { wpShell } from '../lib/wp';
 const page = {
 	path: '/hledat/', kind: 'page', title: 'Hledat | Úvěrko', description: 'Vyhledávání v článcích, recenzích a kalkulačkách Úvěrka.',
 	robots: 'noindex, follow', canonical: '/hledat/', ld: [], hero: {}, body_html: '',
 } as any;
+const shell = wpShell('/_404/');
+const main = `<main id="obsah"><section class="v4-sekce v4-sekce--krem"><div class="v4-obal uv-hledani">
+<h1>Hledat na Úvěrku</h1>
+<form role="search" method="get" action="/hledat/" data-find class="uv-hledani-form">
+<label class="v4-sr" for="find-q">Hledaný výraz</label>
+<input id="find-q" type="search" name="s" placeholder="Hledat půjčku, poskytovatele, pojem…" autocomplete="off">
+<button class="v4-btn" type="submit">Hledat</button>
+</form>
+<p class="uv-hledani-stav" data-find-status aria-live="polite"></p>
+<ol class="uv-hledani-vysledky" data-find-results></ol>
+</div></section>
+<style>.uv-hledani{max-width:760px}.uv-hledani-form{display:flex;gap:10px;margin:16px 0 8px}.uv-hledani-form input{flex:1;min-width:0;padding:12px 14px;border:1px solid var(--line,#ddd);border-radius:12px;font:inherit}
+.uv-hledani-stav{color:var(--muted,#666)}.uv-hledani-vysledky{list-style:none;padding:0;margin:16px 0 0}.uv-hledani-vysledky li{padding:14px 0;border-top:1px solid var(--line,#e5e5e5)}
+.uv-hledani-vysledky a{font-weight:700;font-size:1.1em}.uv-hledani-vysledky p{margin:4px 0 0;color:var(--muted,#555)}</style>
+<script src="/js/hledat.js" defer></script></main>`;
 ---
-<Base page={page}>
-	<section class="hero hero--plain">
-		<div class="wrap hero-in">
-			<div class="hero-text">
-				<span class="hero-kicker">Hledání</span>
-				<h1>Co hledáte?</h1>
-				<form class="find" action="/hledat/" method="get" role="search" data-find>
-					<label class="sr" for="find-q">Hledaný výraz</label>
-					<input id="find-q" name="q" type="search" placeholder="Např. půjčka na OP, RPSN, Zonky…" autocomplete="off" />
-					<button class="btn" type="submit">Hledat</button>
-				</form>
-			</div>
-		</div>
-	</section>
-	<div class="page">
-		<div class="wrap narrow">
-			<p class="find-status" data-find-status aria-live="polite"></p>
-			<ol class="find-results" data-find-results></ol>
-		</div>
-	</div>
-	<script is:inline src="/js/hledat.js" defer></script>
-</Base>
+<Wp page={page} shell={shell} main={main} bodyClass={shell.body_class.replace('error404', 'search')} />

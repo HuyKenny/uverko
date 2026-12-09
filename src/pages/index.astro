@@ -1,39 +1,8 @@
 ---
-// Homepage: průvodce (3 questions) first — 84 % of visits are on a phone. Below it the WordPress
-// homepage sections word for word (situations, comparison, how we verify, FAQ, SEO text).
-import Base from '../layouts/Base.astro';
+// Homepage, 1:1 as WordPress rendered it.
+import Wp from '../layouts/Wp.astro';
 import { byPath } from '../lib/site';
-import { providers } from '../lib/providers';
+import { wpShell } from '../lib/wp';
 const page = byPath.get('/')!;
-const h = page.hero;
-const count = providers.length;
-const verified = providers.filter((p) => p.rpsn !== null && p.overeno).length;
-// Situation tiles: the old 3D renders give way to one calm line icon each (text and links unchanged).
-const ICON: Record<string, string> = {
-	'nebankovni-pujcky': 'penezenka', 'pujcky-bez-dolozeni-prijmu': 'doklad', 'pujcky-na-op': 'uzivatel', 'pujcky-pro-dluzniky': 'vahy',
-	'pujcky-bez-registru': 'stit', 'pujcka-po-insolvenci': 'graf', 'pujcky-ihned': 'blesk', 'pujcky-v-exekuci': 'kladivko',
-};
-const body = page.body_html.replace(
-	/(<a data-situace="([^"]+)"[^>]*>)<img[^>]*src="\/img\/v5\/[^"]+"[^>]*\/?>/g,
-	(_m, a, slug) => `${a}<svg class="sit-ic" aria-hidden="true"><use href="#uv-${ICON[slug] || 'penize'}"></use></svg>`,
-);
 ---
-<Base page={page}>
-	<section class="home-hero">
-		<div class="wrap home-hero-in">
-			<div class="home-hero-text">
-				<span class="hero-kicker">{h.kicker}</span>
-				<h1 set:html={h.h1_html} />
-				<div class="hero-perex" set:html={h.perex_html} />
-				<ul class="home-trust">
-					<li><svg class="uv-i" aria-hidden="true"><use href="#uv-fajfka-kolecko"></use></svg>{count} poskytovatelů</li>
-					<li><svg class="uv-i" aria-hidden="true"><use href="#uv-stit"></use></svg>RPSN ověřené u zdroje ({verified}×)</li>
-					<li><svg class="uv-i" aria-hidden="true"><use href="#uv-penize"></use></svg>Zdarma a nezávazně</li>
-				</ul>
-				<img class="home-mascot" src="/img/jezek/ahoj.svg" alt="" width="190" height="190" />
-			</div>
-			<div class="home-hero-tool" set:html={h.extra_html} />
-		</div>
-	</section>
-	<div class="home-body page--home" set:html={body} />
-</Base>
+<Wp page={page} shell={wpShell('/')} />
