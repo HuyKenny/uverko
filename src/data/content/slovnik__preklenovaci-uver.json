@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-10",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"jak-funguje-preklenovaci-uver\">Jak funguje překlenovací úvěr</h2><p>Pod stejným názvem se skrývají dvě věci, proto se vyplatí vědět, o kterou jde:</p><ul><li><strong>Překlenovací úvěr ze stavebního spoření.</strong> Stavební spořitelna vám půjčí celou cílovou částku hned, i když jste ještě nesplnili podmínky pro řádný úvěr ze stavebního spoření (naspořenou část cílové částky, minimální dobu spoření, hodnoticí číslo). Dokud podmínky nesplníte, platíte z půjčených peněz jen úroky a zároveň dál spoříte. Pak se překlenovací úvěr splatí naspořenými penězi a řádným úvěrem ze stavebního spoření, který už splácíte běžně.</li><li><strong>Překlenovací úvěr při koupi bydlení.</strong> Banka zaplatí nový byt nebo dům dřív, než prodáte ten starý. Úvěr se pak splatí z peněz za prodej, proto je krátký a obvykle zajištěný nemovitostí.</li></ul><h2 id=\"na-co-preklenovaci-uver-pouzit\">Na co se překlenovací úvěr ze stavebního spoření hodí</h2><p>Úvěr ze stavebního spoření, včetně překlenovacího, musí jít na bytové potřeby: koupi bytu nebo domu, výstavbu, rekonstrukci, ale třeba i výměnu kotle, topení nebo oken. Proto po vás spořitelna bude chtít doklady o použití peněz (faktury, smlouvy).</p><h2 id=\"kolik-stoji-preklenovaci-uver\">Kolik stojí a na co si dát pozor</h2><ul><li><strong>Platíte dvakrát měsíčně:</strong> úroky z celé půjčené částky a k tomu vklad na stavební spoření. Měsíční zátěž proto bývá vyšší, než by odpovídalo běžné splátce.</li><li><strong>Úrok bývá vyšší</strong> než u řádného úvěru ze stavebního spoření a často i než u hypotéky. Porovnávejte RPSN, ne jen úrokovou sazbu.</li><li><strong>Poplatky za spoření běží dál:</strong> vedení účtu stavebního spoření platíte po celou dobu.</li><li><strong>Celková doba:</strong> překlenovací fáze trvá, dokud nenaspoříte požadovaný podíl. Ptejte se, kolik let to při vašich vkladech vyjde a kolik zaplatíte celkem.</li></ul><h2 id=\"refinancovani-preklenovaciho-uveru\">Refinancování překlenovacího úvěru</h2><p>Pokud vás překlenovací úvěr vychází draho, dá se refinancovat, typicky hypotékou. U úvěru na bydlení zákon o spotřebitelském úvěru omezuje, co si věřitel může při předčasném splacení účtovat: jen účelně vynaložené náklady, které skutečně vznikly. Před rozhodnutím si nechte od spořitelny vyčíslit zůstatek a náklady předčasného splacení a porovnejte je s nabídkou nové banky. Jak refinancování probíhá krok za krokem, popisuje průvodce <a href=\"/jak-probiha-refinancovani-hypoteky/\">refinancováním hypotéky</a>; o stavebním spoření jako takovém více v článku <a href=\"/stavebni-sporeni/\">stavební spoření</a>.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jak dlouho trvá překlenovací úvěr?",
+   "a": "Dokud nesplníte podmínky pro řádný úvěr ze stavebního spoření, hlavně naspořenou část cílové částky. Podle výše vkladů to bývá několik let, přesnou dobu ukáže nabídka spořitelny."
+  },
+  {
+   "q": "Dá se překlenovací úvěr použít na výměnu topení?",
+   "a": "Ano. Výměna kotle nebo topení je bytová potřeba, na kterou úvěr ze stavebního spoření včetně překlenovacího jde. Spořitelna bude chtít doložit, za co peníze utratíte."
+  }
+ ]
+}

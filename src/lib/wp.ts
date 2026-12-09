@@ -1,7 +1,13 @@
 // The WordPress page shell, 1:1: head assets, <body> class, header, <main> and footer exactly as the live
 // site rendered them (scripts/extract-wp.py → src/data/wp/). Read from disk at build time — 18 MB of HTML
 // has no business in a JS chunk.
-import { readFileSync } from 'node:fs';
+//
+// New content since the migration lives apart from the snapshot, in src/data/content/<same name>.json:
+//   { "modified": "2026-12-10", "insert": [{ "before" | "after": "<exact HTML anchor>", "html": "…" }],
+//     "faq": [{ "q": "…", "a": "…" }] }
+// Anchors must occur exactly once (the build fails otherwise); FAQ items go to the visible accordion and to
+// the page's inline FAQPage JSON-LD.
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 export interface WpShell {
@@ -10,14 +16,66 @@ export interface WpShell {
 	head_assets: string;
 	main: string;
 	tail: string;
+	modified?: string; // ISO date of the last content change made here (not on WordPress)
+}
+
+interface Content {
+	modified?: string;
+	insert?: { before?: string; after?: string; html: string }[];
+	faq?: { q: string; a: string }[];
 }
 
 const DIR = join(process.cwd(), 'src/data/wp');
+const CONTENT = join(process.cwd(), 'src/data/content');
 const read = (name: string) => JSON.parse(readFileSync(join(DIR, name), 'utf-8'));
 
 export const wpHeader: string = read('_header.json').html;
 
+const once = (hay: string, needle: string, where: string) => {
+	const i = hay.indexOf(needle);
+	if (i < 0 || hay.indexOf(needle, i + 1) >= 0) throw new Error(`content anchor not found exactly once in ${where}: ${needle.slice(0, 80)}`);
+	return i;
+};
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const plain = (s: string) =>
+	s.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&').trim();
+
+function applyContent(main: string, c: Content, where: string): string {
+	for (const ins of c.insert || []) {
+		const anchor = ins.before ?? ins.after!;
+		const i = once(main, anchor, where);
+		const at = ins.before !== undefined ? i : i + anchor.length;
+		main = main.slice(0, at) + ins.html + main.slice(at);
+	}
+	if (c.faq?.length) {
+		const box = '<div class="uverko-faq">';
+		const i = once(main, box, where);
+		const end = main.indexOf('</div></div>', i);
+		const items = c.faq.map((f) => `<details class="uverko-faq-item"><summary>${esc(f.q)}</summary><p>${f.a}</p></details>`).join('');
+		main = main.slice(0, end) + items + main.slice(end);
+		const m = /<script type="application\/ld\+json">(\{"@context": "https:\/\/schema\.org", "@type": "FAQPage"[\s\S]*?)<\/script>/.exec(main);
+		if (!m) throw new Error(`no inline FAQPage JSON-LD in ${where}`);
+		const ld = JSON.parse(m[1]);
+		for (const f of c.faq) ld.mainEntity.push({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } });
+		main = main.slice(0, m.index) + `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` + main.slice(m.index + m[0].length);
+	}
+	if (c.modified) {
+		// the visible "Aktualizováno" line of articles follows the real change date
+		const [y, mo, d] = c.modified.split('-').map(Number);
+		main = main.replace(/Aktualizováno <time datetime="[^"]*">[^<]*<\/time>/, `Aktualizováno <time datetime="${c.modified}T09:00:00+01:00">${d}. ${mo}. ${y}</time>`);
+	}
+	return main;
+}
+
 export function wpShell(path: string): WpShell {
 	const name = (path.replace(/^\/|\/$/g, '').replace(/\//g, '__') || 'index') + '.json';
-	return read(name);
+	const shell: WpShell = read(name);
+	const cf = join(CONTENT, name);
+	if (existsSync(cf)) {
+		const c: Content = JSON.parse(readFileSync(cf, 'utf-8'));
+		shell.main = applyContent(shell.main, c, name);
+		shell.modified = c.modified;
+	}
+	return shell;
 }

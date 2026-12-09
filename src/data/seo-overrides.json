@@ -1,17 +1,80 @@
 {
 	"_comment": "Deliberate SEO changes against the WordPress snapshot (check-dist expects these). Paging titles are added in src/lib/seo.mjs.",
-	"/vyse-pujcky/20-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/25-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/30-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/40-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/60-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/80-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/130-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/250-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/800-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/1-200-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/1-500-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/2-500-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/5-000-000-kc/": { "robots": "noindex, follow" },
-	"/vyse-pujcky/50-000-000-kc/": { "robots": "noindex, follow" }
+	"/vyse-pujcky/20-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/25-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/30-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/40-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/60-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/80-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/130-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/250-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/800-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/1-200-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/1-500-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/2-500-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/5-000-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/vyse-pujcky/50-000-000-kc/": {
+		"robots": "noindex, follow"
+	},
+	"/slovnik/zastavni-pravo-k-nemovitosti/": {
+		"title": "Zástavní právo k nemovitosti a půjčka se zástavou | Úvěrko",
+		"description": "Půjčka se zástavou nemovitosti a zástavní právo: jak vzniká zápisem do katastru, kdo smí se zástavou půjčovat, dozástava, poplatky a výmaz po splacení."
+	},
+	"/slovnik/preklenovaci-uver/": {
+		"title": "Překlenovací úvěr: co to je a jak funguje | Úvěrko",
+		"description": "Překlenovací úvěr ze stavebního spoření i při koupi bydlení: jak funguje, kolik stojí, na co ho použít (i výměna topení) a jak ho refinancovat."
+	},
+	"/slovnik/hypotecni-uver/": {
+		"description": "Hypoteční úvěr: jak funguje zástava, kolik banka půjčí (80 % / 90 % do 36 let), fixace a příklad splátky. Rozdíl oproti americké hypotéce."
+	},
+	"/slovnik/podpojisteni/": {
+		"description": "Podpojištění: jak pojišťovna krátí plnění (příklad 70 % z 1 mil. Kč), proč vzniká a jak se mu vyhnout indexací a správnou pojistnou částkou."
+	},
+	"/pujcka-30000-kc/": {
+		"title": "Půjčka 30 000 Kč i bez doložení příjmů: kdo půjčí | Úvěrko",
+		"description": "Půjčka 30 000 Kč podle ověřeného RPSN: splátky, kolik vrátíte celkem, půjčka bez doložení příjmů i nebankovní nabídky a na co si dát pozor."
+	},
+	"/pujcka-20000-kc/": {
+		"title": "Půjčka 20 000 Kč: nebankovní i od banky, srovnání | Úvěrko",
+		"description": "Půjčka 20 000 Kč podle ověřeného RPSN: splátky, kolik vrátíte celkem, nebankovní půjčka 20 000 Kč bez doložení příjmů a jak ověřit poskytovatele."
+	},
+	"/pujcka-10000-kc/": {
+		"title": "Půjčka 10 000 Kč: kde si půjčit a za kolik | Úvěrko",
+		"description": "Kde si půjčit 10 000 Kč: poskytovatelé podle ověřeného RPSN, splátky, kolik vrátíte celkem, půjčka bez doložení příjmů i nebankovní nabídky."
+	},
+	"/co-je-akontace-2026/": {
+		"title": "Akontace: co to je a co znamená u leasingu a auta | Úvěrko"
+	},
+	"/pojistovna/klik-cz/": {
+		"title": "Klik.cz recenze 2026: zkušenosti i cestovní pojištění | Úvěrko"
+	},
+	"/eet/pokladna-a-terminal/": {
+		"title": "EET pokladny pro EET 2.0: MOJE eet zdarma, nebo systém?"
+	}
 }

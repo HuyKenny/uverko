@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-10",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"kolik-stoji-pujcka-20000-kc-celkem\">Kolik stojí půjčka 20 000 Kč celkem</h2><p>Splátka je jen polovina příběhu. Rozhoduje, kolik za celou dobu vrátíte. U 20 000 Kč na dva roky je rozdíl mezi nejlevnější a nejdražší nabídkou z tabulky výše zhruba <strong>862 Kč</strong>, a to jde pořád o banky a velké poskytovatele s RPSN pod 20 %.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Poskytovatel (RPSN)</th><th>12 měsíců</th><th>24 měsíců</th><th>36 měsíců</th></tr></thead><tbody><tr><td><a href=\"/pujcky/moneta-pujcka/\">MONETA</a> (4,99 %)</td><td>20 545 Kč<br><small>navíc 545 Kč</small></td><td>21 056 Kč<br><small>navíc 1 056 Kč</small></td><td>21 576 Kč<br><small>navíc 1 576 Kč</small></td></tr><tr><td><a href=\"/pujcky/razdva-pujcka/\">Razdva půjčka</a> (7,43 %)</td><td>20 814 Kč<br><small>navíc 814 Kč</small></td><td>21 585 Kč<br><small>navíc 1 585 Kč</small></td><td>22 373 Kč<br><small>navíc 2 373 Kč</small></td></tr><tr><td><a href=\"/pujcky/csob-pujcka/\">ČSOB</a> (8,95 %)</td><td>20 983 Kč<br><small>navíc 983 Kč</small></td><td>21 918 Kč<br><small>navíc 1 918 Kč</small></td><td>22 879 Kč<br><small>navíc 2 879 Kč</small></td></tr></tbody></table></div><p class=\"uverko-sub\">Celkem vrátíte = orientační splátka × počet měsíců, stejný výpočet jako v tabulce poskytovatelů. Bez poplatků za pojištění a dalších služeb, skutečnou částku ukáže smlouva.</p><h2 id=\"pujcka-20000-kc-bez-dolozeni-prijmu\">Půjčka 20 000 Kč bez doložení příjmů</h2><p>„Bez doložení příjmů“ neznamená, že se poskytovatel na příjem neptá. Každý věřitel musí podle zákona o spotřebitelském úvěru (257/2016 Sb.) před podpisem posoudit, jestli půjčku zvládnete splácet. Místo potvrzení od zaměstnavatele ale příjem ověří jinak: z výpisu z účtu, přes bankovní identitu nebo nahlédnutím do registrů dlužníků. Na 20 tisíc to u většiny online poskytovatelů stačí.</p><p>Přehled poskytovatelů, kteří papírové potvrzení nechtějí, najdete v srovnání <a href=\"/uvery/pujcky-bez-dolozeni-prijmu/\">půjčky bez doložení příjmu</a>. Pokud máte jen občanku a účet, podívejte se na <a href=\"/uvery/pujcky-na-op/\">půjčky na OP</a>.</p><h2 id=\"nebankovni-pujcka-20000-kc\">Nebankovní půjčka 20 000 Kč</h2><p>Nebankovní společnosti schvalují častěji i lidem, které banka odmítne, za cenu vyššího RPSN. Než podepíšete, ověřte tři věci:</p><ul><li><strong>licenci ČNB:</strong> poskytovatel spotřebitelských úvěrů musí být v seznamu regulovaných subjektů ČNB, bez licence půjčovat nesmí,</li><li><strong>RPSN a celkovou částku k zaplacení</strong> ve formuláři se standardními informacemi o spotřebitelském úvěru, který vám musí dát před podpisem,</li><li><strong>poplatky předem:</strong> serióznímu poskytovateli nic neplatíte dřív, než dostanete peníze.</li></ul><p>Srovnání podle ověřeného RPSN je v přehledu <a href=\"/uvery/nebankovni-pujcky/\">nebankovní půjčky</a>. Potřebujete peníze ještě dnes? <a href=\"/uvery/pujcky-ihned/\">Půjčky ihned</a> ukazují, kdo posílá peníze okamžitou platbou.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Dostanu půjčku 20 000 Kč bez doložení příjmů?",
+   "a": "Ano, většina online poskytovatelů nechce potvrzení od zaměstnavatele. Příjem si ale ověří jinak, třeba z výpisu z účtu nebo přes bankovní identitu, protože schopnost splácet posoudit musí."
+  },
+  {
+   "q": "Kolik zaplatím za půjčku 20 000 Kč celkem?",
+   "a": "U nejlevnější nabídky z přehledu (MONETA, RPSN 4,99 %) vrátíte za 24 měsíců orientačně 21 056 Kč, u ČSOB (RPSN 8,95 %) 21 918 Kč."
+  }
+ ]
+}

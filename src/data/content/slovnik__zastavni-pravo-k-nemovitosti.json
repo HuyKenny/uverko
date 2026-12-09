@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-10",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"pujcka-se-zastavou-nemovitosti\">Půjčka se zástavou nemovitosti</h2><p>Zástavní právo nevzniká jen u hypotéky. Nemovitostí se dá zajistit i neúčelová půjčka, typicky <a href=\"/americka-hypoteka/\">americká hypotéka</a>. Zástava věřiteli snižuje riziko, takže půjčí víc peněz, na delší dobu a za nižší RPSN než u nezajištěné půjčky. Cenou je to, že při nesplácení ručíte střechou nad hlavou.</p><p>Úvěr zajištěný nemovitostí je podle zákona o spotřebitelském úvěru úvěrem na bydlení. Smí ho poskytovat jen banka nebo nebankovní poskytovatel s licencí ČNB právě pro tento druh úvěru. Ověřte si to v seznamu regulovaných subjektů ČNB, než cokoliv podepíšete.</p><h2 id=\"rizika-pujcky-se-zastavou\">Na co si dát u půjčky se zástavou pozor</h2><ul><li><strong>„Půjčíme každému, stačí nemovitost.“</strong> Seriózní věřitel posuzuje hlavně to, jestli zvládnete splácet. Kdo se dívá jen na hodnotu domu, počítá s tím, že ho získá.</li><li><strong>Rozhodčí doložka</strong> do smlouvy o spotřebitelském úvěru nepatří, zákon ji nedovoluje.</li><li><strong>Výše dluhu vůči hodnotě nemovitosti:</strong> čím víc si půjčíte, tím větší riziko, že po prodeji nemovitosti zbude dluh.</li><li><strong>Zastavujete cizí nemovitost?</strong> Pokud ručí třeba rodiče svým bytem, jsou <a href=\"/slovnik/zastavce/\">zástavci</a> a při nesplácení přijdou o nemovitost oni.</li></ul><h2 id=\"dozastava-nemovitosti\">Dozástava nemovitosti</h2><p>Když hodnota kupované nemovitosti na zajištění nestačí (banka chce víc, než by jí kupovaná nemovitost pokryla), nabídnete do zástavy další nemovitost, například byt nebo chatu rodičů. Tomu se říká dozástava. Banka zapíše zástavní právo i k této nemovitosti a po splacení části úvěru můžete požádat o její uvolnění.</p><h2 id=\"kolik-stoji-zastava\">Kolik zástava stojí</h2><ul><li><strong>odhad nemovitosti</strong>, který si objedná banka (některé banky ho při hypotéce nabízejí zdarma),</li><li><strong>správní poplatek za návrh na vklad</strong> zástavního práva do katastru nemovitostí (2 000 Kč),</li><li><strong>výmaz po splacení</strong> se do katastru podává také návrhem, banka k němu vydá potvrzení o zániku zástavního práva.</li></ul></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Co je dozástava nemovitosti?",
+   "a": "Zastavení další nemovitosti, když hodnota té kupované na zajištění úvěru nestačí. Často jde o nemovitost rodičů, kteří se tím stávají zástavci."
+  },
+  {
+   "q": "Kdo smí půjčovat se zástavou nemovitosti?",
+   "a": "Jen banka nebo nebankovní poskytovatel s licencí ČNB pro úvěry na bydlení. Úvěr zajištěný nemovitostí je podle zákona o spotřebitelském úvěru úvěrem na bydlení."
+  }
+ ]
+}

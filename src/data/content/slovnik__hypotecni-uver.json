@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-10",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"jak-funguje-hypotecni-uver\">Jak hypoteční úvěr funguje v praxi</h2><ul><li><strong>Zajištění:</strong> do katastru se zapíše zástavní právo banky k nemovitosti (kupované, nebo i jiné, třeba rodičů). Více v hesle <a href=\"/slovnik/zastavni-pravo-k-nemovitosti/\">zástavní právo k nemovitosti</a>.</li><li><strong>Kolik banka půjčí:</strong> podle doporučení ČNB obvykle nejvýš 80 % hodnoty nemovitosti, žadatelům do 36 let až 90 %. Zbytek ceny a poplatky platíte z vlastních peněz.</li><li><strong>Splatnost:</strong> zpravidla až 30 let. Delší splatnost snižuje splátku, ale zvyšuje celkově zaplacené úroky.</li><li><strong>Fixace:</strong> úroková sazba je pevná na dobu fixace (typicky 1 až 10 let). Na jejím konci banka nabídne novou sazbu a vy můžete bez sankce přejít jinam. Viz <a href=\"/slovnik/fixacni-obdobi-hypoteky/\">fixační období</a> a <a href=\"/slovnik/refixace-hypoteky/\">refixace</a>.</li></ul><h2 id=\"hypotecni-uver-priklad\">Příklad: kolik budete splácet</h2><p>Byt za 4 000 000 Kč, vlastní zdroje 800 000 Kč (20 %), hypoteční úvěr 3 200 000 Kč. Při úrokové sazbě 4,9 % (ilustrativně) vychází splátka na 30 let zhruba <strong>16 983 Kč</strong> měsíčně a za celou dobu zaplatíte na úrocích asi 2 913 972 Kč. Na 25 let je splátka asi 18 521 Kč, ale na úrocích ušetříte přibližně 557 697 Kč.</p><p>Vlastní splátku si spočítejte v <a href=\"/hypotecni-kalkulacka/\">hypoteční kalkulačce</a>. K vlastním zdrojům připočtěte odhad nemovitosti a správní poplatek za vklad zástavního práva do katastru.</p><h2 id=\"hypotecni-uver-hypoteka-americka-hypoteka\">Hypoteční úvěr, hypotéka, americká hypotéka</h2><p>„Hypotéka“ je jen hovorové označení hypotečního úvěru, jde o totéž. Jiná věc je <a href=\"/americka-hypoteka/\">americká hypotéka</a>: také je zajištěná nemovitostí, ale peníze můžete použít na cokoliv, takže bývá dražší. Kdo hypotéku nedostane v bance, narazí na <a href=\"/nebankovni-hypoteka/\">nebankovní hypotéky</a>, u kterých je potřeba hlídat RPSN a licenci ČNB. Aktuální nabídky bank porovnává přehled <a href=\"/hypoteky/\">hypoték</a>.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jaký je rozdíl mezi hypotékou a hypotečním úvěrem?",
+   "a": "Žádný. Hypotéka je hovorové označení hypotečního úvěru, tedy úvěru zajištěného zástavním právem k nemovitosti."
+  },
+  {
+   "q": "Kolik procent ceny nemovitosti banka na hypotéku půjčí?",
+   "a": "Podle doporučení ČNB obvykle nejvýš 80 % hodnoty nemovitosti, žadatelům do 36 let až 90 %. Zbytek musíte mít z vlastních zdrojů."
+  }
+ ]
+}

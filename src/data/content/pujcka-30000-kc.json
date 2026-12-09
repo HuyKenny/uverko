@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-10",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"kolik-stoji-pujcka-30000-kc-celkem\">Kolik stojí půjčka 30 000 Kč celkem</h2><p>Splátka je jen polovina příběhu. Rozhoduje, kolik za celou dobu vrátíte. U 30 000 Kč na dva roky je rozdíl mezi nejlevnější a nejdražší nabídkou z tabulky výše zhruba <strong>1 223 Kč</strong>, a to jde pořád o banky a velké poskytovatele s RPSN pod 20 %.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Poskytovatel (RPSN)</th><th>12 měsíců</th><th>24 měsíců</th><th>36 měsíců</th></tr></thead><tbody><tr><td><a href=\"/pujcky/moneta-pujcka/\">MONETA</a> (4,99 %)</td><td>30 817 Kč<br><small>navíc 817 Kč</small></td><td>31 584 Kč<br><small>navíc 1 584 Kč</small></td><td>32 364 Kč<br><small>navíc 2 364 Kč</small></td></tr><tr><td><a href=\"/pujcky/ceska-sporitelna/\">Česká spořitelna</a> (7,33 %)</td><td>31 204 Kč<br><small>navíc 1 204 Kč</small></td><td>32 344 Kč<br><small>navíc 2 344 Kč</small></td><td>33 510 Kč<br><small>navíc 3 510 Kč</small></td></tr><tr><td><a href=\"/pujcky/air-bank-pujcka/\">Air Bank</a> (8,74 %)</td><td>31 439 Kč<br><small>navíc 1 439 Kč</small></td><td>32 807 Kč<br><small>navíc 2 807 Kč</small></td><td>34 213 Kč<br><small>navíc 4 213 Kč</small></td></tr></tbody></table></div><p class=\"uverko-sub\">Celkem vrátíte = orientační splátka × počet měsíců, stejný výpočet jako v tabulce poskytovatelů. Bez poplatků za pojištění a dalších služeb, skutečnou částku ukáže smlouva.</p><h2 id=\"pujcka-30000-kc-bez-dolozeni-prijmu\">Půjčka 30 000 Kč bez doložení příjmů</h2><p>„Bez doložení příjmů“ neznamená, že se poskytovatel na příjem neptá. Každý věřitel musí podle zákona o spotřebitelském úvěru (257/2016 Sb.) před podpisem posoudit, jestli půjčku zvládnete splácet. Místo potvrzení od zaměstnavatele ale příjem ověří jinak: z výpisu z účtu, přes bankovní identitu nebo nahlédnutím do registrů dlužníků. Na 30 tisíc to u většiny online poskytovatelů stačí.</p><p>Přehled poskytovatelů, kteří papírové potvrzení nechtějí, najdete v srovnání <a href=\"/uvery/pujcky-bez-dolozeni-prijmu/\">půjčky bez doložení příjmu</a>. Pokud máte jen občanku a účet, podívejte se na <a href=\"/uvery/pujcky-na-op/\">půjčky na OP</a>.</p><h2 id=\"nebankovni-pujcka-30000-kc\">Nebankovní půjčka 30 000 Kč</h2><p>Nebankovní společnosti schvalují častěji i lidem, které banka odmítne, za cenu vyššího RPSN. Než podepíšete, ověřte tři věci:</p><ul><li><strong>licenci ČNB:</strong> poskytovatel spotřebitelských úvěrů musí být v seznamu regulovaných subjektů ČNB, bez licence půjčovat nesmí,</li><li><strong>RPSN a celkovou částku k zaplacení</strong> ve formuláři se standardními informacemi o spotřebitelském úvěru, který vám musí dát před podpisem,</li><li><strong>poplatky předem:</strong> serióznímu poskytovateli nic neplatíte dřív, než dostanete peníze.</li></ul><p>Srovnání podle ověřeného RPSN je v přehledu <a href=\"/uvery/nebankovni-pujcky/\">nebankovní půjčky</a>. Potřebujete peníze ještě dnes? <a href=\"/uvery/pujcky-ihned/\">Půjčky ihned</a> ukazují, kdo posílá peníze okamžitou platbou.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Dostanu půjčku 30 000 Kč bez doložení příjmů?",
+   "a": "Ano, většina online poskytovatelů nechce potvrzení od zaměstnavatele. Příjem si ale ověří jinak, třeba z výpisu z účtu nebo přes bankovní identitu, protože schopnost splácet posoudit musí."
+  },
+  {
+   "q": "Kolik zaplatím za půjčku 30 000 Kč celkem?",
+   "a": "U nejlevnější nabídky z přehledu (MONETA, RPSN 4,99 %) vrátíte za 24 měsíců orientačně 31 584 Kč, u Air Bank (RPSN 8,74 %) 32 807 Kč."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-10",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"jak-se-pocita-podpojisteni\">Jak pojišťovna krátí plnění: příklad</h2><p>Pojišťovna porovná pojistnou částku (na kolik jste majetek pojistili) s pojistnou hodnotou (kolik by stálo majetek pořídit znovu). Ve stejném poměru pak krátí plnění každé škody, i té malé.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th></th><th>Správně pojištěno</th><th>Podpojištěno</th></tr></thead><tbody><tr><td>Cena obnovy domu (pojistná hodnota)</td><td>5 000 000 Kč</td><td>5 000 000 Kč</td></tr><tr><td>Pojistná částka ve smlouvě</td><td>5 000 000 Kč</td><td>3 500 000 Kč</td></tr><tr><td>Poměr</td><td>100 %</td><td>70 %</td></tr><tr><td>Škoda po požáru střechy</td><td>1 000 000 Kč</td><td>1 000 000 Kč</td></tr><tr><td><strong>Pojišťovna vyplatí</strong></td><td><strong>1 000 000 Kč</strong></td><td><strong>700 000 Kč</strong></td></tr></tbody></table></div><p class=\"uverko-sub\">Bez spoluúčasti. Přesný postup krácení popisují pojistné podmínky konkrétní pojišťovny.</p><h2 id=\"proc-vznika-podpojisteni\">Proč podpojištění vzniká</h2><ul><li><strong>Smlouva je stará</strong> a pojistná částka se nezvyšovala, zatímco stavební práce a materiál zdražily.</li><li><strong>Rekonstrukce nebo přístavba:</strong> dům je cennější, ale smlouva o tom neví.</li><li><strong>Pojistka podle kupní ceny:</strong> u nemovitosti rozhoduje cena nové výstavby, ne to, kolik jste za dům zaplatili. U domácnosti cena nového vybavení.</li></ul><h2 id=\"jak-se-podpojisteni-vyhnout\">Jak se podpojištění vyhnout</h2><ul><li>Nechte si pojistnou částku spočítat kalkulačkou pojišťovny podle podlahové plochy a vybavení. Řada pojišťoven se pak v podmínkách vzdává námitky podpojištění.</li><li>Zapněte indexaci (valorizaci), která pojistnou částku každý rok zvýší podle růstu cen.</li><li>Po každé větší investici do domu nebo bytu pojistku aktualizujte.</li></ul><p>Nabídky porovnáte v přehledech <a href=\"/pojisteni/pojisteni-nemovitosti/\">pojištění nemovitosti</a> a <a href=\"/pojisteni/pojisteni-domacnosti/\">pojištění domácnosti</a>.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jak zjistím, jestli jsem podpojištěný?",
+   "a": "Porovnejte pojistnou částku ve smlouvě s tím, kolik by dnes stálo dům postavit nebo vybavení koupit nové. Pokud je pojistná částka nižší, jste podpojištění a pojišťovna může plnění poměrně krátit."
+  },
+  {
+   "q": "Co je přepojištění?",
+   "a": "Opak podpojištění: pojistná částka je vyšší než skutečná hodnota majetku. Pojišťovna stejně vyplatí nejvýš skutečnou škodu, takže platíte zbytečně vyšší pojistné."
+  }
+ ]
+}

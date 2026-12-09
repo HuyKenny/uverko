@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-10",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"kolik-stoji-pujcka-10000-kc-celkem\">Kolik stojí půjčka 10 000 Kč celkem</h2><p>Splátka je jen polovina příběhu. Rozhoduje, kolik za celou dobu vrátíte. U 10 000 Kč na dva roky je rozdíl mezi nejlevnější a nejdražší nabídkou z tabulky výše zhruba <strong>1 350 Kč</strong>, a to jde pořád o banky a velké poskytovatele s RPSN pod 20 %.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Poskytovatel (RPSN)</th><th>12 měsíců</th><th>24 měsíců</th><th>36 měsíců</th></tr></thead><tbody><tr><td><a href=\"/pujcky/moneta-pujcka/\">MONETA</a> (4,99 %)</td><td>10 272 Kč<br><small>navíc 272 Kč</small></td><td>10 528 Kč<br><small>navíc 528 Kč</small></td><td>10 788 Kč<br><small>navíc 788 Kč</small></td></tr><tr><td><a href=\"/pujcky/pojistena-pujcka/\">Pojištěná půjčka</a> (7,45 %)</td><td>10 408 Kč<br><small>navíc 408 Kč</small></td><td>10 794 Kč<br><small>navíc 794 Kč</small></td><td>11 190 Kč<br><small>navíc 1 190 Kč</small></td></tr><tr><td><a href=\"/pujcky/home-credit-pujcka/\">Home Credit</a> (17,1 %)</td><td>10 950 Kč<br><small>navíc 950 Kč</small></td><td>11 878 Kč<br><small>navíc 1 878 Kč</small></td><td>12 853 Kč<br><small>navíc 2 853 Kč</small></td></tr></tbody></table></div><p class=\"uverko-sub\">Celkem vrátíte = orientační splátka × počet měsíců, stejný výpočet jako v tabulce poskytovatelů. Bez poplatků za pojištění a dalších služeb, skutečnou částku ukáže smlouva.</p><h2 id=\"pujcka-10000-kc-bez-dolozeni-prijmu\">Půjčka 10 000 Kč bez doložení příjmů</h2><p>„Bez doložení příjmů“ neznamená, že se poskytovatel na příjem neptá. Každý věřitel musí podle zákona o spotřebitelském úvěru (257/2016 Sb.) před podpisem posoudit, jestli půjčku zvládnete splácet. Místo potvrzení od zaměstnavatele ale příjem ověří jinak: z výpisu z účtu, přes bankovní identitu nebo nahlédnutím do registrů dlužníků. Na 10 tisíc to u většiny online poskytovatelů stačí.</p><p>Přehled poskytovatelů, kteří papírové potvrzení nechtějí, najdete v srovnání <a href=\"/uvery/pujcky-bez-dolozeni-prijmu/\">půjčky bez doložení příjmu</a>. Pokud máte jen občanku a účet, podívejte se na <a href=\"/uvery/pujcky-na-op/\">půjčky na OP</a>.</p><h2 id=\"nebankovni-pujcka-10000-kc\">Nebankovní půjčka 10 000 Kč</h2><p>Nebankovní společnosti schvalují častěji i lidem, které banka odmítne, za cenu vyššího RPSN. Než podepíšete, ověřte tři věci:</p><ul><li><strong>licenci ČNB:</strong> poskytovatel spotřebitelských úvěrů musí být v seznamu regulovaných subjektů ČNB, bez licence půjčovat nesmí,</li><li><strong>RPSN a celkovou částku k zaplacení</strong> ve formuláři se standardními informacemi o spotřebitelském úvěru, který vám musí dát před podpisem,</li><li><strong>poplatky předem:</strong> serióznímu poskytovateli nic neplatíte dřív, než dostanete peníze.</li></ul><p>Srovnání podle ověřeného RPSN je v přehledu <a href=\"/uvery/nebankovni-pujcky/\">nebankovní půjčky</a>. Potřebujete peníze ještě dnes? <a href=\"/uvery/pujcky-ihned/\">Půjčky ihned</a> ukazují, kdo posílá peníze okamžitou platbou.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Dostanu půjčku 10 000 Kč bez doložení příjmů?",
+   "a": "Ano, většina online poskytovatelů nechce potvrzení od zaměstnavatele. Příjem si ale ověří jinak, třeba z výpisu z účtu nebo přes bankovní identitu, protože schopnost splácet posoudit musí."
+  },
+  {
+   "q": "Kolik zaplatím za půjčku 10 000 Kč celkem?",
+   "a": "U nejlevnější nabídky z přehledu (MONETA, RPSN 4,99 %) vrátíte za 24 měsíců orientačně 10 528 Kč, u Home Credit (RPSN 17,1 %) 11 878 Kč."
+  }
+ ]
+}
