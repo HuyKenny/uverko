@@ -44,6 +44,7 @@ jobs:
         run: |
           node scripts/build-redirects.mjs
           npx astro build
+          node scripts/critical-css.mjs
           npx pagefind --site dist --output-subdir _pagefind
           if [ -z "$QUICK" ]; then node scripts/check-dist.mjs; fi
           echo "files: $(find dist -type f | wc -l)"
