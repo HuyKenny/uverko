@@ -47,12 +47,11 @@ for await (const f of htmlFiles(DIST)) {
 	if (ONLY && !ONLY.test(f)) continue;
 	const html = await readFile(f, 'utf-8');
 	if (!html.includes('rel="stylesheet"') || html.includes('data-critical')) continue;
-	// First paint now comes before the (preloaded) Onest files arrive; with font-display:swap the text would paint
-	// in the fallback and jump when Onest lands (CLS up to 0.09 on the homepage). Block briefly instead — the
-	// font is preloaded, so this waits ~100 ms, never longer than the render-blocking stylesheet used to.
-	const out = (await beasties.process(html))
-		.replace('<style>', '<style data-critical>')
-		.replace(/(@font-face\{font-family:'Onest';[^}]*?)font-display:swap/g, '$1font-display:block');
+	// First paint now comes before the (preloaded) Onest files arrive. Subpages keep font-display:swap (their LCP
+	// is often text: 0.8 s instead of ~1.5 s, CLS measured 0). The homepage hero reflows when Onest lands (CLS up
+	// to 0.09), so it blocks briefly instead: the font is preloaded and arrives before the old blocking CSS did.
+	let out = (await beasties.process(html)).replace('<style>', '<style data-critical>');
+	if (f === join(DIST, 'index.html')) out = out.replace(/(@font-face\{font-family:'Onest';[^}]*?)font-display:swap/g, '$1font-display:block');
 	before += html.length;
 	after += out.length;
 	await writeFile(f, out);
