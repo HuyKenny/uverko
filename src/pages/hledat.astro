@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+const page = {
+	path: '/hledat/', kind: 'page', title: 'Hledat | Úvěrko', description: 'Vyhledávání v článcích, recenzích a kalkulačkách Úvěrka.',
+	robots: 'noindex, follow', canonical: '/hledat/', ld: [], hero: {}, body_html: '',
+} as any;
+---
+<Base page={page}>
+	<section class="hero hero--plain">
+		<div class="wrap hero-in">
+			<div class="hero-text">
+				<span class="hero-kicker">Hledání</span>
+				<h1>Co hledáte?</h1>
+				<form class="find" action="/hledat/" method="get" role="search" data-find>
+					<label class="sr" for="find-q">Hledaný výraz</label>
+					<input id="find-q" name="q" type="search" placeholder="Např. půjčka na OP, RPSN, Zonky…" autocomplete="off" />
+					<button class="btn" type="submit">Hledat</button>
+				</form>
+			</div>
+		</div>
+	</section>
+	<div class="page">
+		<div class="wrap narrow">
+			<p class="find-status" data-find-status aria-live="polite"></p>
+			<ol class="find-results" data-find-results></ol>
+		</div>
+	</div>
+	<script is:inline src="/js/hledat.js" defer></script>
+</Base>

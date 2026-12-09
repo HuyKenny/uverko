@@ -1,0 +1,35 @@
+---
+import { nav, latestPosts } from '../lib/site';
+// Footer columns as WordPress had them (every link kept — footer links drive indexation).
+// "Nejnovější články" is recomputed at build time so it never goes stale.
+const latest = latestPosts(4).map((p) => ({ href: p.path, label: p.h1 || p.title.replace(/\s*\|\s*Úvěrko$/, '') }));
+const cols = nav.footer.map((c: any) => (c.title === 'Nejnovější články' ? { ...c, links: latest } : c));
+const year = new Date().getFullYear();
+const disclaimer = nav.disclaimer_html.replace(/<p class="uverko-footer-copy">[\s\S]*?<\/p>/, '');
+---
+<footer class="ft">
+	<div class="wrap">
+		<div class="ft-top">
+			<div class="ft-brand">
+				<img src="/img/jezek.svg" alt="" width="74" height="74" loading="lazy" />
+				<p>Půjčte si chytře. Než podepíšete, projdeme to s vámi.</p>
+			</div>
+			<div class="ft-cta">
+				<a class="btn btn--coral" href="/#pruvodce">Najít půjčku</a>
+				<a class="btn btn--ghost" href="/srovnani-pujcek/">Srovnání půjček</a>
+			</div>
+		</div>
+		<div class="ft-cols">
+			{cols.map((c: any, i: number) => (
+				<details class="ft-col" open={i === 0}>
+					<summary>{c.title}</summary>
+					<ul>{c.links.map((l: any) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+				</details>
+			))}
+		</div>
+		<div class="ft-legal">
+			<div set:html={disclaimer} />
+			<p>© {year} Úvěrko.cz · Všechna práva vyhrazena · <button type="button" data-uv-souhlas-otevri>Nastavení cookies</button></p>
+		</div>
+	</div>
+</footer>

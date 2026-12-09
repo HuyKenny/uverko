@@ -1,0 +1,60 @@
+---
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/content.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Consent from '../components/Consent.astro';
+import sprite from '../assets/sprite.svg?raw';
+import { SITE, type Page } from '../lib/site';
+
+interface Props {
+	page: Page;
+	active?: string;
+	scripts?: string[]; // extra local scripts (calculators) by file name in /js/
+}
+const { page, active = '', scripts = [] } = Astro.props;
+// Canonical exactly as WordPress printed it (noindex tag archives had none)
+const canonical = page.canonical ? (page.canonical.startsWith('http') ? page.canonical : SITE + page.canonical) : '';
+const ld = (page.ld || []).map((j) => JSON.stringify(j).replace(/</g, '\\u003c'));
+const social = page.social || [];
+// Calculators WordPress enqueued for this page (recorded from the live snapshot)
+const needs = new Set([...(page.scripts || []), ...scripts].filter((s) => s !== 'iframe-fix.js' || /<iframe/.test(page.body_html || '')));
+---
+<!doctype html>
+<html lang="cs" prefix="og: https://ogp.me/ns#">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+	<title>{page.title}</title>
+	{page.description && <meta name="description" content={page.description} />}
+	{page.robots && <meta name="robots" content={page.robots} />}
+	{canonical && <link rel="canonical" href={canonical} />}
+	{social.map(([attr, key, content]) => attr === 'property' ? <meta property={key} content={content} /> : <meta name={key} content={content} />)}
+	<link rel="preload" href="/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+	<link rel="manifest" href="/manifest.webmanifest" />
+	<meta name="theme-color" content="#ffffff" />
+	<link rel="alternate" type="application/rss+xml" title="Úvěrko » RSS zdroj" href="/feed.xml" />
+	<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+	{ld.map((j) => <script type="application/ld+json" set:html={j} />)}
+	<slot name="head" />
+</head>
+<body>
+	<div hidden set:html={sprite} />
+	<a class="skip" href="#obsah">Přeskočit na obsah</a>
+	<Header active={active} />
+	<main id="obsah" data-pagefind-body={/noindex/i.test(page.robots || '') ? undefined : ''}>
+		<slot />
+	</main>
+	<Footer />
+	<Consent />
+	<script is:inline src="/js/site.js" defer></script>
+	<script is:inline src="/js/uverko-conv.js" defer></script>
+	<script is:inline src="/js/affiliate-click.js" defer></script>
+	{[...needs].map((s) => <script is:inline src={`/js/${s}`} defer></script>)}
+</body>
+</html>

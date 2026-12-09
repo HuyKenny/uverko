@@ -1,0 +1,236 @@
+[
+  {
+    "id": 918,
+    "name": "Pojištění.cz",
+    "slug": "pojisteni-cz",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/pojisteni-cz-logo.png",
+    "desc": "Pojištění.cz nabízí rychlé srovnání pojištění, přehledné porovnání nabídek od předních pojišťoven a možnost snadného sjednání online.",
+    "link": "https://uverko.cz/pojisteni-cz",
+    "review": "https://uverko.cz/pojistovna/pojisteni-cz/",
+    "type": "srovnavac",
+    "cats": [
+      136,
+      133,
+      142,
+      134,
+      143,
+      140,
+      135,
+      138,
+      144,
+      139,
+      132,
+      145,
+      141,
+      137,
+      113
+    ]
+  },
+  {
+    "id": 901,
+    "name": "RIXO.cz",
+    "slug": "rixo-cz",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/RIXO.cz_.png",
+    "desc": "RIXO.cz nabízí srovnání pojištění, odbornou analýzu stávajících smluv a přehlednou správu všech pojistek na jednom místě.",
+    "link": "https://uverko.cz/rixo-cz",
+    "review": "https://uverko.cz/pojistovna/rixo-cz/",
+    "type": "srovnavac",
+    "cats": [
+      136,
+      133,
+      142,
+      134,
+      143,
+      140,
+      135,
+      138,
+      132,
+      145,
+      141,
+      137,
+      113
+    ]
+  },
+  {
+    "id": 892,
+    "name": "Klik.cz",
+    "slug": "klik-cz",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/klik-cz.png",
+    "desc": "Klik.cz nabízí rychlé, jednoduché a přehledné srovnání pojištění od předních pojišťoven, kompletně online, s možností okamžitého sjednání a platby.",
+    "link": "https://uverko.cz/klik-cz",
+    "review": "https://uverko.cz/pojistovna/klik-cz/",
+    "type": "srovnavac",
+    "cats": [
+      136,
+      133,
+      134,
+      140,
+      135,
+      138,
+      139,
+      132,
+      145,
+      141,
+      137,
+      113
+    ]
+  },
+  {
+    "id": 861,
+    "name": "ePojištění",
+    "slug": "epojisteni",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/EP-removebg-preview.png",
+    "desc": "ePojištění patří mezi nejznámější online srovnávače pojištění na trhu.",
+    "link": "https://uverko.cz/epojisteni-cz",
+    "review": "https://uverko.cz/pojistovna/epojisteni/",
+    "type": "srovnavac",
+    "cats": [
+      136,
+      133,
+      142,
+      134,
+      135,
+      144,
+      132,
+      145,
+      141
+    ]
+  },
+  {
+    "id": 874,
+    "name": "Top-Pojištění",
+    "slug": "top-pojisteni",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/Top-Pojistenipng.png",
+    "desc": "Top-Pojištění.cz přináší rychlé a snadné online srovnání pojištění, široký výběr produktů, výhodné ceny a možnost okamžitého sjednání z pohodlí domova.",
+    "link": "https://uverko.cz/top-pojisteni-cz",
+    "review": "https://uverko.cz/pojistovna/top-pojisteni/",
+    "type": "srovnavac",
+    "cats": [
+      136,
+      133,
+      134,
+      135,
+      138,
+      132,
+      145,
+      141
+    ]
+  },
+  {
+    "id": 867,
+    "name": "Generali Česká pojišťovna",
+    "slug": "generali-ceska-pojistovna",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/generali-ceska-pojistovna.png",
+    "desc": "Generali Česká pojišťovna nabízí komplexní pojištění, moderní technologie a individuální přístup s dlouholetou tradicí.",
+    "link": "https://uverko.cz/generaliceska-cz",
+    "review": "https://uverko.cz/pojistovna/generali-ceska-pojistovna/",
+    "type": "pojistovna",
+    "cats": [
+      136,
+      133,
+      134,
+      140,
+      135,
+      138,
+      139,
+      132,
+      137,
+      113
+    ]
+  },
+  {
+    "id": 871,
+    "name": "ČSOB Pojišťovna",
+    "slug": "csob-pojistovna",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/csob-pojistovna.png",
+    "desc": "Široká nabídka pojištění s moderními technologiemi a tradicí.",
+    "link": "https://uverko.cz/csob-pojisteni",
+    "review": "https://uverko.cz/pojistovna/csob-pojistovna/",
+    "type": "pojistovna",
+    "cats": [
+      136,
+      133,
+      134,
+      140,
+      135,
+      138,
+      139,
+      132,
+      137,
+      113
+    ]
+  },
+  {
+    "id": 895,
+    "name": "AXA pojištění",
+    "slug": "axa-pojisteni",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/AXA-pojisteni.png",
+    "desc": "Flexibilní cestovní pojištění s širokým krytím a nonstop asistencí.",
+    "link": "https://uverko.cz/axa-cz",
+    "review": "https://uverko.cz/pojistovna/axa-pojisteni/",
+    "type": "pojistovna",
+    "cats": [
+      136
+    ]
+  },
+  {
+    "id": 898,
+    "name": "ERV Evropská pojišťovna",
+    "slug": "erv-evropska-pojistovna",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/ERV_Evropska_pojistovna.png",
+    "desc": "ERV Evropská pojišťovna nabízí kvalitní cestovní pojištění s širokým krytím, nonstop asistencí a rychlým vyřízením pojistných událostí.",
+    "link": "https://uverko.cz/ervpojistovna-cz",
+    "review": "https://uverko.cz/pojistovna/erv-evropska-pojistovna/",
+    "type": "pojistovna",
+    "cats": [
+      136
+    ]
+  },
+  {
+    "id": 589,
+    "name": "Mutumutu",
+    "slug": "mutumutu",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/mutumutu.png",
+    "desc": "Mutumutu je moderní životní pojištění, které odměňuje zdravý životní styl.",
+    "link": "https://uverko.cz/mutumutu-cz",
+    "review": "https://uverko.cz/pojistovna/mutumutu/",
+    "type": "pojistovna",
+    "cats": [
+      113
+    ]
+  },
+  {
+    "id": 887,
+    "name": "PetExpert",
+    "slug": "petexpert",
+    "logo": "https://uverko.cz/wp-content/uploads/2024/12/petexpert.png",
+    "desc": "Pojištění mazlíčků s rychlým vyřízením a širokým krytím.",
+    "link": "https://uverko.cz/petexpert-cz",
+    "review": "https://uverko.cz/pojistovna/petexpert/",
+    "type": "pojistovna",
+    "cats": [
+      142
+    ]
+  },
+  {
+    "id": 2136,
+    "name": "Slavia pojišťovna",
+    "slug": "slavia-pojistovna",
+    "logo": "https://uverko.cz/wp-content/uploads/2026/11/slavia-pojistovna.png",
+    "desc": "Slavia pojišťovna je ryze česká pojišťovna s dlouholetou tradicí. Nabízí pojištění vozidel, domácnosti a nemovitostí, cestovní pojištění i pojištění pro živnostníky a firmy.",
+    "link": "https://uverko.cz/slavia-pojistovna-cz",
+    "review": "https://uverko.cz/pojistovna/slavia-pojistovna/",
+    "type": "pojistovna",
+    "cats": [
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      144
+    ]
+  }
+]

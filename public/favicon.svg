@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 12 58 50" role="img" aria-label="Úvěrko">
+  <path d="M13.3 45.0 L3.0 42.8 L13.1 40.0 L3.9 35.0 L14.4 35.3 L7.0 27.8 L17.0 31.1 L12.1 21.8 L20.7 27.8 L18.6 17.5 L25.1 25.7 L26.1 15.3 L30.0 25.0 L33.9 15.3 L34.9 25.7 L41.4 17.5 L39.3 27.8 L47.9 21.8 L43.0 31.1 L30 42 Z" fill="#4340c8" stroke="#4340c8" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M15 46c0-10 8-17 18-17 7 0 11 3 15 7l9 5c2.2 1.2 2.2 3.8 0 5l-8 4c-3 4-9 6.5-16 6.5C21 56.5 15 53 15 46z" fill="#fbe9dc"/>
+  <circle cx="57" cy="43.5" r="3.4" fill="#ff6f59"/>
+  <circle cx="38.5" cy="40.5" r="5.6" fill="#fff" stroke="#1c1f45" stroke-width="2.5"/>
+  <circle cx="39.8" cy="41" r="2.1" fill="#1c1f45"/>
+  <path d="M44.1 40h3.6" stroke="#1c1f45" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M31 49.5c2.6 2 5.4 2 8 0" stroke="#1c1f45" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <ellipse cx="27.5" cy="46.5" rx="2.6" ry="1.7" fill="#ffc2b5"/>
+</svg>

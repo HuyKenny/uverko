@@ -1,0 +1,21 @@
+---
+import type { Hero } from '../lib/site';
+interface Props { hero: Hero; art?: string; tone?: 'cream' | 'paper' | 'plain' }
+const { hero, art, tone = 'cream' } = Astro.props;
+const facts = hero.facts || [];
+---
+<section class:list={['hero', { 'hero--art': !!art, 'hero--paper': tone === 'paper', 'hero--plain': tone === 'plain' }]}>
+	{art && <div class="hero-shape" aria-hidden="true"></div>}
+	<div class="wrap hero-in">
+		<div class="hero-text">
+			{hero.kicker && (hero.kicker_href ? <a class="hero-kicker" href={hero.kicker_href}>{hero.kicker}</a> : <span class="hero-kicker">{hero.kicker}</span>)}
+			<h1 set:html={hero.h1_html || hero.h1} />
+			{hero.perex_html && <div class="hero-perex" set:html={hero.perex_html} />}
+			{facts.length > 0 && <ul class="hero-facts">{facts.map((f) => <li>{f}</li>)}</ul>}
+			{hero.meta_html && <div class="hero-meta" set:html={hero.meta_html} />}
+			{hero.extra_html && <div class="hero-extra" set:html={hero.extra_html} />}
+			<slot />
+		</div>
+		{art && <div class="hero-art"><img src={art} alt="" width="300" height="300" fetchpriority="high" /></div>}
+	</div>
+</section>

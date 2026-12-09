@@ -1,0 +1,19 @@
+---
+// Own consent bar (since 18. 10. 2026): GA4 loads only after "yes". Same storage key and logic as
+// on WordPress (localStorage "uverko-souhlas", 6 months), so returning visitors are not asked again.
+---
+<div id="uv-souhlas" class="uv-souhlas" role="dialog" aria-labelledby="uv-souhlas-nadpis" hidden>
+	<p id="uv-souhlas-nadpis" class="uv-souhlas-nadpis"><img src="/img/jezek.svg" alt="" width="34" height="34" loading="lazy" />Sušenky? Jen se svolením.</p>
+	<p class="uv-souhlas-text">K provozu webu stačí nezbytná úložiště. Se souhlasem navíc měříme návštěvnost (Google Analytics), abychom viděli, které stránky pomáhají. Bez vašeho ano se nic neměří. <a href="/zasady-cookies/">Zásady cookies</a></p>
+	<div class="uv-souhlas-nastaveni" hidden>
+		<label class="uv-souhlas-radek"><input type="checkbox" checked disabled /> <span><strong>Nezbytné</strong> – bez nich web nefunguje, vždy zapnuté.</span></label>
+		<label class="uv-souhlas-radek"><input type="checkbox" id="uv-souhlas-stat" /> <span><strong>Statistika</strong> – Google Analytics (cookies <code>_ga</code>, <code>_ga_*</code>), anonymní měření návštěvnosti a prokliků.</span></label>
+	</div>
+	<div class="uv-souhlas-tlacitka">
+		<button type="button" class="uv-souhlas-btn" data-souhlas="ne">Odmítnout vše</button>
+		<button type="button" class="uv-souhlas-btn" data-souhlas="ano">Přijmout vše</button>
+		<button type="button" class="uv-souhlas-btn uv-souhlas-btn--odkaz" data-souhlas="nastaveni">Nastavení</button>
+		<button type="button" class="uv-souhlas-btn uv-souhlas-btn--odkaz" data-souhlas="ulozit" hidden>Uložit výběr</button>
+	</div>
+</div>
+<script is:inline src="/js/souhlas.js" defer></script>

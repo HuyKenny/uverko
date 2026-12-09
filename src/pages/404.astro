@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+const page = {
+	path: '/404/', kind: 'page', title: 'Stránka nenalezena | Úvěrko', description: 'Tahle stránka na Úvěrku není. Zkuste srovnání půjček, průvodce výběrem nebo hledání.',
+	robots: 'noindex, follow', canonical: '/404/', ld: [], hero: {}, body_html: '',
+} as any;
+---
+<Base page={page}>
+	<section class="hero hero--plain">
+		<div class="wrap hero-in nf">
+			<img src="/img/jezek.svg" alt="" width="160" height="160" />
+			<div>
+				<span class="hero-kicker">Chyba 404</span>
+				<h1>Tady nic není. Ježek prošťoural i pod listím.</h1>
+				<p class="hero-perex">Stránka se mohla přestěhovat nebo nikdy neexistovala. Zkuste jednu z cest níž, nebo hledání.</p>
+				<p style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
+					<a class="btn" href="/#pruvodce">Najít půjčku</a>
+					<a class="btn btn--ghost" href="/srovnani-pujcek/">Srovnání půjček</a>
+					<button type="button" class="btn btn--ghost" data-open-search>Hledat</button>
+				</p>
+			</div>
+		</div>
+	</section>
+</Base>

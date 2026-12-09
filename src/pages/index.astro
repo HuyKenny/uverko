@@ -1,0 +1,30 @@
+---
+// Homepage: průvodce (3 questions) first — 84 % of visits are on a phone. Below it the WordPress
+// homepage sections word for word (situations, comparison, how we verify, FAQ, SEO text).
+import Base from '../layouts/Base.astro';
+import { byPath } from '../lib/site';
+import { providers } from '../lib/providers';
+const page = byPath.get('/')!;
+const h = page.hero;
+const count = providers.length;
+const verified = providers.filter((p) => p.rpsn !== null && p.overeno).length;
+---
+<Base page={page}>
+	<section class="home-hero">
+		<div class="home-blob" aria-hidden="true"></div>
+		<div class="wrap home-hero-in">
+			<div class="home-hero-text">
+				<span class="hero-kicker">{h.kicker}</span>
+				<h1 set:html={h.h1_html} />
+				<div class="hero-perex" set:html={h.perex_html} />
+				<ul class="home-trust">
+					<li><svg class="uv-i" aria-hidden="true"><use href="#uv-fajfka-kolecko"></use></svg>{count} poskytovatelů</li>
+					<li><svg class="uv-i" aria-hidden="true"><use href="#uv-stit"></use></svg>RPSN ověřené u zdroje ({verified}×)</li>
+					<li><svg class="uv-i" aria-hidden="true"><use href="#uv-penize"></use></svg>Zdarma a nezávazně</li>
+				</ul>
+			</div>
+			<div class="home-hero-tool" set:html={h.extra_html} />
+		</div>
+	</section>
+	<div class="home-body page--home" set:html={page.body_html} />
+</Base>

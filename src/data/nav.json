@@ -1,0 +1,1066 @@
+{
+ "nav": [
+  {
+   "label": "Půjčky",
+   "groups": [
+    {
+     "title": "Dluhy a registr",
+     "links": [
+      {
+       "href": "/uvery/pujcky-pro-dluzniky/",
+       "label": "Půjčky pro dlužníky",
+       "note": "4"
+      },
+      {
+       "href": "/uvery/pujcky-bez-registru/",
+       "label": "Půjčky bez registru",
+       "note": "10"
+      },
+      {
+       "href": "/uvery/pujcka-pro-dluzniky-v-registru/",
+       "label": "Půjčka pro dlužníky v registru",
+       "note": "4"
+      },
+      {
+       "href": "/uvery/pujcky-v-exekuci/",
+       "label": "Půjčky v exekuci",
+       "note": "3"
+      },
+      {
+       "href": "/uvery/pujcka-po-insolvenci/",
+       "label": "Půjčka po insolvenci",
+       "note": "3"
+      },
+      {
+       "href": "/uvery/pujcky-v-insolvenci/",
+       "label": "Půjčky v insolvenci",
+       "note": "2"
+      },
+      {
+       "href": "/uvery/dlouhodoba-pujcka-pro-dluzniky/",
+       "label": "Dlouhodobá půjčka pro dlužníky",
+       "note": "3"
+      }
+     ]
+    },
+    {
+     "title": "Bez dokladů",
+     "links": [
+      {
+       "href": "/uvery/pujcky-na-op/",
+       "label": "Půjčka na OP",
+       "note": "8"
+      },
+      {
+       "href": "/uvery/pujcky-bez-dolozeni-prijmu/",
+       "label": "Půjčky bez doložení příjmu",
+       "note": "10"
+      },
+      {
+       "href": "/uvery/pujcka-bez-volani/",
+       "label": "Půjčka bez volání",
+       "note": "7"
+      },
+      {
+       "href": "/uvery/pujcka-na-ruku-bez-uctu/",
+       "label": "Půjčka na ruku bez účtu",
+       "note": "3"
+      },
+      {
+       "href": "/uvery/pujcka-od-soukrome-osoby/",
+       "label": "Půjčka od soukromé osoby",
+       "note": "5"
+      }
+     ]
+    },
+    {
+     "title": "Rychle a online",
+     "links": [
+      {
+       "href": "/uvery/pujcky-ihned/",
+       "label": "Půjčky ihned",
+       "note": "10"
+      },
+      {
+       "href": "/uvery/rychle-pujcky/",
+       "label": "Rychlé půjčky",
+       "note": "13"
+      },
+      {
+       "href": "/uvery/pujcky-online/",
+       "label": "Půjčky online",
+       "note": "35"
+      },
+      {
+       "href": "/uvery/pujcky-pred-vyplatou/",
+       "label": "Půjčky před výplatou",
+       "note": "8"
+      },
+      {
+       "href": "/uvery/sms-pujcky/",
+       "label": "SMS půjčky",
+       "note": "2"
+      },
+      {
+       "href": "/uvery/kratkodobe-pujcky/",
+       "label": "Krátkodobé půjčky",
+       "note": "11"
+      },
+      {
+       "href": "/uvery/prvni-pujcka-zdarma/",
+       "label": "První půjčka zdarma",
+       "note": "7"
+      }
+     ]
+    },
+    {
+     "title": "Podle situace a účelu",
+     "links": [
+      {
+       "href": "/uvery/pujcky-pro-cizince/",
+       "label": "Půjčky pro cizince",
+       "note": "5"
+      },
+      {
+       "href": "/uvery/pujcka-pro-studenty/",
+       "label": "Půjčka pro studenty",
+       "note": "6"
+      },
+      {
+       "href": "/uvery/pujcka-ve-zkusebni-dobe/",
+       "label": "Půjčka ve zkušební době",
+       "note": "4"
+      },
+      {
+       "href": "/uvery/pujcka-pro-podnikatele/",
+       "label": "Půjčka pro podnikatele",
+       "note": "10"
+      },
+      {
+       "href": "/uvery/pujcky-na-materske-dovolene/",
+       "label": "Půjčky na mateřské dovolené",
+       "note": "6"
+      },
+      {
+       "href": "/uvery/autopujcka/",
+       "label": "Autopůjčka",
+       "note": "14"
+      },
+      {
+       "href": "/uvery/pujcka-na-bydleni/",
+       "label": "Půjčka na bydlení",
+       "note": "11"
+      }
+     ]
+    }
+   ],
+   "foot": [
+    {
+     "href": "/uvery/nebankovni-pujcky/",
+     "label": "Nebankovní půjčky"
+    },
+    {
+     "href": "/uvery/bankovni-pujcky/",
+     "label": "Bankovní půjčky"
+    },
+    {
+     "href": "/konsolidace-pujcek/",
+     "label": "Konsolidace půjček"
+    },
+    {
+     "href": "/refinancovani-pujcky/",
+     "label": "Refinancování půjčky"
+    },
+    {
+     "href": "/pujcky/",
+     "label": "Všechny půjčky"
+    },
+    {
+     "href": "/uvery/",
+     "label": "Všechny situace"
+    }
+   ]
+  },
+  {
+   "label": "Srovnání půjček",
+   "groups": [
+    {
+     "title": "",
+     "links": [
+      {
+       "href": "/srovnani-pujcek/",
+       "label": "Srovnání půjček"
+      }
+     ]
+    }
+   ],
+   "foot": [],
+   "href": "/srovnani-pujcek/"
+  },
+  {
+   "label": "Poskytovatelé",
+   "groups": [
+    {
+     "title": "",
+     "links": [
+      {
+       "href": "/pujcky/moneta-pujcka/",
+       "label": "MONETA",
+       "note": "4,99 %"
+      },
+      {
+       "href": "/pujcky/raiffeisenbank-pujcka/",
+       "label": "Raiffeisenbank",
+       "note": "5,00 %"
+      },
+      {
+       "href": "/pujcky/komercni-banka-pujcka/",
+       "label": "Komerční banka",
+       "note": "5,13 %"
+      },
+      {
+       "href": "/pujcky/zonky/",
+       "label": "Zonky",
+       "note": "7,25 %"
+      },
+      {
+       "href": "/pujcky/ceska-sporitelna/",
+       "label": "Česká spořitelna",
+       "note": "7,33 %"
+      },
+      {
+       "href": "/pujcky/razdva-pujcka/",
+       "label": "Razdva půjčka",
+       "note": "7,43 %"
+      },
+      {
+       "href": "/pujcky/pojistena-pujcka/",
+       "label": "Pojištěná půjčka",
+       "note": "7,45 %"
+      },
+      {
+       "href": "/pujcky/air-bank-pujcka/",
+       "label": "Air Bank",
+       "note": "8,74 %"
+      },
+      {
+       "href": "/pujcky/csob-pujcka/",
+       "label": "ČSOB",
+       "note": "8,95 %"
+      },
+      {
+       "href": "/pujcky/flexifin-pujcka/",
+       "label": "FlexiFin",
+       "note": "14,05 %"
+      },
+      {
+       "href": "/pujcky/home-credit-pujcka/",
+       "label": "Home Credit",
+       "note": "17,10 %"
+      },
+      {
+       "href": "/pujcky/acema-credit-pujcka/",
+       "label": "Acema Credit",
+       "note": "17,88 %"
+      },
+      {
+       "href": "/pujcky/provident-pujcka/",
+       "label": "Provident",
+       "note": "41,30 %"
+      },
+      {
+       "href": "/pujcky/crediton-pujcka/",
+       "label": "AvaFin",
+       "note": "44,00 %"
+      },
+      {
+       "href": "/pujcky/creditea-pujcka/",
+       "label": "Creditea",
+       "note": "69,59 %"
+      },
+      {
+       "href": "/pujcky/viasms-pujcka/",
+       "label": "ViaSMS",
+       "note": "117,42 %"
+      },
+      {
+       "href": "/pujcky/ferratum-pujcka/",
+       "label": "Ferratum",
+       "note": "299,98 %"
+      },
+      {
+       "href": "/pujcky/zaplo-pujcka/",
+       "label": "Zaplo",
+       "note": "1 141,00 %"
+      },
+      {
+       "href": "/pujcky/vistacredit-pujcka/",
+       "label": "VistaCredit",
+       "note": "1 571,00 %"
+      },
+      {
+       "href": "/pujcky/cool-credit-pujcka/",
+       "label": "Cool Credit",
+       "note": "3 091,00 %"
+      },
+      {
+       "href": "/pujcky/movinero-pujcka/",
+       "label": "Movinero",
+       "note": "4 678,99 %"
+      },
+      {
+       "href": "/pujcky/pujcka-plus/",
+       "label": "Půjčka Plus",
+       "note": "5 395,58 %"
+      },
+      {
+       "href": "/pujcky/soscredit-pujcka/",
+       "label": "SOScredit",
+       "note": "5 632,20 %"
+      },
+      {
+       "href": "/pujcky/creditgo-pujcka/",
+       "label": "CreditGo",
+       "note": "9 055,69 %"
+      },
+      {
+       "href": "/pujcky/bankerat-pujcka/",
+       "label": "Bankerat"
+      },
+      {
+       "href": "/pujcky/expresscash-pujcka/",
+       "label": "ExpressCash"
+      },
+      {
+       "href": "/pujcky/open-factor-pujcka/",
+       "label": "Open Factor"
+      },
+      {
+       "href": "/pujcky/pujcimevsem/",
+       "label": "PůjčímeVšem"
+      },
+      {
+       "href": "/pujcky/mbank-mpujcka/",
+       "label": "mBank"
+      },
+      {
+       "href": "/pujcky/cofidis-pujcka/",
+       "label": "Cofidis"
+      },
+      {
+       "href": "/pujcky/fio-pujcka/",
+       "label": "Fio"
+      },
+      {
+       "href": "/pujcky/simfina-fajnpujcka/",
+       "label": "Simfina Fajnpůjčka recenze 2026: RPSN 265,73 % pod lupou"
+      },
+      {
+       "href": "/pujcky/skip-pay-pujcka/",
+       "label": "Skip Pay"
+      },
+      {
+       "href": "/pujcky/trinity-bank-pujcka/",
+       "label": "Trinity Bank Lepší"
+      },
+      {
+       "href": "/pujcky/twisto-pujcka/",
+       "label": "Twisto"
+      },
+      {
+       "href": "/pujcky/unicredit-pujcka/",
+       "label": "UniCredit Bank PRESTO"
+      },
+      {
+       "href": "/pujcky/creditportal-pujcka/",
+       "label": "CreditPortal",
+       "note": "už nepůjčuje"
+      },
+      {
+       "href": "/pujcky/fair-credit-pujcka/",
+       "label": "Fair Credit už nepůjčuje: co teď a kam jinam 2026",
+       "note": "už nepůjčuje"
+      },
+      {
+       "href": "/pujcky/kamali-pujcka/",
+       "label": "Kamali půjčka (ukončena) – alternativy 2026",
+       "note": "už nepůjčuje"
+      }
+     ]
+    }
+   ],
+   "foot": [
+    {
+     "href": "/recenze-poskytovatelu/",
+     "label": "Všechny recenze"
+    }
+   ]
+  },
+  {
+   "label": "Kalkulačky",
+   "groups": [
+    {
+     "title": "",
+     "links": [
+      {
+       "href": "/pujcky/",
+       "label": "Kalkulačka splátky"
+      },
+      {
+       "href": "/rpsn-kalkulacka/",
+       "label": "RPSN kalkulačka"
+      },
+      {
+       "href": "/insolvencni-kalkulacka/",
+       "label": "Insolvenční kalkulačka"
+      },
+      {
+       "href": "/nezabavitelna-castka/",
+       "label": "Nezabavitelná částka"
+      },
+      {
+       "href": "/hypotecni-kalkulacka/",
+       "label": "Hypoteční kalkulačka"
+      },
+      {
+       "href": "/povinne-ruceni-kalkulacka/",
+       "label": "Povinné ručení"
+      }
+     ]
+    }
+   ],
+   "foot": []
+  },
+  {
+   "label": "Další finance",
+   "groups": [
+    {
+     "title": "Hypotéky",
+     "links": [
+      {
+       "href": "/hypoteky/",
+       "label": "Srovnání hypoték"
+      },
+      {
+       "href": "/americka-hypoteka/",
+       "label": "Americká hypotéka"
+      },
+      {
+       "href": "/nebankovni-hypoteka/",
+       "label": "Nebankovní hypotéka"
+      },
+      {
+       "href": "/hypoteka-pro-mlade/",
+       "label": "Hypotéka pro mladé"
+      },
+      {
+       "href": "/jak-probiha-refinancovani-hypoteky/",
+       "label": "Refinancování hypotéky"
+      },
+      {
+       "href": "/ceska-sporitelna-hypoteka/",
+       "label": "Hypotéka Česká spořitelna"
+      },
+      {
+       "href": "/kb-hypoteka/",
+       "label": "Hypotéka Komerční banka"
+      },
+      {
+       "href": "/moneta-hypoteka/",
+       "label": "Hypotéka MONETA"
+      },
+      {
+       "href": "/fio-hypoteka/",
+       "label": "Hypotéka Fio banka"
+      }
+     ]
+    },
+    {
+     "title": "Účty a spoření",
+     "links": [
+      {
+       "href": "/ucty-a-karty/",
+       "label": "Účty a karty"
+      },
+      {
+       "href": "/investice/",
+       "label": "Investice"
+      },
+      {
+       "href": "/penzijni-sporeni/",
+       "label": "Penzijní spoření"
+      },
+      {
+       "href": "/stavebni-sporeni/",
+       "label": "Stavební spoření"
+      },
+      {
+       "href": "/terminovany-vklad/",
+       "label": "Termínovaný vklad"
+      },
+      {
+       "href": "/sporeni-pro-deti/",
+       "label": "Spoření pro děti"
+      },
+      {
+       "href": "/robo-poradci-a-investicni-platformy/",
+       "label": "Robo-poradci a platformy"
+      },
+      {
+       "href": "/crowdfunding-a-p2p-investice/",
+       "label": "Crowdfunding a P2P"
+      },
+      {
+       "href": "/kryptomeny/",
+       "label": "Kryptoměny"
+      }
+     ]
+    },
+    {
+     "title": "Pojištění",
+     "links": [
+      {
+       "href": "/pojisteni/",
+       "label": "Srovnání pojištění"
+      },
+      {
+       "href": "/povinne-ruceni-kalkulacka/",
+       "label": "Povinné ručení"
+      },
+      {
+       "href": "/havarijni-pojisteni-kalkulacka/",
+       "label": "Havarijní pojištění"
+      },
+      {
+       "href": "/cestovni-pojisteni-srovnani/",
+       "label": "Cestovní pojištění"
+      },
+      {
+       "href": "/pojisteni/zivotni-pojisteni/",
+       "label": "Životní pojištění"
+      },
+      {
+       "href": "/pojisteni/pojisteni-domacnosti/",
+       "label": "Domácnost a nemovitost"
+      },
+      {
+       "href": "/pojisteni/pojisteni-domacich-mazlicku/",
+       "label": "Pojištění mazlíčků"
+      }
+     ]
+    },
+    {
+     "title": "Firmy a tarify",
+     "links": [
+      {
+       "href": "/firemni-financovani/",
+       "label": "Firemní financování"
+      },
+      {
+       "href": "/podnikatelsky-uver/",
+       "label": "Podnikatelský úvěr"
+      },
+      {
+       "href": "/operativni-leasing/",
+       "label": "Operativní leasing"
+      },
+      {
+       "href": "/eet/",
+       "label": "EET 2.0"
+      },
+      {
+       "href": "/mobilni-tarify/",
+       "label": "Mobilní tarify"
+      }
+     ]
+    },
+    {
+     "title": "Dluhy a exekuce",
+     "links": [
+      {
+       "href": "/nezabavitelna-castka/",
+       "label": "Nezabavitelná částka"
+      },
+      {
+       "href": "/zivotni-minimum/",
+       "label": "Životní minimum"
+      },
+      {
+       "href": "/exekucni-rejstrik/",
+       "label": "Exekuční rejstřík"
+      },
+      {
+       "href": "/chraneny-ucet/",
+       "label": "Chráněný účet"
+      }
+     ]
+    },
+    {
+     "title": "Průvodci",
+     "links": [
+      {
+       "href": "/finance/",
+       "label": "Finanční rozcestník"
+      },
+      {
+       "href": "/slovnik/",
+       "label": "Finanční slovník"
+      },
+      {
+       "href": "/novinky/",
+       "label": "Novinky"
+      },
+      {
+       "href": "/#pruvodce",
+       "label": "Najít půjčku"
+      }
+     ]
+    }
+   ],
+   "foot": []
+  }
+ ],
+ "footer": [
+  {
+   "title": "Půjčky podle situace",
+   "links": [
+    {
+     "href": "/uvery/nebankovni-pujcky/",
+     "label": "Nebankovní půjčky"
+    },
+    {
+     "href": "/uvery/pujcky-bez-dolozeni-prijmu/",
+     "label": "Půjčky bez doložení příjmu"
+    },
+    {
+     "href": "/uvery/pujcka-po-insolvenci/",
+     "label": "Půjčka po insolvenci"
+    },
+    {
+     "href": "/uvery/pujcky-na-op/",
+     "label": "Půjčka na OP"
+    },
+    {
+     "href": "/uvery/pujcky-pro-dluzniky/",
+     "label": "Půjčky pro dlužníky"
+    },
+    {
+     "href": "/uvery/pujcky-bez-registru/",
+     "label": "Půjčky bez registru"
+    },
+    {
+     "href": "/uvery/pujcky-v-exekuci/",
+     "label": "Půjčky v exekuci"
+    },
+    {
+     "href": "/uvery/pujcky-ihned/",
+     "label": "Půjčky ihned"
+    },
+    {
+     "href": "/uvery/dlouhodoba-pujcka-pro-dluzniky/",
+     "label": "Dlouhodobá půjčka pro dlužníky"
+    },
+    {
+     "href": "/uvery/pujcky-pro-cizince/",
+     "label": "Půjčky pro cizince"
+    },
+    {
+     "href": "/uvery/",
+     "label": "Všechny situace"
+    }
+   ]
+  },
+  {
+   "title": "Srovnání a nástroje",
+   "links": [
+    {
+     "href": "/srovnani-pujcek/",
+     "label": "Srovnání půjček"
+    },
+    {
+     "href": "/pujcky/",
+     "label": "Všechny půjčky"
+    },
+    {
+     "href": "/zadost-o-pujcku/",
+     "label": "Online žádost o půjčku"
+    },
+    {
+     "href": "/konsolidace-pujcek/",
+     "label": "Konsolidace půjček"
+    },
+    {
+     "href": "/refinancovani-pujcky/",
+     "label": "Refinancování půjčky"
+    },
+    {
+     "href": "/podnikatelsky-uver/",
+     "label": "Podnikatelský úvěr"
+    },
+    {
+     "href": "/revolvingovy-uver/",
+     "label": "Revolvingový úvěr"
+    },
+    {
+     "href": "/rpsn-kalkulacka/",
+     "label": "RPSN kalkulačka"
+    },
+    {
+     "href": "/insolvencni-kalkulacka/",
+     "label": "Insolvenční kalkulačka"
+    },
+    {
+     "href": "/recenze-poskytovatelu/",
+     "label": "Recenze poskytovatelů"
+    },
+    {
+     "href": "/skutecna-cena-pujcky/",
+     "label": "Skutečná cena půjčky"
+    }
+   ]
+  },
+  {
+   "title": "Hypotéky",
+   "links": [
+    {
+     "href": "/hypoteky/",
+     "label": "Srovnání hypoték"
+    },
+    {
+     "href": "/americka-hypoteka/",
+     "label": "Americká hypotéka"
+    },
+    {
+     "href": "/nebankovni-hypoteka/",
+     "label": "Nebankovní hypotéka"
+    },
+    {
+     "href": "/hypoteka-pro-mlade/",
+     "label": "Hypotéka pro mladé"
+    },
+    {
+     "href": "/jak-probiha-refinancovani-hypoteky/",
+     "label": "Refinancování hypotéky"
+    },
+    {
+     "href": "/ceska-sporitelna-hypoteka/",
+     "label": "Hypotéka Česká spořitelna"
+    },
+    {
+     "href": "/kb-hypoteka/",
+     "label": "Hypotéka Komerční banka"
+    },
+    {
+     "href": "/moneta-hypoteka/",
+     "label": "Hypotéka MONETA"
+    },
+    {
+     "href": "/fio-hypoteka/",
+     "label": "Hypotéka Fio banka"
+    },
+    {
+     "href": "/hypotecni-kalkulacka/",
+     "label": "Hypoteční kalkulačka"
+    }
+   ]
+  },
+  {
+   "title": "Účty a spoření",
+   "links": [
+    {
+     "href": "/ucty-a-karty/",
+     "label": "Přehled účtů a karet"
+    },
+    {
+     "href": "/promo/bezne-ucty/",
+     "label": "Běžné účty"
+    },
+    {
+     "href": "/promo/sporici-ucty/",
+     "label": "Spořicí účty"
+    },
+    {
+     "href": "/promo/studentske-ucty/",
+     "label": "Studentské účty"
+    },
+    {
+     "href": "/promo/detske-ucty/",
+     "label": "Dětské účty"
+    },
+    {
+     "href": "/promo/podnikatelske-ucty/",
+     "label": "Podnikatelské účty"
+    },
+    {
+     "href": "/promo/debetni-karty/",
+     "label": "Debetní karty"
+    },
+    {
+     "href": "/promo/kreditni-karty/",
+     "label": "Kreditní karty"
+    },
+    {
+     "href": "/iban/",
+     "label": "IBAN konvertor"
+    },
+    {
+     "href": "/investice/",
+     "label": "Investice"
+    },
+    {
+     "href": "/penzijni-sporeni/",
+     "label": "Penzijní spoření"
+    },
+    {
+     "href": "/stavebni-sporeni/",
+     "label": "Stavební spoření"
+    },
+    {
+     "href": "/terminovany-vklad/",
+     "label": "Termínovaný vklad"
+    },
+    {
+     "href": "/sporeni-pro-deti/",
+     "label": "Spoření pro děti"
+    },
+    {
+     "href": "/robo-poradci-a-investicni-platformy/",
+     "label": "Robo-poradci a platformy"
+    },
+    {
+     "href": "/crowdfunding-a-p2p-investice/",
+     "label": "Crowdfunding a P2P"
+    },
+    {
+     "href": "/kryptomeny/",
+     "label": "Kryptoměny"
+    }
+   ]
+  },
+  {
+   "title": "Pojištění",
+   "links": [
+    {
+     "href": "/pojisteni/",
+     "label": "Srovnání pojištění"
+    },
+    {
+     "href": "/povinne-ruceni-kalkulacka/",
+     "label": "Povinné ručení"
+    },
+    {
+     "href": "/havarijni-pojisteni-kalkulacka/",
+     "label": "Havarijní pojištění"
+    },
+    {
+     "href": "/cestovni-pojisteni-srovnani/",
+     "label": "Cestovní pojištění"
+    },
+    {
+     "href": "/pojisteni/zivotni-pojisteni/",
+     "label": "Životní pojištění"
+    },
+    {
+     "href": "/pojisteni/pojisteni-domacnosti/",
+     "label": "Domácnost a nemovitost"
+    },
+    {
+     "href": "/pojisteni/pojisteni-domacich-mazlicku/",
+     "label": "Pojištění mazlíčků"
+    },
+    {
+     "href": "/pojisteni-odpovednosti-zamestnance/",
+     "label": "Odpovědnost zaměstnance"
+    }
+   ]
+  },
+  {
+   "title": "Firmy a tarify",
+   "links": [
+    {
+     "href": "/firemni-financovani/",
+     "label": "Firemní financování"
+    },
+    {
+     "href": "/podnikatelsky-uver/",
+     "label": "Podnikatelský úvěr"
+    },
+    {
+     "href": "/operativni-leasing/",
+     "label": "Operativní leasing"
+    },
+    {
+     "href": "/eet/",
+     "label": "EET 2.0"
+    },
+    {
+     "href": "/mobilni-tarify/",
+     "label": "Mobilní tarify"
+    }
+   ]
+  },
+  {
+   "title": "Dluhy a exekuce",
+   "links": [
+    {
+     "href": "/nezabavitelna-castka/",
+     "label": "Nezabavitelná částka"
+    },
+    {
+     "href": "/zivotni-minimum/",
+     "label": "Životní minimum"
+    },
+    {
+     "href": "/exekucni-rejstrik/",
+     "label": "Exekuční rejstřík"
+    },
+    {
+     "href": "/chraneny-ucet/",
+     "label": "Chráněný účet"
+    }
+   ]
+  },
+  {
+   "title": "O Úvěrku",
+   "links": [
+    {
+     "href": "/o-nas/",
+     "label": "O nás"
+    },
+    {
+     "href": "/finance/",
+     "label": "Finanční rozcestník"
+    },
+    {
+     "href": "/slovnik/",
+     "label": "Finanční slovník"
+    },
+    {
+     "href": "/novinky/",
+     "label": "Novinky"
+    },
+    {
+     "href": "/prehled-clanku/",
+     "label": "Přehled článků"
+    },
+    {
+     "href": "/vseobecne-obchodni-podminky/",
+     "label": "Obchodní podmínky"
+    },
+    {
+     "href": "/zasady-ochrany-osobnich-udaju/",
+     "label": "Ochrana údajů"
+    },
+    {
+     "href": "/zasady-cookies/",
+     "label": "Zásady cookies"
+    }
+   ]
+  },
+  {
+   "title": "Půjčky podle částky",
+   "links": [
+    {
+     "href": "/pujcka-5000-kc/",
+     "label": "Půjčka 5 000 Kč"
+    },
+    {
+     "href": "/pujcka-10000-kc/",
+     "label": "Půjčka 10 000 Kč"
+    },
+    {
+     "href": "/pujcka-20000-kc/",
+     "label": "Půjčka 20 000 Kč"
+    },
+    {
+     "href": "/pujcka-30000-kc/",
+     "label": "Půjčka 30 000 Kč"
+    },
+    {
+     "href": "/pujcka-50000-kc/",
+     "label": "Půjčka 50 000 Kč"
+    },
+    {
+     "href": "/pujcka-100000-kc/",
+     "label": "Půjčka 100 000 Kč"
+    },
+    {
+     "href": "/pujcka-200000-kc/",
+     "label": "Půjčka 200 000 Kč"
+    },
+    {
+     "href": "/pujcka-300000-kc/",
+     "label": "Půjčka 300 000 Kč"
+    },
+    {
+     "href": "/pujcka-500000-kc/",
+     "label": "Půjčka 500 000 Kč"
+    },
+    {
+     "href": "/pujcka-1000000-kc/",
+     "label": "Půjčka 1 000 000 Kč"
+    }
+   ]
+  },
+  {
+   "title": "Nejnovější články",
+   "links": [
+    {
+     "href": "/herni-pocitac-na-splatky/",
+     "label": "Herní počítač na splátky: kolik zaplatíte navíc a kdy radši počkat"
+    },
+    {
+     "href": "/iphone-na-splatky/",
+     "label": "iPhone na splátky: kolik doplatíte a kdy se vyplatí repas"
+    },
+    {
+     "href": "/vanoce-na-dluh/",
+     "label": "Vánoce na dluh: kdy si nepůjčovat a jak dárky naplánovat z výplaty"
+    },
+    {
+     "href": "/svatba-a-bydleni-na-uver/",
+     "label": "Svatba a první bydlení na úvěr: kolik to stojí a čemu se vyhnout"
+    }
+   ]
+  },
+  {
+   "title": "Nejlepší úvěry",
+   "links": [
+    {
+     "href": "/pujcky/zonky/",
+     "label": "Zonky půjčka"
+    },
+    {
+     "href": "/pujcky/moneta-pujcka/",
+     "label": "Moneta půjčka"
+    },
+    {
+     "href": "/pujcky/raiffeisenbank-pujcka/",
+     "label": "Raiffeisenbank půjčka"
+    },
+    {
+     "href": "/pujcky/csob-pujcka/",
+     "label": "ČSOB půjčka"
+    },
+    {
+     "href": "/pujcky/air-bank-pujcka/",
+     "label": "Air Bank půjčka"
+    },
+    {
+     "href": "/pujcky/ceska-sporitelna/",
+     "label": "Česká spořitelna půjčka"
+    },
+    {
+     "href": "/pujcky/komercni-banka-pujcka/",
+     "label": "Komerční banka půjčka"
+    },
+    {
+     "href": "/pujcky/acema-credit-pujcka/",
+     "label": "Acema Credit půjčka"
+    }
+   ]
+  }
+ ],
+ "legal": [],
+ "disclaimer_html": "<p><strong>Úvěrko není poskytovatel úvěru.</strong> Jsme nezávislý srovnávač, který vám pomáhá vybrat a odkazuje přímo na poskytovatele. Smlouvu uzavíráte vždy s konkrétním poskytovatelem za jeho podmínek. Uvedené sazby a parametry jsou orientační a vycházejí z veřejně dostupných zdrojů. <strong>RPSN se stanovuje individuálně.</strong> Půjčujte si zodpovědně a pouze tolik, kolik dokážete splácet.</p><p class=\"uverko-footer-copy\">© 2026 Úvěrko.cz &middot; Všechna práva vyhrazena &middot; <button type=\"button\" class=\"uv-souhlas-otevri\" data-uv-souhlas-otevri>Nastavení cookies</button></p>"
+}

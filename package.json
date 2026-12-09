@@ -1,0 +1,28 @@
+{
+  "name": "uverko",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Úvěrko.cz – srovnání půjček, úvěrů a finančních kalkulaček (statický web, Astro)",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "prepare-content": "python3 scripts/extract-nav.py && python3 scripts/extract-content.py",
+    "prebuild": "node scripts/build-redirects.mjs",
+    "build": "astro build",
+    "postbuild": "pagefind --site dist --output-subdir _pagefind && node scripts/check-dist.mjs",
+    "dev": "astro dev",
+    "preview": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "astro": "7.3.8",
+    "@fontsource-variable/gabarito": "^5.2.0",
+    "@fontsource-variable/instrument-sans": "^5.2.0"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "sharp": "0.35.3",
+    "wrangler": "^4.151.3"
+  }
+}
