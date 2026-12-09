@@ -1,7 +1,7 @@
 /**
  * Post-build guard (fails the build). Keeps the migration honest:
  *  - every old URL still answers the same way (200 → page, 301/307 → redirect rule)
- *  - title, description, robots, canonical and H1 equal the live WordPress snapshot
+ *  - title, description, robots, canonical and H1 equal the live WordPress snapshot (+ src/data/seo-overrides.json)
  *  - sitemaps list only indexable pages that exist
  *  - internal links resolve (page, redirect, affiliate slug or static file)
  *  - Cloudflare Pages limits (20 000 files, 25 MiB per file)
@@ -9,6 +9,7 @@
  */
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { seoMeta } from '../src/lib/seo.mjs';
 
 const D = 'dist';
 const soft = process.argv.includes('--soft');
@@ -68,7 +69,9 @@ for (const [p, v] of Object.entries(live)) {
 		robots: norm(attr(h, /<meta name="robots" content="([^"]*)"/)),
 		canonical: norm(attr(h, /<link rel="canonical" href="([^"]*)"/)),
 	};
-	const want = { title: norm(v.title), desc: norm(v.desc), robots: norm(v.robots), canonical: norm(v.canonical) };
+	// the snapshot, plus the deliberate changes in src/data/seo-overrides.json / src/lib/seo.mjs
+	const m = seoMeta(p, { title: v.title, description: v.desc, robots: v.robots });
+	const want = { title: norm(m.title), desc: norm(m.description), robots: norm(m.robots), canonical: norm(v.canonical) };
 	for (const k of Object.keys(want)) if ((want[k] || '') !== (got[k] || '')) err(`${k} differs on ${p}: live "${want[k]}" ≠ new "${got[k]}"`);
 	const h1s = (h.match(/<h1[\s>]/g) || []).length;
 	if (h1s !== 1) err(`${h1s} H1 on ${p}`);

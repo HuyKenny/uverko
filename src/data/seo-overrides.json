@@ -1,0 +1,17 @@
+{
+	"_comment": "Deliberate SEO changes against the WordPress snapshot (check-dist expects these). Paging titles are added in src/lib/seo.mjs.",
+	"/vyse-pujcky/20-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/25-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/30-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/40-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/60-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/80-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/130-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/250-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/800-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/1-200-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/1-500-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/2-500-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/5-000-000-kc/": { "robots": "noindex, follow" },
+	"/vyse-pujcky/50-000-000-kc/": { "robots": "noindex, follow" }
+}

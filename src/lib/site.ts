@@ -2,6 +2,7 @@
 // scripts/extract-content.py from what WordPress rendered (text, headings and links 1:1).
 import navData from '../data/nav.json';
 import indexData from '../data/index.json';
+import { seoMeta } from './seo.mjs';
 
 export const SITE = 'https://uverko.cz';
 export const GA4_ID = 'G-SB9EQRWR75';
@@ -40,7 +41,7 @@ export interface Page {
 }
 
 const files = import.meta.glob<Page>('../data/pages/*.json', { eager: true, import: 'default' });
-export const pages: Page[] = Object.values(files);
+export const pages: Page[] = Object.values(files).map((p) => ({ ...p, ...seoMeta(p.path, p) }));
 export const byPath = new Map(pages.map((p) => [p.path, p]));
 export const nav = navData;
 export const index = indexData as { path: string; kind: string; title: string; h1: string; date?: string; modified?: string }[];

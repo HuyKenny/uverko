@@ -66,4 +66,7 @@ Disallow: /kalkulator-pojisteni-auta
 Disallow: /feed/
 Disallow: /*?replytocom=
 
+# Pagefind index files (site search)
+Disallow: /_pagefind/
+
 Sitemap: https://uverko.cz/sitemap_index.xml
