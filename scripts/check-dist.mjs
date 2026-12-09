@@ -117,7 +117,7 @@ const walk = (dir) => {
 	}
 };
 walk(D);
-for (const [p, n] of broken) err(`broken internal link ${p} (${n}×)`);
+for (const [p, n] of broken) (legacy[p]?.status === 404 ? warn.push(`link dead on live WordPress too: ${p} (${n}×)`) : err(`broken internal link ${p} (${n}×)`));
 if (files > 19000) err(`${files} files — Cloudflare Pages allows 20 000`);
 
 for (const w of warn.slice(0, 15)) console.log('warn:', w);

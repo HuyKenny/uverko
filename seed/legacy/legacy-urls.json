@@ -1,3979 +1,3993 @@
 {
-"/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/%C3%9A%C4%8Dty%20a%20karty/mkonto/": {
-"status": 301,
-"location": "/ucty-a-karty/mkonto/",
-"src": [
-"gsc"
-]
-},
-"/%C3%9A%C4%8Dty%20a%20karty/podnikatelsky-ucet/": {
-"status": 301,
-"location": "/ucty-a-karty/podnikatelsky-ucet/",
-"src": [
-"gsc"
-]
-},
-"/%C3%9A%C4%8Dty%20a%20karty/raiffeisenbank-cz-bezny-ucet/": {
-"status": 301,
-"location": "/ucty-a-karty/raiffeisenbank-cz-bezny-ucet/",
-"src": [
-"gsc"
-]
-},
-"/5-kroku-jak-si-uspesne-sestavit-financni-plan/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/KB": {
-"status": 307,
-"location": "https://www.kb.cz/cs/obcane/pujcky/osobni-pujcka",
-"src": [
-"prettylink"
-]
-},
-"/acema-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=776&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/airbank-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=788&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/airbnb-vs-dlouhodoby-pronajem/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/akce-mutumutu-ziskejte-poukaz-na-sportovni-vybaveni-v-hodnote-3-000-kc/": {
-"status": 301,
-"location": "/pujcky/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/pujcky/"
-},
-"/aktivni-vs-pasivni-investovani-ktera-strategie-je-dlouhodobe-uspesnejsi/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/americka-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/avafin-cz": {
-"status": 307,
-"location": "https://www.avafin.cz/",
-"src": [
-"prettylink"
-]
-},
-"/axa-cz": {
-"status": 307,
-"location": "https://www.tkqlhce.com/click-100784973-12585181",
-"src": [
-"prettylink"
-]
-},
-"/bankerat-cz": {
-"status": 307,
-"location": "https://www.bankerat.cz/?referent=74722",
-"src": [
-"prettylink"
-]
-},
-"/bezpecne-pujcky-online-jak-vpn-chrani-vase-osobni-udaje/": {
-"status": 301,
-"location": "/uvery/pujcky-online/",
-"src": [
-"php301"
-],
-"php_target": "/uvery/pujcky-online/"
-},
-"/birne-com": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=77fb100d",
-"src": [
-"prettylink"
-]
-},
-"/bitcoin-jako-zastava-budoucnost-pujcek/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/blokace-platebni-karty-2/": {
-"status": 301,
-"location": "/blokace-platebni-karty/",
-"src": [
-"php301"
-],
-"php_target": "/blokace-platebni-karty/"
-},
-"/blokace-platebni-karty/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/brrrr-kalkulacka-buy-rehab-rent-refinance-repeat/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/category/caste-dotazy/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/category/kalkulacka/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/category/tipy-a-triky/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/cebia-cz": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=67e04d9d",
-"src": [
-"prettylink"
-]
-},
-"/cena-investicniho-zlata-a-jeji-vyvoj/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/ceska-sporitelna-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/cestovni-pojisteni-srovnani/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/chraneny-ucet/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/co-delat-kdyz-nemuzu-splacet-pujcku-2/": {
-"status": 301,
-"location": "/co-delat-kdyz-nemuzu-splacet-pujcku/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/co-delat-kdyz-nemuzu-splacet-pujcku/"
-},
-"/co-delat-kdyz-nemuzu-splacet-pujcku/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-delat-kdyz-vam-hrozi-exekuce-prakticky-pruvodce-krok-za-krokem/": {
-"status": 301,
-"location": "/co-je-exekuce-2026/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/co-je-exekuce-2026/"
-},
-"/co-delat-kdyz-zamestnavatel-neplati-zdravotni-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/co-je-akontace-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-anuita-a-jak-funguje/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-bonita-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-brutto-a-netto/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/co-je-exekuce-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-index-sp-500/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/co-je-insolvence-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-lichva-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-likvidita/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/co-je-mikropujcka-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-promlceni-dluhu-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-rentabilita/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/co-je-roe-a-proc-je-dulezite/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/co-je-roi-a-jak-se-pocita-navratnost-investice/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-saldo-a-jak-se-pouziva/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-smenka-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-solus-registry-dluzniku-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-spotrebitelsky-uver-a-jak-funguje/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-je-to-etf/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/co-je-uver-kompletni-pruvodce-fungovanim-typy-a-riziky/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/co-je-vinkulace/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/co-se-stane-kdyz-neplatite-socialni-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-se-stane-kdyz-neplatite-zdravotni-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-se-stane-kdyz-nezaplatim-povinne-ruceni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/co-znamena-nezaopatrene-dite/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/co-znamena-predschvalena-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/coolcredit-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=683&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/creditea-cz": {
-"status": 307,
-"location": "https://www.creditea.cz/",
-"src": [
-"prettylink"
-]
-},
-"/creditgo-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1189&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/crediton-cz": {
-"status": 307,
-"location": "https://www.crediton.cz/",
-"src": [
-"prettylink"
-]
-},
-"/creditportal-cz": {
-"status": 307,
-"location": "https://www.creditportal.cz/cs/",
-"src": [
-"prettylink"
-]
-},
-"/crowdfunding-a-p2p-investice/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/csas-cz": {
-"status": 307,
-"location": "https://www.csas.cz/cs/osobni-finance/pujcky/pujcka",
-"src": [
-"prettylink"
-]
-},
-"/csob-cz": {
-"status": 307,
-"location": "https://www.csob.cz/lide/pujcky/pujcka-na-cokoliv",
-"src": [
-"prettylink"
-]
-},
-"/csob-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/csob-pojisteni": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=f5e0f8fb",
-"src": [
-"prettylink"
-]
-},
-"/debetni-vs-kreditni-karta-2/": {
-"status": 301,
-"location": "/debetni-vs-kreditni-karta/",
-"src": [
-"php301"
-],
-"php_target": "/debetni-vs-kreditni-karta/"
-},
-"/debetni-vs-kreditni-karta/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/dluh-nemusi-byt-spatny-kdy-je-lepsi-pujcit-si-nez-dlouhe-roky-setrit/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/driveto-cz": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=65b4f04b",
-"src": [
-"prettylink"
-]
-},
-"/eet/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/eet/eet-off/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/eet/koho-se-tyka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/eet/obory/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/eet/pokladna-a-terminal/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/eet/pokuty-a-kontroly/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/eet/puvodni-eet-vs-eet-2-0/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/eet/registrace/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/epojisteni-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=2&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/ervpojistovna-cz": {
-"status": 307,
-"location": "https://www.jdoqocy.com/click-100784973-15727034",
-"src": [
-"prettylink"
-]
-},
-"/exekucni-rejstrik/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/expresscash-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=951&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/ferratum-credit": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=732&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/finance/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/fingood-cz": {
-"status": 307,
-"location": "https://www.anrdoezrs.net/click-100784973-17299437",
-"src": [
-"prettylink"
-]
-},
-"/fio-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/firemni-financovani/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/flexifin-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1408&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/flowpay-cz": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=6194bb0d",
-"src": [
-"prettylink"
-]
-},
-"/generaliceska-cz": {
-"status": 307,
-"location": "https://www.jdoqocy.com/click-100784973-13930623",
-"src": [
-"prettylink"
-]
-},
-"/havarijni-pojisteni-kalkulacka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/hazard-a-dluhy/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/herni-pocitac-na-splatky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/home-credit-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=40&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/hypotecni-kalkulacka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/hypoteka-bez-dokladani-prijmu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/hypoteka-na-byt/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/hypoteka-na-druzstevni-byt/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/hypoteka-na-rekonstrukci/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/hypoteka-na-vystavbu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/hypoteka-pro-mlade/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/hypoteka-pro-osvc/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/hypoteka-vs-najem/": {
-"status": 301,
-"location": "/hypoteky/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/hypoteky/"
-},
-"/hypoteka-vypocet-a-pozadovany-prijem/": {
-"status": 301,
-"location": "/hypoteky/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/hypoteky/"
-},
-"/hypoteky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/iban/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/inflace-a-uspory-2/": {
-"status": 301,
-"location": "/inflace-a-uspory/",
-"src": [
-"php301"
-],
-"php_target": "/inflace-a-uspory/"
-},
-"/inflace-a-uspory/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/insolvencni-kalkulacka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/investice-do-expirovane-domeny-pruvodce-lukrativnim-ale-riskantnim-byznysem/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/investice/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/investicni-kalkulacka-roi-a-cashflow/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/iphone-na-splatky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/jak-danit-prijmy-z-onlyfans-kdy-musite-podat-danove-priznani-pro-rok-2025/": {
-"status": 301,
-"location": "/uvery/pujcka-pro-podnikatele/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/pujcka-pro-podnikatele/"
-},
-"/jak-dlouho-trva-schvaleni-pujcky-co-ocekavat-u-ruznych-typu-uveru/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/jak-funguje-studentska-pujcka-detailni-pruvodce-pro-studenty/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/jak-investovat-do-akcii-a-co-byste-meli-vedet/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/jak-podat-vypoved-povinneho-ruceni-u-cpp-ceske-podnikatelske-pojistovny/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/jak-probiha-refinancovani-hypoteky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/jak-sehnat-penize-bez-pujcky-prakticke-tipy-a-strategie/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/jak-si-vypocitat-cistou-hodinovou-mzdu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/jak-spravne-napsat-zadost-o-obecni-byt-a-zvysit-sve-sance-na-uspech/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/jak-spravne-vybrat-hotovost-z-bankomatu-v-cr-i-zahranici/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/jak-vypocitat-urok-z-pujcky-jednoduchy-pruvodce/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/jak-zdanit-uroky-z-pujcky-prehledny-navod/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/jak-zjistit-bonus-povinne-ruceni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/jak-zjistit-jestli-dostanete-pujcku/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/jak-zjistit-jestli-mam-zaplacene-povinne-ruceni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/jak-zjistit-jestli-si-na-vas-nekdo-nevzal-pujcku-kompletni-pruvodce/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/jak-zrusit-povinne-ruceni-pri-prodeji-auta/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/jak-zrusit-povinne-ruceni-u-kooperativy/": {
-"status": 301,
-"location": "/jak-podat-vypoved-povinneho-ruceni-u-cpp-ceske-podnikatelske-pojistovny/",
-"src": [
-"php301"
-],
-"php_target": "/jak-podat-vypoved-povinneho-ruceni-u-cpp-ceske-podnikatelske-pojistovny/"
-},
-"/jake-banky-se-skryvaji-za-ceskymi-bankovnimi-kody/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/jaky-je-rozdil-mezi-materskou-a-rodicovskou-dovolenou/": {
-"status": 301,
-"location": "/kalkulacka-materske-dovolene/",
-"src": [
-"php301"
-],
-"php_target": "/kalkulacka-materske-dovolene/"
-},
-"/kalkulacka-ciste-mzdy-po-zruseni-superhrube-mzdy/": {
-"status": 301,
-"location": "/vypocet-ciste-mzdy-mzdova-kalkulacka/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/vypocet-ciste-mzdy-mzdova-kalkulacka/"
-},
-"/kalkulacka-fix-flip-koupit-opravit-prodat/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/kalkulacka-inflace-spocitejte-si-jak-vas-inflace-ovlivnuje/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/kalkulacka-invalidniho-duchodu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-materske-dovolene/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-nemocenske/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-odchodu-do-duchodu/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-otcovske-dovolene/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-pausalni-dane/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-podpory-v-nezamestnanosti/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-porodneh-kdo-ma-narok-a-jak-o-davku-zadat/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-slozeneho-uroceni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kalkulacka-vdovskeho-duchodu/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kalkulator-pojisteni-auta": {
-"status": 307,
-"location": "https://www.anrdoezrs.net/click-100784973-15616422",
-"src": [
-"prettylink"
-]
-},
-"/kalkulator-pujcky": {
-"status": 307,
-"location": "https://www.kqzyfj.com/click-100784973-15616421",
-"src": [
-"prettylink"
-]
-},
-"/kamali-cz": {
-"status": 307,
-"location": "https://www.kamali.cz/",
-"src": [
-"prettylink"
-]
-},
-"/kategorie-vozidel-kompletni-prehled-a-jejich-vyznam/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kb-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/kb-zadost": {
-"status": 307,
-"location": "https://www.kb.cz/cs/obcane/pujcky/osobni-pujcka",
-"src": [
-"prettylink"
-]
-},
-"/kde-koupit-slovenskou-dalnicni-znamku-kompletni-pruvodce/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kde-mi-pujci/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kdo-plati-zdravotni-pojisteni-kdyz-jste-na-nemocenske/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kdo-plati-zdravotni-pojisteni-kdyz-jste-na-rodicovske-dovolene/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kdy-si-muzete-vzit-pujcku-po-insolvenci-kompletni-pruvodce/": {
-"status": 301,
-"location": "/uvery/pujcka-po-insolvenci/",
-"src": [
-"php301"
-],
-"php_target": "/uvery/pujcka-po-insolvenci/"
-},
-"/klik-cz": {
-"status": 307,
-"location": "https://www.anrdoezrs.net/click-100784973-15024026",
-"src": [
-"prettylink"
-]
-},
-"/kolik-si-pujcit-podle-prijmu-2/": {
-"status": 301,
-"location": "/kolik-si-pujcit-podle-prijmu/",
-"src": [
-"php301"
-],
-"php_target": "/kolik-si-pujcit-podle-prijmu/"
-},
-"/kolik-si-pujcit-podle-prijmu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kolik-stoji-povinne-ruceni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/kolik-stoji-ridicsky-prukaz-na-motorku-kompletni-prehled-nakladu-v-roce-2025/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kolik-stoji-zdravotni-pojisteni-v-cr-prehled-podle-platcu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/kompletni-pruvodce-povinnou-vybavou-motoroveho-vozidla-v-cr-pro-rok-2025/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/konsolidace-nebankovnich-pujcek-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/konsolidace-pujcek-bez-registru-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/konsolidace-pujcek/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/kryptomeny/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/mbank-cz": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=cb64a4ba",
-"src": [
-"prettylink"
-]
-},
-"/mobilni-tarify/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/moneta-cz": {
-"status": 307,
-"location": "https://www.moneta.cz/pujcky-a-uvery/pujcka-na-cokoliv",
-"src": [
-"prettylink"
-]
-},
-"/moneta-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/movinero-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1305&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/musim-platit-povinne-ruceni-kdyz-s-autem-nejezdim/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/mutumutu-cz": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=74eab778",
-"src": [
-"prettylink"
-]
-},
-"/nebankovni-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/nebankovni-pujcka-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/nejlepsi-pojisteni-auta-do-zahranici-jak-vybrat-a-na-co-si-dat-pozor/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/nemovitost-vs-sp-500-akcie/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/nezabavitelna-castka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/novinky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/novinky/page/7/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc"
-]
-},
-"/o-nas/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/odhad-nemovitosti-kolik-stoji-kde-ho-ziskat-zdarma-a-co-byste-meli-vedet/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/odstoupeni-od-smlouvy-o-pujcce-2/": {
-"status": 301,
-"location": "/odstoupeni-od-smlouvy-o-pujcce/",
-"src": [
-"php301"
-],
-"php_target": "/odstoupeni-od-smlouvy-o-pujcce/"
-},
-"/odstoupeni-od-smlouvy-o-pujcce/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/openfactor-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1397&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/operativni-leasing-vs-uver-na-auto-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/operativni-leasing/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/penzijni-sporeni/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/petexpert-cz": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=ce2e382f",
-"src": [
-"prettylink"
-]
-},
-"/podnikatelsky-uver-bez-registru-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/podnikatelsky-uver/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pojistenapujcka-cz": {
-"status": 307,
-"location": "https://proficredit.cz/osobni-pujcka",
-"src": [
-"prettylink"
-]
-},
-"/pojisteni-auta-online-jak-na-to-na-co-si-dat-pozor-a-jak-usetrit/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/pojisteni-cz": {
-"status": 307,
-"location": "https://online.pojisteni.cz/?ap=kF9fzt",
-"src": [
-"prettylink"
-]
-},
-"/pojisteni-domacich-mazlicku/": {
-"status": 301,
-"location": "/pojisteni/pojisteni-domacich-mazlicku/",
-"src": [
-"php301"
-],
-"php_target": "/pojisteni/pojisteni-domacich-mazlicku/"
-},
-"/pojisteni-domacnosti-a-nemovitosti/": {
-"status": 301,
-"location": "/pojisteni/pojisteni-domacnosti/",
-"src": [
-"php301"
-],
-"php_target": "/pojisteni/pojisteni-domacnosti/"
-},
-"/pojisteni-dronu-proc-je-hazard-letat-bez-nej-a-kdy-je-ze-zakona-povinne/": {
-"status": 301,
-"location": "/pojisteni/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/pojisteni/"
-},
-"/pojisteni-odpovednosti-zamestnance/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojisteni-schopnosti-splacet-uver-2/": {
-"status": 301,
-"location": "/pojisteni-schopnosti-splacet-uver/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/pojisteni-schopnosti-splacet-uver/"
-},
-"/pojisteni-schopnosti-splacet-uver/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pojisteni/cestovni-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/havarijni-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/pojisteni-domacich-mazlicku/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term"
-]
-},
-"/pojisteni/pojisteni-domacnosti/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/pojisteni-elektrokolobezky/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/pojisteni-kybernetickych-rizik/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/pojisteni-nemovitosti/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/pojisteni-odpovednosti/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/pojisteni-pro-cizince/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/pojisteni-pro-podnikatele/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/povinne-ruceni-motocykl/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/povinne-ruceni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/srovnavac-pojisteni": {
-"status": 301,
-"location": "/srovnavac-pojisteni/",
-"src": [
-"php301"
-],
-"php_target": "/srovnavac-pojisteni/"
-},
-"/pojisteni/srovnavac-pojisteni/": {
-"status": 301,
-"location": "/srovnavac-pojisteni/",
-"src": [
-"gsc",
-"php301",
-"rest-term"
-],
-"php_target": "/srovnavac-pojisteni/"
-},
-"/pojisteni/urazove-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/pojisteni/zivotni-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term"
-]
-},
-"/pojistovna/axa-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/csob-pojistovna/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/epojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/erv-evropska-pojistovna/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/generali-ceska-pojistovna/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/klik-cz/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/mutumutu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/petexpert/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/pojisteni-cz/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/rixo-cz/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/slavia-pojistovna/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pojistovna/top-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/portu": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=d8a5d6b0",
-"src": [
-"prettylink"
-]
-},
-"/povinne-ruceni-kalkulacka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pravidlo-4-jak-si-zajistit-prisun-penez-do-konce-zivota/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/predcasne-splaceni-pujcky-2/": {
-"status": 301,
-"location": "/predcasne-splaceni-pujcky/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/predcasne-splaceni-pujcky/"
-},
-"/predcasne-splaceni-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/predschvaleni-hypoteky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/prehled-clanku/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/proc-si-lide-berou-pujcky-duvody-potreby-a-rizika/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/promo/bezne-ucty/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/promo/debetni-karty/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/promo/detske-ucty/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/promo/kreditni-karty/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/promo/podnikatelske-ucty/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/promo/sporici-ucty/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/promo/studentske-ucty/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/provident-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1415&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/prvni-pujcka-zdarma-kde-ji-ziskat-a-na-co-si-dat-pozor/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/prvni-pujcka-zdarma-kde-ji-ziskate-a-na-co-si-dat-pozor/": {
-"status": 404,
-"location": "",
-"src": [
-"gsc"
-]
-},
-"/pujcimevsem-cz": {
-"status": 307,
-"location": "https://www.pujcimevsem.cz/ziskat-pujcku/",
-"src": [
-"prettylink"
-]
-},
-"/pujcka-10000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-100000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-1000000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-20000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-200000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-30000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-300000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-5000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-50000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-500000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-bez-dolozeni-prijmu-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-bez-registru-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-bez-volani-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-na-auto-bez-registru-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-na-auto-kompletni-pruvodce-financovanim-vaseho-vysneneho-vozu/": {
-"status": 301,
-"location": "/uvery/autopujcka/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/autopujcka/"
-},
-"/pujcka-na-ruku-bez-uctu-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-na-vyplaceni-dluhu-bez-zastavy-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-na-vyplaceni-exekuce-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-plus-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1485&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/pujcka-pro-cizince-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-pro-dluzniky-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-pro-duchodce-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-pro-nezamestnane-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-pro-osvc-bez-danoveho-priznani-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-v-exekuci-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcka-v-insolvenci-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/pujcky-pro-hrace-kasina-co-musite-vedet/": {
-"status": 301,
-"location": "/uvery/pujcky-pro-dluzniky/",
-"src": [
-"php301"
-],
-"php_target": "/uvery/pujcky-pro-dluzniky/"
-},
-"/pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/acema-credit-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/air-bank-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/bankerat-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/ceska-sporitelna/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/cofidis-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/cool-credit-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/creditea-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/creditgo-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/crediton-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/creditportal-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/csob-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/expresscash-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/fair-credit-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/ferratum-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/fio-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/flexifin-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/home-credit-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/kamali-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/komercni-banka-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/mbank-mpujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/moneta-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/movinero-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/open-factor-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/pojistena-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/provident-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/pujcimevsem/": {
-"status": 200,
-"location": "",
-"src": [
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/pujcka-plus/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/raiffeisenbank-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/razdva-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/simfina-fajnpujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/skip-pay-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/soscredit-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/trinity-bank-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/twisto-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/unicredit-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/viasms-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/vistacredit-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/zaplo-na-splatky": {
-"status": 301,
-"location": "/pujcky/zaplo-pujcka/",
-"src": [
-"php301"
-],
-"php_target": "/pujcky/zaplo-pujcka/"
-},
-"/pujcky/zaplo-na-splatky/": {
-"status": 301,
-"location": "/pujcky/zaplo-pujcka/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/pujcky/zaplo-pujcka/"
-},
-"/pujcky/zaplo-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/pujcky/zonky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/raiffeisenbank-cz": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=5b4b99ee",
-"src": [
-"prettylink"
-]
-},
-"/rakouska-dalnicni-znamka-2026-kompletni-pruvodce-pro-ridice/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/razdvapujcka-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1267&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/rb-pujcka": {
-"status": 307,
-"location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=5b4b99ee",
-"src": [
-"prettylink"
-]
-},
-"/recenze-poskytovatelu/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/refinancovani-nebankovni-pujcky-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/refinancovani-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/revolvingovy-uver/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/rixo-cz": {
-"status": 307,
-"location": "https://www.rixo.cz/?a_box=g99c29cb&a_cam=1",
-"src": [
-"prettylink"
-]
-},
-"/robo-poradci-a-investicni-platformy/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/rozdil-pujcka-a-uver-2/": {
-"status": 301,
-"location": "/rozdil-pujcka-a-uver/",
-"src": [
-"php301"
-],
-"php_target": "/rozdil-pujcka-a-uver/"
-},
-"/rozdil-pujcka-a-uver/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/rpsn-kalkulacka/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/skip-pay-cz": {
-"status": 307,
-"location": "https://skippay.cz/",
-"src": [
-"prettylink"
-]
-},
-"/skutecna-cena-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/brki/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/fixacni-obdobi-hypoteky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/hypotecni-uver/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/mimoradna-splatka-hypoteky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/nrki/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/offsetova-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/podpojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/preklenovaci-uver/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/refixace-hypoteky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/reverzni-hypoteka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/uverova-smlouva/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/uznani-dluhu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/zastavce/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/slovnik/zastavni-pravo-k-nemovitosti/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/soscredit-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=887&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/spocitejte-si-rodicovsky-prispevek/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/sporeni-do-prasatka-se-nevyplaci-jak-se-vyhnout-poplatkum-za-vklad-minci/": {
-"status": 301,
-"location": "/uvery/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uvery/"
-},
-"/sporeni-pro-deti/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/srovnani-pujcek/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/srovnavac-pojisteni/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/srovnejto-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=592&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/stavebni-sporeni/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/svatba-a-bydleni-na-uver/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/svycarska-dalnicni-znamka-2025-kompletni-pruvodce/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/svycarska-pujcka-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/tag/betting/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term"
-]
-},
-"/tag/gambling/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term"
-]
-},
-"/tag/game/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term"
-]
-},
-"/tag/prediction/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term"
-]
-},
-"/tag/sport/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term"
-]
-},
-"/telefonni-predvolby-do-zahranici-jak-funguji-a-na-co-si-dat-pozor/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/terminovany-vklad/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/tipy-jak-zbohatnout-a-udrzet-si-bohatstvi-pouceni-z-zivota-milionaru/": {
-"status": 301,
-"location": "/slovnik/",
-"src": [
-"php301"
-],
-"php_target": "/slovnik/"
-},
-"/top-pojisteni-cz": {
-"status": 307,
-"location": "https://www.top-pojisteni.cz/",
-"src": [
-"prettylink"
-]
-},
-"/twisto-cz": {
-"status": 307,
-"location": "/pujcky/twisto-pujcka/",
-"src": [
-"prettylink"
-]
-},
-"/ucty-a-karty/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/ucty-a-karty/kreditni-karta-style-s-cashbackem/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/ucty-a-karty/mkonto/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/ucty-a-karty/podnikatelsky-ucet/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/ucty-a-karty/raiffeisenbank-cz-bezny-ucet/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/ukonceni-zivnosti-kam-hlasit-jak-postupovat-a-jake-hrozi-sankce-za-nedodrzeni-povinnosti/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/uver-pro-sro-2026/": {
-"status": 301,
-"location": "/uver-pro-zacinajici-podnikatele-2026/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/uver-pro-zacinajici-podnikatele-2026/"
-},
-"/uver-pro-zacinajici-podnikatele-2026/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/uvery/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/uvery/autopujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/bankovni-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/bezurocna-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/dlouhodoba-pujcka-pro-dluzniky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/dlouhodoba-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/kratkodobe-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/nebankovni-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/p2p-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/prvni-pujcka-zdarma/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-bez-volani/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-na-bydleni/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-na-dovolenou/": {
-"status": 200,
-"location": "",
-"src": [
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-na-ruku-bez-uctu/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-na-vanoce/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-od-soukrome-osoby/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-po-insolvenci/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-pro-dluzniky-v-registru/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-pro-podnikatele/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-pro-studenty/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-ve-zkusebni-dobe/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcka-zdarma/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-bez-dolozeni-prijmu/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-bez-registru/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-ihned/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-na-cokoliv/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-na-materske-dovolene/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-na-op/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-na-ruku/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-online/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-pred-vyplatou/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-pro-cizince/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-pro-dluzniky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-v-exekuci/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-v-hotovosti/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/pujcky-v-insolvenci/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/rychle-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/sms-pujcky/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"nav",
-"rest-term",
-"sitemap"
-]
-},
-"/uvery/tesco-pujcka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest-term",
-"sitemap"
-]
-},
-"/vanoce-na-dluh/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/via-sms-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=86&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/vistacredit-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1229&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/vseobecne-obchodni-podminky/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/vybaveni-domacnosti-financovani/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/vypis-z-registru-dluzniku-2/": {
-"status": 301,
-"location": "/vypis-z-registru-dluzniku/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/vypis-z-registru-dluzniku/"
-},
-"/vypis-z-registru-dluzniku/": {
-"status": 200,
-"location": "",
-"src": [
-"rest",
-"sitemap"
-]
-},
-"/vypocet-ciste-mzdy-mzdova-kalkulacka/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/vyse-pujcky/1-200-000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc"
-]
-},
-"/vyse-pujcky/25-000-kc/": {
-"status": 200,
-"location": "",
-"src": [
-"gsc"
-]
-},
-"/wp-content/uploads/2024/12/Home-Credit-pujcka.png": {
-"status": 200,
-"location": "",
-"src": [
-"gsc"
-]
-},
-"/wp-content/uploads/2024/12/zaplo-removebg-preview.png": {
-"status": 200,
-"location": "",
-"src": [
-"gsc"
-]
-},
-"/wp-content/uploads/2024/12/zonkylogo-removebg-preview.png": {
-"status": 200,
-"location": "",
-"src": [
-"gsc"
-]
-},
-"/xtb": {
-"status": 307,
-"location": "https://invite.xtb.com/invite?referral_code=Huy-pzhvbrf",
-"src": [
-"prettylink"
-]
-},
-"/zadost-o-pujcku/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/zaplo-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=372&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/zaplo-na-splatky-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=372&aff_id=18313",
-"src": [
-"prettylink"
-]
-},
-"/zasady-cookies/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/zasady-ochrany-osobnich-udaju/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"rest",
-"sitemap"
-]
-},
-"/ziskejte-500-kc-bonus-s-twisto-cz-specialni-nabidka-pro-nove-klienty": {
-"status": 301,
-"location": "/pujcky/twisto-pujcka/",
-"src": [
-"php301"
-],
-"php_target": "/pujcky/twisto-pujcka/"
-},
-"/ziskejte-500-kc-bonus-s-twisto-cz-specialni-nabidka-pro-nove-klienty/": {
-"status": 301,
-"location": "/pujcky/twisto-pujcka/",
-"src": [
-"gsc",
-"php301"
-],
-"php_target": "/pujcky/twisto-pujcka/"
-},
-"/zivotni-minimum/": {
-"status": 200,
-"location": "",
-"src": [
-"footer",
-"gsc",
-"nav",
-"rest",
-"sitemap"
-]
-},
-"/zivotni-pojisteni/": {
-"status": 301,
-"location": "/pojisteni/zivotni-pojisteni/",
-"src": [
-"php301"
-],
-"php_target": "/pojisteni/zivotni-pojisteni/"
-},
-"/zonky-cz": {
-"status": 307,
-"location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=917&aff_id=18313",
-"src": [
-"prettylink"
-]
-}
+ "/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/%C3%9A%C4%8Dty%20a%20karty/mkonto/": {
+  "status": 301,
+  "location": "/ucty-a-karty/mkonto/",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/%C3%9A%C4%8Dty%20a%20karty/podnikatelsky-ucet/": {
+  "status": 301,
+  "location": "/ucty-a-karty/podnikatelsky-ucet/",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/%C3%9A%C4%8Dty%20a%20karty/raiffeisenbank-cz-bezny-ucet/": {
+  "status": 301,
+  "location": "/ucty-a-karty/raiffeisenbank-cz-bezny-ucet/",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/5-kroku-jak-si-uspesne-sestavit-financni-plan/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/KB": {
+  "status": 307,
+  "location": "https://www.kb.cz/cs/obcane/pujcky/osobni-pujcka",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/acema-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=776&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/airbank-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=788&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/airbnb-vs-dlouhodoby-pronajem/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/akce-mutumutu-ziskejte-poukaz-na-sportovni-vybaveni-v-hodnote-3-000-kc/": {
+  "status": 301,
+  "location": "/pujcky/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/pujcky/"
+ },
+ "/aktivni-vs-pasivni-investovani-ktera-strategie-je-dlouhodobe-uspesnejsi/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/americka-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/avafin-cz": {
+  "status": 307,
+  "location": "https://www.avafin.cz/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/axa-cz": {
+  "status": 307,
+  "location": "https://www.tkqlhce.com/click-100784973-12585181",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/bankerat-cz": {
+  "status": 307,
+  "location": "https://www.bankerat.cz/?referent=74722",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/bezpecne-pujcky-online-jak-vpn-chrani-vase-osobni-udaje/": {
+  "status": 301,
+  "location": "/uvery/pujcky-online/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/uvery/pujcky-online/"
+ },
+ "/birne-com": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=77fb100d",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/bitcoin-jako-zastava-budoucnost-pujcek/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/blokace-platebni-karty-2/": {
+  "status": 301,
+  "location": "/blokace-platebni-karty/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/blokace-platebni-karty/"
+ },
+ "/blokace-platebni-karty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/brrrr-kalkulacka-buy-rehab-rent-refinance-repeat/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/category/caste-dotazy/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/category/kalkulacka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/category/tipy-a-triky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/cebia-cz": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=67e04d9d",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/cena-investicniho-zlata-a-jeji-vyvoj/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/ceska-sporitelna-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/cestovni-pojisteni-srovnani/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/chraneny-ucet/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-delat-kdyz-nemuzu-splacet-pujcku-2/": {
+  "status": 301,
+  "location": "/co-delat-kdyz-nemuzu-splacet-pujcku/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/co-delat-kdyz-nemuzu-splacet-pujcku/"
+ },
+ "/co-delat-kdyz-nemuzu-splacet-pujcku/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-delat-kdyz-vam-hrozi-exekuce-prakticky-pruvodce-krok-za-krokem/": {
+  "status": 301,
+  "location": "/co-je-exekuce-2026/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/co-je-exekuce-2026/"
+ },
+ "/co-delat-kdyz-zamestnavatel-neplati-zdravotni-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-akontace-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-anuita-a-jak-funguje/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-bonita-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-brutto-a-netto/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-exekuce-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-index-sp-500/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/co-je-insolvence-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-lichva-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-likvidita/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/co-je-mikropujcka-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-promlceni-dluhu-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-rentabilita/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/co-je-roe-a-proc-je-dulezite/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/co-je-roi-a-jak-se-pocita-navratnost-investice/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-saldo-a-jak-se-pouziva/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-smenka-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-solus-registry-dluzniku-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-spotrebitelsky-uver-a-jak-funguje/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-to-etf/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/co-je-uver-kompletni-pruvodce-fungovanim-typy-a-riziky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-je-vinkulace/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-se-stane-kdyz-neplatite-socialni-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-se-stane-kdyz-neplatite-zdravotni-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-se-stane-kdyz-nezaplatim-povinne-ruceni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-znamena-nezaopatrene-dite/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/co-znamena-predschvalena-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/coolcredit-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=683&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/creditea-cz": {
+  "status": 307,
+  "location": "https://www.creditea.cz/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/creditgo-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1189&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/crediton-cz": {
+  "status": 307,
+  "location": "https://www.crediton.cz/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/creditportal-cz": {
+  "status": 307,
+  "location": "https://www.creditportal.cz/cs/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/crowdfunding-a-p2p-investice/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/csas-cz": {
+  "status": 307,
+  "location": "https://www.csas.cz/cs/osobni-finance/pujcky/pujcka",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/csob-cz": {
+  "status": 307,
+  "location": "https://www.csob.cz/lide/pujcky/pujcka-na-cokoliv",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/csob-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/csob-pojisteni": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=f5e0f8fb",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/debetni-vs-kreditni-karta-2/": {
+  "status": 301,
+  "location": "/debetni-vs-kreditni-karta/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/debetni-vs-kreditni-karta/"
+ },
+ "/debetni-vs-kreditni-karta/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/dluh-nemusi-byt-spatny-kdy-je-lepsi-pujcit-si-nez-dlouhe-roky-setrit/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/driveto-cz": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=65b4f04b",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/eet/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/eet/eet-off/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/eet/koho-se-tyka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/eet/obory/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/eet/pokladna-a-terminal/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/eet/pokuty-a-kontroly/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/eet/puvodni-eet-vs-eet-2-0/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/eet/registrace/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/epojisteni-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=2&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/ervpojistovna-cz": {
+  "status": 307,
+  "location": "https://www.jdoqocy.com/click-100784973-15727034",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/exekucni-rejstrik/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/expresscash-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=951&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/ferratum-credit": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=732&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/finance/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/fingood-cz": {
+  "status": 307,
+  "location": "https://www.anrdoezrs.net/click-100784973-17299437",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/fio-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/firemni-financovani/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/flexifin-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1408&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/flowpay-cz": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=6194bb0d",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/generaliceska-cz": {
+  "status": 307,
+  "location": "https://www.jdoqocy.com/click-100784973-13930623",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/havarijni-pojisteni-kalkulacka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hazard-a-dluhy/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/herni-pocitac-na-splatky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/home-credit-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=40&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/hypotecni-kalkulacka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hypoteka-bez-dokladani-prijmu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hypoteka-na-byt/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hypoteka-na-druzstevni-byt/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hypoteka-na-rekonstrukci/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hypoteka-na-vystavbu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hypoteka-pro-mlade/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hypoteka-pro-osvc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/hypoteka-vs-najem/": {
+  "status": 301,
+  "location": "/hypoteky/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/hypoteky/"
+ },
+ "/hypoteka-vypocet-a-pozadovany-prijem/": {
+  "status": 301,
+  "location": "/hypoteky/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/hypoteky/"
+ },
+ "/hypoteky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/iban/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/inflace-a-uspory-2/": {
+  "status": 301,
+  "location": "/inflace-a-uspory/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/inflace-a-uspory/"
+ },
+ "/inflace-a-uspory/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/insolvencni-kalkulacka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/investice-do-expirovane-domeny-pruvodce-lukrativnim-ale-riskantnim-byznysem/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/investice/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/investicni-kalkulacka-roi-a-cashflow/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/iphone-na-splatky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-danit-prijmy-z-onlyfans-kdy-musite-podat-danove-priznani-pro-rok-2025/": {
+  "status": 301,
+  "location": "/uvery/pujcka-pro-podnikatele/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/pujcka-pro-podnikatele/"
+ },
+ "/jak-dlouho-trva-schvaleni-pujcky-co-ocekavat-u-ruznych-typu-uveru/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-funguje-studentska-pujcka-detailni-pruvodce-pro-studenty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-investovat-do-akcii-a-co-byste-meli-vedet/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/jak-podat-vypoved-povinneho-ruceni-u-cpp-ceske-podnikatelske-pojistovny/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-probiha-refinancovani-hypoteky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-sehnat-penize-bez-pujcky-prakticke-tipy-a-strategie/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-si-vypocitat-cistou-hodinovou-mzdu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-spravne-napsat-zadost-o-obecni-byt-a-zvysit-sve-sance-na-uspech/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-spravne-vybrat-hotovost-z-bankomatu-v-cr-i-zahranici/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/jak-vypocitat-urok-z-pujcky-jednoduchy-pruvodce/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-zdanit-uroky-z-pujcky-prehledny-navod/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-zjistit-bonus-povinne-ruceni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-zjistit-jestli-dostanete-pujcku/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-zjistit-jestli-mam-zaplacene-povinne-ruceni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-zjistit-jestli-si-na-vas-nekdo-nevzal-pujcku-kompletni-pruvodce/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-zrusit-povinne-ruceni-pri-prodeji-auta/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/jak-zrusit-povinne-ruceni-u-kooperativy/": {
+  "status": 301,
+  "location": "/jak-podat-vypoved-povinneho-ruceni-u-cpp-ceske-podnikatelske-pojistovny/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/jak-podat-vypoved-povinneho-ruceni-u-cpp-ceske-podnikatelske-pojistovny/"
+ },
+ "/jake-banky-se-skryvaji-za-ceskymi-bankovnimi-kody/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/jaky-je-rozdil-mezi-materskou-a-rodicovskou-dovolenou/": {
+  "status": 301,
+  "location": "/kalkulacka-materske-dovolene/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/kalkulacka-materske-dovolene/"
+ },
+ "/kalkulacka-ciste-mzdy-po-zruseni-superhrube-mzdy/": {
+  "status": 301,
+  "location": "/vypocet-ciste-mzdy-mzdova-kalkulacka/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/vypocet-ciste-mzdy-mzdova-kalkulacka/"
+ },
+ "/kalkulacka-fix-flip-koupit-opravit-prodat/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/kalkulacka-inflace-spocitejte-si-jak-vas-inflace-ovlivnuje/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/kalkulacka-invalidniho-duchodu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-materske-dovolene/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-nemocenske/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-odchodu-do-duchodu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-otcovske-dovolene/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-pausalni-dane/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-podpory-v-nezamestnanosti/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-porodneh-kdo-ma-narok-a-jak-o-davku-zadat/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-slozeneho-uroceni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulacka-vdovskeho-duchodu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kalkulator-pojisteni-auta": {
+  "status": 307,
+  "location": "https://www.anrdoezrs.net/click-100784973-15616422",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/kalkulator-pujcky": {
+  "status": 307,
+  "location": "https://www.kqzyfj.com/click-100784973-15616421",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/kamali-cz": {
+  "status": 307,
+  "location": "https://www.kamali.cz/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/kategorie-vozidel-kompletni-prehled-a-jejich-vyznam/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kb-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kb-zadost": {
+  "status": 307,
+  "location": "https://www.kb.cz/cs/obcane/pujcky/osobni-pujcka",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/kde-koupit-slovenskou-dalnicni-znamku-kompletni-pruvodce/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kde-mi-pujci/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kdo-plati-zdravotni-pojisteni-kdyz-jste-na-nemocenske/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kdo-plati-zdravotni-pojisteni-kdyz-jste-na-rodicovske-dovolene/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kdy-si-muzete-vzit-pujcku-po-insolvenci-kompletni-pruvodce/": {
+  "status": 301,
+  "location": "/uvery/pujcka-po-insolvenci/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/uvery/pujcka-po-insolvenci/"
+ },
+ "/klik-cz": {
+  "status": 307,
+  "location": "https://www.anrdoezrs.net/click-100784973-15024026",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/kolik-si-pujcit-podle-prijmu-2/": {
+  "status": 301,
+  "location": "/kolik-si-pujcit-podle-prijmu/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/kolik-si-pujcit-podle-prijmu/"
+ },
+ "/kolik-si-pujcit-podle-prijmu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kolik-stoji-povinne-ruceni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kolik-stoji-ridicsky-prukaz-na-motorku-kompletni-prehled-nakladu-v-roce-2025/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kolik-stoji-zdravotni-pojisteni-v-cr-prehled-podle-platcu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kompletni-pruvodce-povinnou-vybavou-motoroveho-vozidla-v-cr-pro-rok-2025/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/konsolidace-nebankovnich-pujcek-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/konsolidace-pujcek-bez-registru-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/konsolidace-pujcek/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/kryptomeny/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/mbank-cz": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=cb64a4ba",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/mobilni-tarify/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/moneta-cz": {
+  "status": 307,
+  "location": "https://www.moneta.cz/pujcky-a-uvery/pujcka-na-cokoliv",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/moneta-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/movinero-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1305&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/musim-platit-povinne-ruceni-kdyz-s-autem-nejezdim/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/mutumutu-cz": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=74eab778",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/nebankovni-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/nebankovni-pujcka-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/nejlepsi-pojisteni-auta-do-zahranici-jak-vybrat-a-na-co-si-dat-pozor/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/nemovitost-vs-sp-500-akcie/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/nezabavitelna-castka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/novinky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/novinky/page/7/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/o-nas/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/odhad-nemovitosti-kolik-stoji-kde-ho-ziskat-zdarma-a-co-byste-meli-vedet/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/odstoupeni-od-smlouvy-o-pujcce-2/": {
+  "status": 301,
+  "location": "/odstoupeni-od-smlouvy-o-pujcce/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/odstoupeni-od-smlouvy-o-pujcce/"
+ },
+ "/odstoupeni-od-smlouvy-o-pujcce/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/openfactor-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1397&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/operativni-leasing-vs-uver-na-auto-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/operativni-leasing/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/penzijni-sporeni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/petexpert-cz": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=ce2e382f",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/podnikatelsky-uver-bez-registru-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/podnikatelsky-uver/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistenapujcka-cz": {
+  "status": 307,
+  "location": "https://proficredit.cz/osobni-pujcka",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/pojisteni-auta-online-jak-na-to-na-co-si-dat-pozor-a-jak-usetrit/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojisteni-cz": {
+  "status": 307,
+  "location": "https://online.pojisteni.cz/?ap=kF9fzt",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/pojisteni-domacich-mazlicku/": {
+  "status": 301,
+  "location": "/pojisteni/pojisteni-domacich-mazlicku/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/pojisteni/pojisteni-domacich-mazlicku/"
+ },
+ "/pojisteni-domacnosti-a-nemovitosti/": {
+  "status": 301,
+  "location": "/pojisteni/pojisteni-domacnosti/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/pojisteni/pojisteni-domacnosti/"
+ },
+ "/pojisteni-dronu-proc-je-hazard-letat-bez-nej-a-kdy-je-ze-zakona-povinne/": {
+  "status": 301,
+  "location": "/pojisteni/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/pojisteni/"
+ },
+ "/pojisteni-odpovednosti-zamestnance/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojisteni-schopnosti-splacet-uver-2/": {
+  "status": 301,
+  "location": "/pojisteni-schopnosti-splacet-uver/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/pojisteni-schopnosti-splacet-uver/"
+ },
+ "/pojisteni-schopnosti-splacet-uver/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/cestovni-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/havarijni-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/pojisteni-domacich-mazlicku/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term"
+  ]
+ },
+ "/pojisteni/pojisteni-domacnosti/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/pojisteni-elektrokolobezky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/pojisteni-kybernetickych-rizik/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/pojisteni-nemovitosti/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/pojisteni-odpovednosti/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/pojisteni-pro-cizince/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/pojisteni-pro-podnikatele/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/povinne-ruceni-motocykl/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/povinne-ruceni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/srovnavac-pojisteni": {
+  "status": 301,
+  "location": "/srovnavac-pojisteni/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/srovnavac-pojisteni/"
+ },
+ "/pojisteni/srovnavac-pojisteni/": {
+  "status": 301,
+  "location": "/srovnavac-pojisteni/",
+  "src": [
+   "gsc",
+   "php301",
+   "rest-term"
+  ],
+  "php_target": "/srovnavac-pojisteni/"
+ },
+ "/pojisteni/urazove-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/pojisteni/zivotni-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term"
+  ]
+ },
+ "/pojistovna/axa-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/csob-pojistovna/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/epojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/erv-evropska-pojistovna/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/generali-ceska-pojistovna/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/klik-cz/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/mutumutu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/petexpert/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/pojisteni-cz/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/rixo-cz/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/slavia-pojistovna/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pojistovna/top-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/portu": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=d8a5d6b0",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/povinne-ruceni-kalkulacka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pravidlo-4-jak-si-zajistit-prisun-penez-do-konce-zivota/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/predcasne-splaceni-pujcky-2/": {
+  "status": 301,
+  "location": "/predcasne-splaceni-pujcky/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/predcasne-splaceni-pujcky/"
+ },
+ "/predcasne-splaceni-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/predschvaleni-hypoteky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/prehled-clanku/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/proc-si-lide-berou-pujcky-duvody-potreby-a-rizika/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/promo/bezne-ucty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/promo/debetni-karty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/promo/detske-ucty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/promo/kreditni-karty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/promo/podnikatelske-ucty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/promo/sporici-ucty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/promo/studentske-ucty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/provident-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1415&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/prvni-pujcka-zdarma-kde-ji-ziskat-a-na-co-si-dat-pozor/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/prvni-pujcka-zdarma-kde-ji-ziskate-a-na-co-si-dat-pozor/": {
+  "status": 404,
+  "location": "",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/pujcimevsem-cz": {
+  "status": 307,
+  "location": "https://www.pujcimevsem.cz/ziskat-pujcku/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/pujcka-10000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-100000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-1000000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-20000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-200000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-30000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-300000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-5000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-50000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-500000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-bez-dolozeni-prijmu-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-bez-registru-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-bez-volani-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-na-auto-bez-registru-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-na-auto-kompletni-pruvodce-financovanim-vaseho-vysneneho-vozu/": {
+  "status": 301,
+  "location": "/uvery/autopujcka/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/autopujcka/"
+ },
+ "/pujcka-na-ruku-bez-uctu-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-na-vyplaceni-dluhu-bez-zastavy-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-na-vyplaceni-exekuce-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-plus-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1485&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/pujcka-pro-cizince-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-pro-dluzniky-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-pro-duchodce-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-pro-nezamestnane-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-pro-osvc-bez-danoveho-priznani-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-v-exekuci-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcka-v-insolvenci-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky-pro-hrace-kasina-co-musite-vedet/": {
+  "status": 301,
+  "location": "/uvery/pujcky-pro-dluzniky/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/uvery/pujcky-pro-dluzniky/"
+ },
+ "/pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/acema-credit-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/air-bank-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/bankerat-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/ceska-sporitelna/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/cofidis-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/cool-credit-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/creditea-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/creditgo-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/crediton-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/creditportal-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/csob-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/expresscash-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/fair-credit-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/ferratum-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/fio-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/flexifin-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/home-credit-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/kamali-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/komercni-banka-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/mbank-mpujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/moneta-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/movinero-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/open-factor-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/pojistena-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/provident-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/pujcimevsem/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/pujcka-plus/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/raiffeisenbank-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/razdva-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/simfina-fajnpujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/skip-pay-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/soscredit-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/trinity-bank-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/twisto-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/unicredit-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/viasms-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/vistacredit-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/zaplo-na-splatky": {
+  "status": 301,
+  "location": "/pujcky/zaplo-pujcka/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/pujcky/zaplo-pujcka/"
+ },
+ "/pujcky/zaplo-na-splatky/": {
+  "status": 301,
+  "location": "/pujcky/zaplo-pujcka/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/pujcky/zaplo-pujcka/"
+ },
+ "/pujcky/zaplo-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/pujcky/zonky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/raiffeisenbank-cz": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=5b4b99ee",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/rakouska-dalnicni-znamka-2026-kompletni-pruvodce-pro-ridice/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/razdvapujcka-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1267&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/rb-pujcka": {
+  "status": 307,
+  "location": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=5b4b99ee",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/recenze-poskytovatelu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/refinancovani-nebankovni-pujcky-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/refinancovani-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/revolvingovy-uver/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/rixo-cz": {
+  "status": 307,
+  "location": "https://www.rixo.cz/?a_box=g99c29cb&a_cam=1",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/robo-poradci-a-investicni-platformy/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/rozdil-pujcka-a-uver-2/": {
+  "status": 301,
+  "location": "/rozdil-pujcka-a-uver/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/rozdil-pujcka-a-uver/"
+ },
+ "/rozdil-pujcka-a-uver/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/rpsn-kalkulacka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/skip-pay-cz": {
+  "status": 307,
+  "location": "https://skippay.cz/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/skutecna-cena-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/brki/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/fixacni-obdobi-hypoteky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/hypotecni-uver/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/mimoradna-splatka-hypoteky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/nrki/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/offsetova-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/podpojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/preklenovaci-uver/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/refixace-hypoteky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/reverzni-hypoteka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/uverova-smlouva/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/uznani-dluhu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/zastavce/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/slovnik/zastavni-pravo-k-nemovitosti/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/soscredit-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=887&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/spocitejte-si-rodicovsky-prispevek/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/sporeni-do-prasatka-se-nevyplaci-jak-se-vyhnout-poplatkum-za-vklad-minci/": {
+  "status": 301,
+  "location": "/uvery/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uvery/"
+ },
+ "/sporeni-pro-deti/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/srovnani-pujcek/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/srovnavac-pojisteni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/srovnejto-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=592&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/stavebni-sporeni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/svatba-a-bydleni-na-uver/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/svycarska-dalnicni-znamka-2025-kompletni-pruvodce/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/svycarska-pujcka-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/tag/betting/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term"
+  ]
+ },
+ "/tag/gambling/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term"
+  ]
+ },
+ "/tag/game/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term"
+  ]
+ },
+ "/tag/prediction/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term"
+  ]
+ },
+ "/tag/sport/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term"
+  ]
+ },
+ "/telefonni-predvolby-do-zahranici-jak-funguji-a-na-co-si-dat-pozor/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/terminovany-vklad/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/tipy-jak-zbohatnout-a-udrzet-si-bohatstvi-pouceni-z-zivota-milionaru/": {
+  "status": 301,
+  "location": "/slovnik/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/slovnik/"
+ },
+ "/top-pojisteni-cz": {
+  "status": 307,
+  "location": "https://www.top-pojisteni.cz/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/twisto-cz": {
+  "status": 307,
+  "location": "/pujcky/twisto-pujcka/",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/ucty-a-karty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/ucty-a-karty/kreditni-karta-style-s-cashbackem/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/ucty-a-karty/mkonto/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/ucty-a-karty/podnikatelsky-ucet/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/ucty-a-karty/raiffeisenbank-cz-bezny-ucet/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/ukonceni-zivnosti-kam-hlasit-jak-postupovat-a-jake-hrozi-sankce-za-nedodrzeni-povinnosti/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/uver-pro-sro-2026/": {
+  "status": 301,
+  "location": "/uver-pro-zacinajici-podnikatele-2026/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/uver-pro-zacinajici-podnikatele-2026/"
+ },
+ "/uver-pro-zacinajici-podnikatele-2026/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/uvery/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/uvery/autopujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/bankovni-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/bezurocna-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/dlouhodoba-pujcka-pro-dluzniky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/dlouhodoba-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/kratkodobe-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/nebankovni-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/p2p-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/prvni-pujcka-zdarma/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-bez-volani/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-na-bydleni/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-na-dovolenou/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-na-ruku-bez-uctu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-na-vanoce/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-od-soukrome-osoby/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-po-insolvenci/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-pro-dluzniky-v-registru/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-pro-podnikatele/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-pro-studenty/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-ve-zkusebni-dobe/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcka-zdarma/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-bez-dolozeni-prijmu/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-bez-registru/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-ihned/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-na-cokoliv/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-na-materske-dovolene/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-na-op/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-na-ruku/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-online/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-pred-vyplatou/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-pro-cizince/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-pro-dluzniky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-v-exekuci/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-v-hotovosti/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/pujcky-v-insolvenci/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/rychle-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/sms-pujcky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "nav",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/uvery/tesco-pujcka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest-term",
+   "sitemap"
+  ]
+ },
+ "/vanoce-na-dluh/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/via-sms-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=86&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/vistacredit-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1229&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/vseobecne-obchodni-podminky/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/vybaveni-domacnosti-financovani/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/vypis-z-registru-dluzniku-2/": {
+  "status": 301,
+  "location": "/vypis-z-registru-dluzniku/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/vypis-z-registru-dluzniku/"
+ },
+ "/vypis-z-registru-dluzniku/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/vypocet-ciste-mzdy-mzdova-kalkulacka/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/vyse-pujcky/1-200-000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/vyse-pujcky/25-000-kc/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/wp-content/uploads/2024/12/Home-Credit-pujcka.png": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/wp-content/uploads/2024/12/zaplo-removebg-preview.png": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/wp-content/uploads/2024/12/zonkylogo-removebg-preview.png": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "gsc"
+  ]
+ },
+ "/xtb": {
+  "status": 307,
+  "location": "https://invite.xtb.com/invite?referral_code=Huy-pzhvbrf",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/zadost-o-pujcku/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/zaplo-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=372&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/zaplo-na-splatky-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=372&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/zasady-cookies/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/zasady-ochrany-osobnich-udaju/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/ziskejte-500-kc-bonus-s-twisto-cz-specialni-nabidka-pro-nove-klienty": {
+  "status": 301,
+  "location": "/pujcky/twisto-pujcka/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/pujcky/twisto-pujcka/"
+ },
+ "/ziskejte-500-kc-bonus-s-twisto-cz-specialni-nabidka-pro-nove-klienty/": {
+  "status": 301,
+  "location": "/pujcky/twisto-pujcka/",
+  "src": [
+   "gsc",
+   "php301"
+  ],
+  "php_target": "/pujcky/twisto-pujcka/"
+ },
+ "/zivotni-minimum/": {
+  "status": 200,
+  "location": "",
+  "src": [
+   "footer",
+   "gsc",
+   "nav",
+   "rest",
+   "sitemap"
+  ]
+ },
+ "/zivotni-pojisteni/": {
+  "status": 301,
+  "location": "/pojisteni/zivotni-pojisteni/",
+  "src": [
+   "php301"
+  ],
+  "php_target": "/pojisteni/zivotni-pojisteni/"
+ },
+ "/zonky-cz": {
+  "status": 307,
+  "location": "https://espolupracecz.go2cloud.org/aff_c?offer_id=917&aff_id=18313",
+  "src": [
+   "prettylink"
+  ]
+ },
+ "/uznani-dluhu/": {
+  "status": 301,
+  "location": "https://uverko.cz/slovnik/uznani-dluhu/",
+  "src": [
+   "links"
+  ]
+ },
+ "/pojisteni/odpovednost/": {
+  "status": 404,
+  "location": "",
+  "src": [
+   "links"
+  ]
+ }
 }

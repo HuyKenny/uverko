@@ -3298,5 +3298,155 @@
 "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "modified": null,
 "date": null
+},
+{
+"path": "/vyse-pujcky/130-000-kc/",
+"file": "vyse-pujcky__130-000-kc.json",
+"kind": "extra",
+"title": "130 000 Kč | Úvěrko",
+"h1": "130 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/1-500-000-kc/",
+"file": "vyse-pujcky__1-500-000-kc.json",
+"kind": "extra",
+"title": "1 500 000 Kč | Úvěrko",
+"h1": "1 500 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/20-000-kc/",
+"file": "vyse-pujcky__20-000-kc.json",
+"kind": "extra",
+"title": "20 000 Kč | Úvěrko",
+"h1": "20 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/2-500-000-kc/",
+"file": "vyse-pujcky__2-500-000-kc.json",
+"kind": "extra",
+"title": "2 500 000 Kč | Úvěrko",
+"h1": "2 500 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/250-000-kc/",
+"file": "vyse-pujcky__250-000-kc.json",
+"kind": "extra",
+"title": "250 000 Kč | Úvěrko",
+"h1": "250 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/30-000-kc/",
+"file": "vyse-pujcky__30-000-kc.json",
+"kind": "extra",
+"title": "30 000 Kč | Úvěrko",
+"h1": "30 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/40-000-kc/",
+"file": "vyse-pujcky__40-000-kc.json",
+"kind": "extra",
+"title": "40 000 Kč | Úvěrko",
+"h1": "40 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/50-000-000-kc/",
+"file": "vyse-pujcky__50-000-000-kc.json",
+"kind": "extra",
+"title": "50 000 000 Kč | Úvěrko",
+"h1": "50 000 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/5-000-000-kc/",
+"file": "vyse-pujcky__5-000-000-kc.json",
+"kind": "extra",
+"title": "5 000 000 Kč | Úvěrko",
+"h1": "5 000 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/60-000-kc/",
+"file": "vyse-pujcky__60-000-kc.json",
+"kind": "extra",
+"title": "60 000 Kč | Úvěrko",
+"h1": "60 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/800-000-kc/",
+"file": "vyse-pujcky__800-000-kc.json",
+"kind": "extra",
+"title": "800 000 Kč | Úvěrko",
+"h1": "800 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/vyse-pujcky/80-000-kc/",
+"file": "vyse-pujcky__80-000-kc.json",
+"kind": "extra",
+"title": "80 000 Kč | Úvěrko",
+"h1": "80 000 Kč",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": null,
+"date": null
+},
+{
+"path": "/author/admin/",
+"file": "author__admin.json",
+"kind": "extra",
+"title": "Jan | Úvěrko",
+"h1": "Autor: Jan",
+"robots": "follow, noindex",
+"modified": null,
+"date": null
+},
+{
+"path": "/author/admin/page/2/",
+"file": "author__admin__page__2.json",
+"kind": "extra",
+"title": "Jan | Úvěrko | Strana 2 z 3",
+"h1": "Autor: Jan",
+"robots": "follow, noindex",
+"modified": null,
+"date": null
+},
+{
+"path": "/author/admin/page/3/",
+"file": "author__admin__page__3.json",
+"kind": "extra",
+"title": "Jan | Úvěrko | Strana 3 z 3",
+"h1": "Autor: Jan",
+"robots": "follow, noindex",
+"modified": null,
+"date": null
 }
 ]
