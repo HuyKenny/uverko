@@ -12,12 +12,37 @@ interface Props {
 }
 const { page, shell, main, bodyClass } = Astro.props;
 const canonical = page.canonical ? (page.canonical.startsWith('http') ? page.canonical : SITE + page.canonical) : '';
-const ld = (page.ld || []).map((j) => JSON.stringify(j).replace(/</g, '\\u003c'));
-const social = page.social || [];
+// Rank Math printed og/twitter title and description equal to the page's; keep them equal after an override.
+const SYNC: Record<string, string | undefined> = {
+	'og:title': page.title, 'twitter:title': page.title,
+	'og:description': page.description, 'twitter:description': page.description,
+};
+// Content changed here (src/data/content) carries its own modified date.
+const modIso = shell.modified ? `${shell.modified}T09:00:00+01:00` : '';
+const social = (page.social || []).map(([a, k, v]) => {
+	if (SYNC[k]) return [a, k, SYNC[k]!];
+	if (modIso && (k === 'article:modified_time' || k === 'og:updated_time')) return [a, k, modIso];
+	return [a, k, v];
+});
 // Pagefind indexes only what Google may index
 const indexable = !/noindex/i.test(page.robots || '');
 const mainHtml = (main ?? shell.main).replace(/^<main\b/, indexable ? '<main data-pagefind-body' : '<main');
 const body = wpHeader + mainHtml + shell.tail;
+// page.ld is every JSON-LD block of the live page, head and body; the body ones are already inside `body`.
+// Printing them again in <head> doubled BreadcrumbList/FAQPage on ~100 pages — keep only what the body lacks.
+const ldTypes = (x: any) => (x['@graph'] || [x]).map((g: any) => [].concat(g['@type']).join('+'));
+const bodyLd = new Set(
+	[...body.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap((m) => {
+		try { return ldTypes(JSON.parse(m[1])); } catch { return []; }
+	}),
+);
+const ld = (page.ld || [])
+	.filter((j) => !ldTypes(j).every((t: string) => bodyLd.has(t)))
+	.map((j) => {
+		let s = JSON.stringify(j);
+		if (modIso) s = s.replace(/"dateModified":"[^"]*"/g, `"dateModified":"${modIso}"`);
+		return s.replace(/</g, '\\u003c');
+	});
 ---
 <!doctype html>
 <html lang="cs" prefix="og: https://ogp.me/ns#">
