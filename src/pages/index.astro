@@ -8,10 +8,18 @@ const page = byPath.get('/')!;
 const h = page.hero;
 const count = providers.length;
 const verified = providers.filter((p) => p.rpsn !== null && p.overeno).length;
+// Situation tiles: the old 3D renders give way to one calm line icon each (text and links unchanged).
+const ICON: Record<string, string> = {
+	'nebankovni-pujcky': 'penezenka', 'pujcky-bez-dolozeni-prijmu': 'doklad', 'pujcky-na-op': 'uzivatel', 'pujcky-pro-dluzniky': 'vahy',
+	'pujcky-bez-registru': 'stit', 'pujcka-po-insolvenci': 'graf', 'pujcky-ihned': 'blesk', 'pujcky-v-exekuci': 'kladivko',
+};
+const body = page.body_html.replace(
+	/(<a data-situace="([^"]+)"[^>]*>)<img[^>]*src="\/img\/v5\/[^"]+"[^>]*\/?>/g,
+	(_m, a, slug) => `${a}<svg class="sit-ic" aria-hidden="true"><use href="#uv-${ICON[slug] || 'penize'}"></use></svg>`,
+);
 ---
 <Base page={page}>
 	<section class="home-hero">
-		<div class="home-blob" aria-hidden="true"></div>
 		<div class="wrap home-hero-in">
 			<div class="home-hero-text">
 				<span class="hero-kicker">{h.kicker}</span>
@@ -22,9 +30,10 @@ const verified = providers.filter((p) => p.rpsn !== null && p.overeno).length;
 					<li><svg class="uv-i" aria-hidden="true"><use href="#uv-stit"></use></svg>RPSN ověřené u zdroje ({verified}×)</li>
 					<li><svg class="uv-i" aria-hidden="true"><use href="#uv-penize"></use></svg>Zdarma a nezávazně</li>
 				</ul>
+				<img class="home-mascot" src="/img/jezek/ahoj.svg" alt="" width="190" height="190" />
 			</div>
 			<div class="home-hero-tool" set:html={h.extra_html} />
 		</div>
 	</section>
-	<div class="home-body page--home" set:html={page.body_html} />
+	<div class="home-body page--home" set:html={body} />
 </Base>

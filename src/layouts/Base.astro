@@ -31,7 +31,7 @@ const needs = new Set([...(page.scripts || []), ...scripts].filter((s) => s !== 
 	{page.robots && <meta name="robots" content={page.robots} />}
 	{canonical && <link rel="canonical" href={canonical} />}
 	{social.map(([attr, key, content]) => attr === 'property' ? <meta property={key} content={content} /> : <meta name={key} content={content} />)}
-	<link rel="preload" href="/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="preload" href="/fonts/zilla-slab-600-latin.woff2" as="font" type="font/woff2" crossorigin />
 	<link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />

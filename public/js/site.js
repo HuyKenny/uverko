@@ -26,7 +26,11 @@
 		}
 	}
 	function initMenu() {
-		var menu = $('[data-menu]'), hledani = $('[data-search]');
+		var menu = $('[data-menu]'), hledani = $('[data-search]'), hlava = $('.hd');
+		if (hlava) {
+			var stin = function () { hlava.classList.toggle('is-scrolled', window.scrollY > 4); };
+			window.addEventListener('scroll', stin, { passive: true }); stin();
+		}
 		$$('[data-open-menu]').forEach(function (b) { b.addEventListener('click', function () { prepni(menu, true, b); }); });
 		$$('[data-close-menu]').forEach(function (b) { b.addEventListener('click', function () { prepni(menu, false); }); });
 		$$('[data-open-search]').forEach(function (b) { b.addEventListener('click', function () { prepni(hledani, true, b); }); });
