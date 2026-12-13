@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"kolik-stoji-pujcka-50000-kc-celkem\">Kolik stojí půjčka 50 000 Kč celkem</h2><p>Splátka je jen polovina příběhu. Rozhoduje, kolik za celou dobu vrátíte. U 50 000 Kč na tři roky je rozdíl mezi nejlevnější a nejdražší nabídkou z tabulky výše zhruba <strong>3 082 Kč</strong>.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Poskytovatel (RPSN)</th><th>24 měsíců</th><th>36 měsíců</th><th>48 měsíců</th></tr></thead><tbody><tr><td><a href=\"/pujcky/moneta-pujcka/\">MONETA</a> (4,99 %)</td><td>52 640 Kč<br><small>navíc 2 640 Kč</small></td><td>53 940 Kč<br><small>navíc 3 940 Kč</small></td><td>55 259 Kč<br><small>navíc 5 259 Kč</small></td></tr><tr><td><a href=\"/pujcky/ceska-sporitelna/\">Česká spořitelna</a> (7,33 %)</td><td>53 907 Kč<br><small>navíc 3 907 Kč</small></td><td>55 851 Kč<br><small>navíc 5 851 Kč</small></td><td>57 839 Kč<br><small>navíc 7 839 Kč</small></td></tr><tr><td><a href=\"/pujcky/air-bank-pujcka/\">Air Bank</a> (8,74 %)</td><td>54 679 Kč<br><small>navíc 4 679 Kč</small></td><td>57 022 Kč<br><small>navíc 7 022 Kč</small></td><td>59 428 Kč<br><small>navíc 9 428 Kč</small></td></tr></tbody></table></div><p class=\"uverko-sub\">Celkem vrátíte = orientační splátka × počet měsíců, stejný výpočet jako v tabulce poskytovatelů. Bez poplatků za pojištění a dalších služeb, skutečnou částku ukáže smlouva.</p><h2 id=\"pujcka-50000-kc-bez-dolozeni-prijmu\">Půjčka 50 000 Kč bez doložení příjmů</h2><p>„Bez doložení příjmů“ neznamená, že se poskytovatel na příjem neptá. Každý věřitel musí podle zákona o spotřebitelském úvěru (257/2016 Sb.) před podpisem posoudit, jestli půjčku zvládnete splácet. Místo potvrzení od zaměstnavatele ale příjem ověří jinak: z výpisu z účtu, přes bankovní identitu nebo nahlédnutím do registrů dlužníků. Na 50 tisíc to u většiny online poskytovatelů stačí.</p><p>Přehled poskytovatelů, kteří papírové potvrzení nechtějí, najdete v srovnání <a href=\"/uvery/pujcky-bez-dolozeni-prijmu/\">půjčky bez doložení příjmu</a>. Pokud máte jen občanku a účet, podívejte se na <a href=\"/uvery/pujcky-na-op/\">půjčky na OP</a>.</p><h2 id=\"nebankovni-pujcka-50000-kc\">Nebankovní půjčka 50 000 Kč</h2><p>Nebankovní společnosti schvalují častěji i lidem, které banka odmítne, za cenu vyššího RPSN. Než podepíšete, ověřte tři věci:</p><ul><li><strong>licenci ČNB:</strong> poskytovatel spotřebitelských úvěrů musí být v seznamu regulovaných subjektů ČNB, bez licence půjčovat nesmí,</li><li><strong>RPSN a celkovou částku k zaplacení</strong> ve formuláři se standardními informacemi o spotřebitelském úvěru, který vám musí dát před podpisem,</li><li><strong>poplatky předem:</strong> serióznímu poskytovateli nic neplatíte dřív, než dostanete peníze.</li></ul><p>Srovnání podle ověřeného RPSN je v přehledu <a href=\"/uvery/nebankovni-pujcky/\">nebankovní půjčky</a>. Potřebujete peníze ještě dnes? <a href=\"/uvery/pujcky-ihned/\">Půjčky ihned</a> ukazují, kdo posílá peníze okamžitou platbou.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Dostanu půjčku 50 000 Kč bez doložení příjmů?",
+   "a": "Ano, většina online poskytovatelů nechce potvrzení od zaměstnavatele. Příjem si ale ověří jinak, třeba z výpisu z účtu nebo přes bankovní identitu, protože schopnost splácet posoudit musí."
+  },
+  {
+   "q": "Kolik zaplatím za půjčku 50 000 Kč celkem?",
+   "a": "U nejlevnější nabídky z přehledu (MONETA, RPSN 4,99 %) vrátíte za 36 měsíců orientačně 53 940 Kč, u Air Bank (RPSN 8,74 %) 57 022 Kč."
+  }
+ ]
+}

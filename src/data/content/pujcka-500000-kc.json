@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"kolik-stoji-pujcka-500000-kc-celkem\">Kolik stojí půjčka 500 000 Kč celkem</h2><p>Splátka je jen polovina příběhu. Rozhoduje, kolik za celou dobu vrátíte. U 500 000 Kč na sedm let je rozdíl mezi nejlevnější a nejdražší nabídkou z tabulky výše zhruba <strong>286 371 Kč</strong>.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Poskytovatel (RPSN)</th><th>60 měsíců</th><th>84 měsíců</th><th>96 měsíců</th></tr></thead><tbody><tr><td><a href=\"/pujcky/moneta-pujcka/\">MONETA</a> (4,99 %)</td><td>566 000 Kč<br><small>navíc 66 000 Kč</small></td><td>593 427 Kč<br><small>navíc 93 427 Kč</small></td><td>607 448 Kč<br><small>navíc 107 448 Kč</small></td></tr><tr><td><a href=\"/pujcky/ceska-sporitelna/\">Česká spořitelna</a> (7,33 %)</td><td>598 718 Kč<br><small>navíc 98 718 Kč</small></td><td>640 689 Kč<br><small>navíc 140 689 Kč</small></td><td>662 329 Kč<br><small>navíc 162 329 Kč</small></td></tr><tr><td><a href=\"/pujcky/acema-credit-pujcka/\">Acema Credit</a> (17,88 %)</td><td>759 846 Kč<br><small>navíc 259 846 Kč</small></td><td>879 798 Kč<br><small>navíc 379 798 Kč</small></td><td>943 225 Kč<br><small>navíc 443 225 Kč</small></td></tr></tbody></table></div><p class=\"uverko-sub\">Celkem vrátíte = orientační splátka × počet měsíců, stejný výpočet jako v tabulce poskytovatelů. Bez poplatků za pojištění a dalších služeb, skutečnou částku ukáže smlouva.</p><h2 id=\"pujcka-500000-kc-bez-ruceni\">Půjčka 500 000 Kč bez ručení</h2><p>500 000 Kč vám bez ručení nemovitostí a bez ručitele půjčí MONETA, Raiffeisenbank, Komerční banka, Zonky, Česká spořitelna, Air Bank a ČSOB: všichni mají v tabulce výše horní hranici půjčky 500 000 Kč nebo víc. Banka u takové částky vždy prověří příjem a registry dlužníků a bude chtít výpis z účtu nebo potvrzení o příjmu. Nebankovní poskytovatelé bez zástavy obvykle končí kolem 250 000 Kč, vyšší částky půjčují se zástavou nemovitosti (například Acema Credit).</p><p>Jde-li o bydlení, porovnejte i <a href=\"/uvery/pujcka-na-bydleni/\">půjčku na bydlení</a> a <a href=\"/slovnik/hypotecni-uver/\">hypoteční úvěr</a>. Bankovní úvěr zajištěný nemovitostí má obvykle nižší úrok a delší splatnost než neúčelová půjčka, vyřízení ale trvá déle a nemovitost jde do zástavy.</p><h2 id=\"pujcka-500000-kc-ihned\">Půjčka 500 000 Kč ihned</h2><p>U bankovní půjčky na 500 000 Kč dostanete předběžné schválení online během několika minut, pokud se přihlásíte bankovní identitou a banka vidí váš příjem. Peníze pak chodí na účet ještě týž den nebo následující pracovní den. Stávající klienti banky to mají nejrychlejší, protože nedokládají výpisy. U nové banky počítejte s jedním až dvěma pracovními dny.</p><p>Máte víc menších půjček? Zvažte <a href=\"/konsolidace-pujcek/\">konsolidaci půjček</a>, jednu splátku s nižším úrokem. Celé srovnání bank je v přehledu <a href=\"/uvery/bankovni-pujcky/\">bankovní půjčky</a>.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Půjčí mi banka 500 000 Kč bez ručení?",
+   "a": "Ano, pokud máte dostatečný a doložitelný příjem a čisté registry. Neúčelovou půjčku 500 000 Kč bez zástavy nabízí většina velkých bank, schopnost splácet si ale vždy ověří."
+  },
+  {
+   "q": "Kolik zaplatím za půjčku 500 000 Kč celkem?",
+   "a": "U nejlevnější nabídky z přehledu (MONETA, RPSN 4,99 %) vrátíte za 84 měsíců orientačně 593 427 Kč, u Acema Credit (RPSN 17,88 %) 879 798 Kč."
+  }
+ ]
+}

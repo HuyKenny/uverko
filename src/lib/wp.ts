@@ -4,9 +4,10 @@
 //
 // New content since the migration lives apart from the snapshot, in src/data/content/<same name>.json:
 //   { "modified": "2026-12-10", "insert": [{ "before" | "after": "<exact HTML anchor>", "html": "…" }],
-//     "faq": [{ "q": "…", "a": "…" }] }
-// Anchors must occur exactly once (the build fails otherwise); FAQ items go to the visible accordion and to
-// the page's inline FAQPage JSON-LD.
+//     "replace": [{ "find": "<exact HTML>", "html": "…" }], "faq": [{ "q": "…", "a": "…" }] }
+// Anchors and "find" strings must occur exactly once (the build fails otherwise); "replace" is for contextual
+// links (wrap a phrase of an existing paragraph in <a>) and small corrections. FAQ items go to the visible
+// accordion and to the page's inline FAQPage JSON-LD. "modified" may be omitted for link-only changes.
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -22,6 +23,7 @@ export interface WpShell {
 interface Content {
 	modified?: string;
 	insert?: { before?: string; after?: string; html: string }[];
+	replace?: { find: string; html: string }[];
 	faq?: { q: string; a: string }[];
 }
 
@@ -42,6 +44,10 @@ const plain = (s: string) =>
 	s.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&').trim();
 
 function applyContent(main: string, c: Content, where: string): string {
+	for (const r of c.replace || []) {
+		const i = once(main, r.find, where);
+		main = main.slice(0, i) + r.html + main.slice(i + r.find.length);
+	}
 	for (const ins of c.insert || []) {
 		const anchor = ins.before ?? ins.after!;
 		const i = once(main, anchor, where);
@@ -54,7 +60,7 @@ function applyContent(main: string, c: Content, where: string): string {
 		const end = main.indexOf('</div></div>', i);
 		const items = c.faq.map((f) => `<details class="uverko-faq-item"><summary>${esc(f.q)}</summary><p>${f.a}</p></details>`).join('');
 		main = main.slice(0, end) + items + main.slice(end);
-		const m = /<script type="application\/ld\+json">(\{"@context": "https:\/\/schema\.org", "@type": "FAQPage"[\s\S]*?)<\/script>/.exec(main);
+		const m = /<script type="application\/ld\+json">(\{"@context": ?"https:(?:\\?\/){2}schema\.org", ?"@type": ?"FAQPage"[\s\S]*?)<\/script>/.exec(main);
 		if (!m) throw new Error(`no inline FAQPage JSON-LD in ${where}`);
 		const ld = JSON.parse(m[1]);
 		for (const f of c.faq) ld.mainEntity.push({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } });
@@ -75,7 +81,7 @@ export function wpShell(path: string): WpShell {
 	if (existsSync(cf)) {
 		const c: Content = JSON.parse(readFileSync(cf, 'utf-8'));
 		shell.main = applyContent(shell.main, c, name);
-		shell.modified = c.modified;
+		if (c.modified) shell.modified = c.modified;
 	}
 	return shell;
 }
