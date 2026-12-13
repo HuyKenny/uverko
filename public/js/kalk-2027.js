@@ -605,6 +605,91 @@
 			'Splátka je anuitní — stejná po celou dobu. RPSN zahrnuje úrok i poplatek za poskytnutí, proto je vyšší než úroková sazba. Porovnávejte nabídky podle RPSN a celkové zaplacené částky.');
 	};
 
+	// ── round 5: tax year 2026 (přiznání, roční zúčtování), DPP, refinancování ──
+	var T26 = { d23y: 36 * 48967, d23m: 146901, bonusMin: 6 * 22400, sleva: 30840, manz: 24840 };
+	function danRok(zd) {
+		zd = Math.floor(Math.max(0, zd) / 100) * 100;
+		return { zd: zd, dan: Math.ceil(zd <= T26.d23y ? zd * 0.15 : T26.d23y * 0.15 + (zd - T26.d23y) * 0.23) };
+	}
+	function zalohaMes(hr) {
+		var z = up(hr / 100) * 100;
+		return up(z <= T26.d23m ? z * 0.15 : T26.d23m * 0.15 + (z - T26.d23m) * 0.23);
+	}
+	function odpocty(zd, uroky, stari, dary) {
+		var o = Math.min(uroky || 0, 150000) + Math.min(stari || 0, 48000), d = 0;
+		if (dary > 0 && (dary >= 1000 || dary > zd * 0.02)) d = Math.min(dary, Math.floor(zd * 0.15));
+		return { celkem: o + d, dary: d };
+	}
+	C.k9a = function (pre) {
+		var druh = val(pre + '-druh') || 'ziv', pr = num(pre + '-prijmy') || 0, sk = num(pre + '-vydaje') || 0, mz = num(pre + '-mzda') || 0, zal = num(pre + '-zalohy') || 0;
+		var deti = parseInt(val(pre + '-deti'), 10) || 0, man = val(pre + '-manzel') === '1', ur = num(pre + '-uroky') || 0, st = num(pre + '-stari') || 0;
+		if (!(pr > 0) && !(mz > 0)) return fail(pre, 'Zadejte příjmy z podnikání nebo hrubou mzdu za rok 2026.');
+		var P = { rem: [0.8, 1600000], ziv: [0.6, 1200000], jine: [0.4, 800000], najem: [0.3, 600000] };
+		var vyd = druh === 'skut' ? sk : Math.min(pr * P[druh][0], P[druh][1]), dzd = Math.max(0, pr - vyd);
+		var o = odpocty(mz + dzd, ur, st, 0), r = danRok(mz + dzd - o.celkem);
+		var slevy = Math.min(r.dan, T26.sleva + (man ? T26.manz : 0)), d1 = r.dan - slevy;
+		var zv = 0;
+		for (var i = 0; i < deti; i++) zv += DITE[Math.min(i, 2)];
+		var sl = Math.min(zv, d1), bonus = mz + pr >= T26.bonusMin ? zv - sl : 0;
+		if (bonus < 100) bonus = 0;
+		var vysl = d1 - sl - bonus - zal;
+		var g = [];
+		if (pr > 0) g.push(['Výdaje ' + (druh === 'skut' ? '(skutečné)' : 'paušálem ' + Math.round(P[druh][0] * 100) + ' %'), kc(vyd)]);
+		g.push(['Základ daně po odpočtech', kc(r.zd)], ['Daň před slevami', kc(r.dan)], ['Slevy na dani', '−' + kc(slevy)]);
+		if (zv) g.push(['Zvýhodnění na děti', '−' + kc(sl) + (bonus ? ', bonus ' + kc(bonus) : '')]);
+		if (zal) g.push(['Zaplacené zálohy', '−' + kc(zal)]);
+		show(pre, vysl >= 0 ? kc(vysl) : 'přeplatek ' + kc(-vysl), g,
+			(vysl >= 0 ? 'Daň k zaplacení za rok 2026. ' : 'Finanční úřad vám vrátí přeplatek, pokud o něj požádáte. ') +
+			(pr > 0 ? 'Sociální a zdravotní pojištění OSVČ v částce není — to vyúčtujete v přehledech. ' : '') +
+			(zv && !bonus && zv > sl ? 'Na daňový bonus nemáte nárok: příjmy za rok musí být aspoň 134 400 Kč (šestinásobek minimální mzdy). ' : '') +
+			'Výpočet počítá se slevou na poplatníka 30 840 Kč' + (man ? ' a na manžela 24 840 Kč' : '') + '.');
+	};
+	C.k9r = function (pre) {
+		var mz = num(pre + '-mzda'), m = num(pre + '-mesice') || 12, zal = num(pre + '-zalohy'), man = val(pre + '-manzel') === '1';
+		var ur = num(pre + '-uroky') || 0, st = num(pre + '-stari') || 0, da = num(pre + '-dary') || 0;
+		if (!(mz > 0)) return fail(pre, 'Zadejte úhrn hrubých mezd za rok 2026.');
+		if (m < 1 || m > 12) return fail(pre, 'Počet měsíců musí být 1 až 12.');
+		var odh = !(zal > 0);
+		if (odh) zal = Math.max(0, zalohaMes(mz / m) - 2570) * m;
+		var o = odpocty(mz, ur, st, da), r = danRok(mz - o.celkem);
+		var slevy = Math.min(r.dan, T26.sleva + (man ? T26.manz : 0)), dan = r.dan - slevy, pre2 = zal - dan;
+		var g = [['Sražené zálohy' + (odh ? ' (odhad)' : ''), kc(zal)], ['Daň za rok po slevách', kc(dan)], ['Odpočty od základu', kc(o.celkem)]];
+		if (da > 0 && !o.dary) g.push(['Dary', 'pod limitem — neodečtou se']);
+		show(pre, kc(Math.max(0, pre2)), g,
+			(pre2 > 50 ? 'Přeplatek vám zaměstnavatel vrátí nejpozději ve mzdě za březen 2027. Požádejte o roční zúčtování do 15. února 2027. ' : 'Roční zúčtování vám nic nevrátí — zálohy během roku odpovídaly dani. Přeplatek vzniká hlavně při odpočtech nebo když jste nepracovali celý rok. ') +
+			(odh ? 'Zálohy jsme odhadli z průměrné mzdy; přesnou částku najdete na výplatních páskách nebo v potvrzení o zdanitelných příjmech. ' : '') +
+			'Daňové zvýhodnění na děti v kalkulačce není, protože se vyrovnává už ve výplatách.');
+	};
+	C.k9d = function (pre) {
+		var rok = val(pre + '-rok') || '2027', od = num(pre + '-odmena'), pr = val(pre + '-prohl') === '1', L = rok === '2026' ? 12000 : 12500;
+		if (!(od > 0)) return fail(pre, 'Zadejte měsíční odměnu z dohody.');
+		var sp = 0, zp = 0, dan, zam = od, typ;
+		if (od >= L) {
+			sp = up(od * 0.071); zp = up(od * 0.045);
+			zam = od + up(od * 0.248) + (up(od * 0.135) - zp);
+		}
+		if (od < L && !pr) { dan = Math.floor(Math.floor(od) * 0.15); typ = 'Srážková daň 15 %'; }
+		else { dan = Math.max(0, zalohaMes(od) - (pr ? 2570 : 0)); typ = 'Záloha na daň' + (pr ? ' po slevě' : ''); }
+		var net = od - sp - zp - dan;
+		show(pre, kc(net), [['Pojistné zaměstnance', od >= L ? kc(sp + zp) : 'neplatí se'], [typ, kc(dan)], ['Náklady zaměstnavatele', kc(zam)], ['Limit bez pojištění (' + rok + ')', 'pod ' + kc(L)]],
+			(od >= L ? 'Odměna dosáhla ' + kc(L) + ', proto se z ní platí sociální (7,1 %) a zdravotní (4,5 %) pojištění. ' : 'Odměna je pod limitem ' + kc(L) + ', pojistné se neplatí. ') +
+			(pr ? 'S podepsaným prohlášením si odečtete slevu na poplatníka 2 570 Kč měsíčně.' : od < L ? 'Bez prohlášení je srážková daň konečná; zpět ji dostanete jen přes daňové přiznání.' : 'Bez prohlášení se nepočítá sleva na poplatníka.'));
+	};
+	function splatka(P, r, n) { var i = r / 1200; return i ? P * i / (1 - Math.pow(1 + i, -n)) : P / n; }
+	function uroky(P, r, n, m) {
+		var a = splatka(P, r, n), i = r / 1200, s = 0;
+		for (var k = 0; k < m && P > 0.005; k++) { var u = P * i; s += u; P -= a - u; }
+		return s;
+	}
+	C.k9h = function (pre) {
+		var P = num(pre + '-zustatek'), r1 = num(pre + '-urok'), roky = num(pre + '-roky'), r2 = num(pre + '-novy'), fx = num(pre + '-fixace') || 5, pop = num(pre + '-poplatky') || 0;
+		if (!(P > 0) || !(roky > 0)) return fail(pre, 'Zadejte zůstatek hypotéky a zbývající dobu splácení.');
+		if (!(r1 >= 0) || !(r2 >= 0) || r1 > 30 || r2 > 30) return fail(pre, 'Zadejte současnou a novou úrokovou sazbu v procentech.');
+		var n = Math.round(roky * 12), m = Math.min(n, Math.round(fx * 12)), a1 = splatka(P, r1, n), a2 = splatka(P, r2, n);
+		var u1 = uroky(P, r1, n, m), u2 = uroky(P, r2, n, m), cist = u1 - u2 - pop, d = a1 - a2;
+		show(pre, (d >= 0 ? '−' : '+') + kc(Math.abs(d)), [['Současná splátka', kc(a1)], ['Nová splátka', kc(a2)], ['Úspora na úrocích za ' + fx + ' let', kc(u1 - u2)], ['Po odečtení poplatků', kc(cist)], ['Poplatky se vrátí za', d > 0 && pop > 0 ? Math.ceil(pop / d) + ' měs.' : '—']],
+			cist > 0 ? 'Refinancování se vyplatí: za dobu nové fixace ušetříte na úrocích víc, než zaplatíte za převod. Splatnost zůstává stejná.' : 'Při těchto sazbách a poplatcích se refinancování nevyplatí. Zkuste vyjednat lepší sazbu u současné banky.');
+	};
 	Object.keys(C).forEach(function (pre) {
 		var b = $(pre + '-go');
 		if (!b) return;

@@ -3648,5 +3648,45 @@
 "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "modified": "2026-12-13T09:00:00+01:00",
 "date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/danove-priznani-2026/",
+"file": "danove-priznani-2026.json",
+"kind": "post",
+"title": "Daňové přiznání 2026: kalkulačka, termíny a slevy | Úvěrko",
+"h1": "Daňové přiznání 2026: kalkulačka daně a termíny",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/rocni-zuctovani-dane-2026/",
+"file": "rocni-zuctovani-dane-2026.json",
+"kind": "post",
+"title": "Roční zúčtování daně 2026: kalkulačka a termín 15. 2. | Úvěrko",
+"h1": "Roční zúčtování daně 2026: kalkulačka přeplatku",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/dpp-2027/",
+"file": "dpp-2027.json",
+"kind": "post",
+"title": "DPP 2027: limit 12 500 Kč, daň a kalkulačka | Úvěrko",
+"h1": "DPP 2027: limit 12 500 Kč a kalkulačka čisté odměny",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-refinancovani-hypoteky/",
+"file": "kalkulacka-refinancovani-hypoteky.json",
+"kind": "post",
+"title": "Kalkulačka refinancování hypotéky: úspora a poplatky | Úvěrko",
+"h1": "Kalkulačka refinancování hypotéky: kolik ušetříte",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
 }
 ]

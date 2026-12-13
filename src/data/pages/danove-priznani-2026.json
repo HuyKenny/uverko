@@ -1,0 +1,310 @@
+{
+ "path": "/danove-priznani-2026/",
+ "kind": "post",
+ "title": "Daňové přiznání 2026: kalkulačka, termíny a slevy | Úvěrko",
+ "description": "Daňové přiznání za rok 2026 podáte do 1. 4. 2027, elektronicky do 3. 5. 2027. Kalkulačka daně pro OSVČ i zaměstnance: paušální výdaje, slevy, děti a odpočty.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/danove-priznani-2026/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/danove-priznani-2026/#webpage",
+     "url": "https://uverko.cz/danove-priznani-2026/",
+     "name": "Daňové přiznání 2026: kalkulačka, termíny a slevy | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Daňové přiznání 2026: kalkulačka, termíny a slevy | Úvěrko",
+     "keywords": "Daňové přiznání 2026: kalkulačka daně a termíny",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Daňové přiznání za rok 2026 podáte do 1. 4. 2027, elektronicky do 3. 5. 2027. Kalkulačka daně pro OSVČ i zaměstnance: paušální výdaje, slevy, děti a odpočty.",
+     "name": "Daňové přiznání 2026: kalkulačka, termíny a slevy | Úvěrko",
+     "@id": "https://uverko.cz/danove-priznani-2026/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/danove-priznani-2026/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/danove-priznani-2026/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Daňové přiznání 2026: kalkulačka daně a termíny",
+     "item": "https://uverko.cz/danove-priznani-2026/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Daňové přiznání 2026: kalkulačka, termíny a slevy | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Daňové přiznání za rok 2026 podáte do 1. 4. 2027, elektronicky do 3. 5. 2027. Kalkulačka daně pro OSVČ i zaměstnance: paušální výdaje, slevy, děti a odpočty."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/danove-priznani-2026/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Daňové přiznání 2026: kalkulačka daně a termíny"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Daňové přiznání 2026: kalkulačka, termíny a slevy | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Daňové přiznání za rok 2026 podáte do 1. 4. 2027, elektronicky do 3. 5. 2027. Kalkulačka daně pro OSVČ i zaměstnance: paušální výdaje, slevy, děti a odpočty."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "4 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Daňové přiznání 2026: kalkulačka daně a termíny",
+  "h1": "Daňové přiznání 2026: kalkulačka daně a termíny",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>4 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg 1024w, /wp-content/uploads/2026/12/danove-priznani-2026-768x512.jpg 768w, /wp-content/uploads/2026/12/danove-priznani-2026-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Ruce s červenou kalkulačkou nad dokumenty a účtenkami"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti zákonu o daních z příjmů ve znění pro rok 2026 (§ 7, § 15, § 16, § 35ba až § 35c, § 38g zákona č. 586/1992 Sb.) a daňovému řádu (§ 135 a § 136 zákona č. 280/2009 Sb.).</div><p class=\"wp-block-paragraph\">Přiznání k dani z příjmů za rok 2026 se podává v roce 2027: <strong>do 1. dubna 2027</strong> na papíře, <strong>do 3. května 2027</strong> elektronicky a do 1. července 2027 přes daňového poradce. Kalkulačka spočítá daň z podnikání s paušálními výdaji i ze mzdy, se slevami, dětmi a odpočty.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k9a-druh\">Druh příjmů z podnikání</label><select id=\"k9a-druh\"><option value=\"ziv\">volná nebo vázaná živnost (paušál 60 %)</option><option value=\"rem\">řemeslná živnost, zemědělství (80 %)</option><option value=\"jine\">jiná samostatná činnost, autoři, svobodná povolání (40 %)</option><option value=\"najem\">nájem obchodního majetku (30 %)</option><option value=\"skut\">skutečné výdaje podle evidence</option></select></div><div class=\"hyk-row\"><label for=\"k9a-prijmy\">Příjmy z podnikání za rok 2026 (Kč)<small>prázdné, pokud nepodnikáte</small></label><input id=\"k9a-prijmy\" inputmode=\"numeric\" placeholder=\"600 000\"></div><div class=\"hyk-row\"><label for=\"k9a-vydaje\">Skutečné výdaje (Kč)<small>jen při volbě „skutečné výdaje“</small></label><input id=\"k9a-vydaje\" inputmode=\"numeric\" placeholder=\"0\"></div><div class=\"hyk-row\"><label for=\"k9a-mzda\">Hrubá mzda za rok 2026 (Kč)<small>z potvrzení o zdanitelných příjmech, jinak prázdné</small></label><input id=\"k9a-mzda\" inputmode=\"numeric\" placeholder=\"0\"></div><div class=\"hyk-row\"><label for=\"k9a-zalohy\">Sražené zálohy na daň ze mzdy (Kč)<small>po odečtení vyplacených měsíčních daňových bonusů</small></label><input id=\"k9a-zalohy\" inputmode=\"numeric\" placeholder=\"0\"></div><div class=\"hyk-row\"><label for=\"k9a-deti\">Počet vyživovaných dětí</label><select id=\"k9a-deti\"><option value=\"0\">žádné</option><option value=\"1\">1 dítě</option><option value=\"2\">2 děti</option><option value=\"3\">3 děti</option><option value=\"4\">4 děti</option></select></div><div class=\"hyk-row\"><label for=\"k9a-manzel\">Sleva na manžela / manželku</label><select id=\"k9a-manzel\"><option value=\"0\">neuplatňuji</option><option value=\"1\">ano — dítě do 3 let a příjem manžela do 68 000 Kč</option></select></div><div class=\"hyk-row\"><label for=\"k9a-uroky\">Úroky z hypotéky zaplacené v roce 2026 (Kč)<small>podle potvrzení banky, nejvýš 150 000 Kč</small></label><input id=\"k9a-uroky\" inputmode=\"numeric\" placeholder=\"0\"></div><div class=\"hyk-row\"><label for=\"k9a-stari\">Penzijní spoření, životní pojištění, DIP (Kč)<small>odečitatelná část podle potvrzení, nejvýš 48 000 Kč</small></label><input id=\"k9a-stari\" inputmode=\"numeric\" placeholder=\"0\"></div> <button id=\"k9a-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat daň</button></div><div id=\"k9a-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Daň za rok 2026</span><strong id=\"k9a-val\"></strong><div id=\"k9a-grid\" class=\"hyk-grid\"></div><div id=\"k9a-hlas\" class=\"hyk-hlas\"></div><div id=\"k9a-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=7\"></script><h2 class=\"wp-block-heading\" id=\"terminy-danoveho-priznani-2026\">Termíny daňového přiznání za rok 2026</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Způsob podání</th><th>Lhůta pro přiznání i zaplacení daně</th></tr></thead><tbody><tr><td>Papírově nebo elektronicky</td><td>čtvrtek 1. dubna 2027</td></tr><tr><td>Jen elektronicky (datovou schránkou, přes portál MOJE daně)</td><td>pondělí 3. května 2027</td></tr><tr><td>S daňovým poradcem (plnou moc je potřeba uplatnit u finančního úřadu do 1. 4.)</td><td>čtvrtek 1. července 2027</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Daň je splatná v poslední den lhůty pro podání přiznání. Prodloužená lhůta 4 měsíce platí jen pro přiznání podané elektronicky — protože 1. května 2027 připadá na sobotu, posouvá se konec lhůty na pondělí 3. května. OSVČ podávají přehledy pro správu sociálního zabezpečení a zdravotní pojišťovnu do jednoho měsíce po uplynutí lhůty pro přiznání.</p><h2 class=\"wp-block-heading\" id=\"kdo-musi-podat\">Kdo musí podat daňové přiznání</h2><ul class=\"wp-block-list\"><li>každý, kdo měl za rok 2026 zdanitelné příjmy nad <strong>50 000 Kč</strong> (kromě příjmů osvobozených a zdaněných srážkou), nebo vykazuje daňovou ztrátu,</li><li>podnikatelé (OSVČ), kteří nejsou v paušálním režimu — v paušálním režimu se přiznání ani přehledy nepodávají,</li><li>zaměstnanci, kteří měli vedle mzdy jiné příjmy (pronájem, podnikání, kapitálové příjmy) nad <strong>20 000 Kč</strong>,</li><li>zaměstnanci, kteří pracovali u dvou zaměstnavatelů současně, nebo u některého zaměstnavatele nepodepsali prohlášení poplatníka (kromě příjmů zdaněných srážkovou daní).</li></ul><p class=\"wp-block-paragraph\">Kdo měl jen mzdu a podepsané prohlášení, přiznání podávat nemusí — stačí požádat zaměstnavatele o <a href=\"/rocni-zuctovani-dane-2026/\">roční zúčtování daně</a>.</p><h2 class=\"wp-block-heading\" id=\"pausalni-vydaje\">Paušální výdaje pro rok 2026</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Druh příjmů</th><th>Paušál</th><th>Nejvýš</th></tr></thead><tbody><tr><td>Řemeslné živnosti, zemědělská výroba</td><td>80 %</td><td>1 600 000 Kč</td></tr><tr><td>Ostatní živnosti (volné, vázané, koncesované)</td><td>60 %</td><td>1 200 000 Kč</td></tr><tr><td>Jiná samostatná činnost (autorské honoráře, svobodná povolání)</td><td>40 %</td><td>800 000 Kč</td></tr><tr><td>Nájem majetku v obchodním majetku</td><td>30 %</td><td>600 000 Kč</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Paušál se počítá z příjmů a nejvyšší částky odpovídají příjmům 2 milionům korun. Kdo uplatní paušální výdaje, nemůže už v témže přiznání odečíst skutečné náklady a způsob uplatnění výdajů nelze zpětně měnit.</p><h2 class=\"wp-block-heading\" id=\"slevy-a-odpocty-2026\">Slevy a odpočty za rok 2026</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Sleva nebo odpočet</th><th>Částka za rok 2026</th></tr></thead><tbody><tr><td>Sleva na poplatníka</td><td>30 840 Kč</td></tr><tr><td>Sleva na manžela (dítě do 3 let, příjem manžela do 68 000 Kč)</td><td>24 840 Kč</td></tr><tr><td>Daňové zvýhodnění na 1. / 2. / 3. a další dítě</td><td>15 204 / 22 320 / 27 840 Kč</td></tr><tr><td>Sleva na invaliditu 1. a 2. stupně / 3. stupně</td><td>2 520 / 5 040 Kč</td></tr><tr><td>Sleva na držitele průkazu ZTP/P</td><td>16 140 Kč</td></tr><tr><td>Úroky z úvěru na bydlení (celá domácnost)</td><td>nejvýš 150 000 Kč</td></tr><tr><td>Penzijní spoření, životní pojištění, DIP, pojištění dlouhodobé péče</td><td>nejvýš 48 000 Kč dohromady</td></tr><tr><td>Dary (alespoň 1 000 Kč nebo 2 % základu daně)</td><td>nejvýš 15 % základu daně</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Daň je 15 %, z části základu daně nad 1 762 812 Kč (36násobek průměrné mzdy) 23 %. Daňový bonus na děti dostanete, pokud vaše příjmy ze zaměstnání nebo podnikání za rok dosáhly aspoň 134 400 Kč (šestinásobek minimální mzdy 2026). Sleva na studenta a školkovné se vracejí až od roku 2027, v přiznání za rok 2026 je ještě uplatnit nejde.</p><h3 class=\"wp-block-heading\">Příklad: živnostník s příjmy 600 000 Kč</h3><p class=\"wp-block-paragraph\">Výdaje paušálem 60 % = 360 000 Kč, základ daně 240 000 Kč. Daň 15 % = 36 000 Kč, po slevě na poplatníka 30 840 Kč zbývá zaplatit <strong>5 160 Kč</strong>. Kolik vás bude stát pojištění, spočítáte v kalkulačce <a href=\"/zalohy-osvc-2027/\">záloh OSVČ 2027</a>; zda by se vyplatil paušální režim, ukáže <a href=\"/kalkulacka-pausalni-dane/\">kalkulačka paušální daně</a>.</p><p class=\"wp-block-paragraph\"><em>Kalkulačka počítá daň pro daňového rezidenta ČR bez ztrát z minulých let, příjmů z kapitálu a z pronájmu mimo podnikání. U skutečných výdajů zadejte jen daňově uznatelné náklady.</em></p><p class=\"wp-block-paragraph\"><em>Foto: kaboompics, <a href=\"https://www.pexels.com/photo/7680748/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96041,
+  "slug": "danove-priznani-2026",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Daňové přiznání 2026: kalkulačka daně a termíny",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg",
+   "alt": "Ruce s červenou kalkulačkou nad dokumenty a účtenkami",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/danove-priznani-2026-768x512.jpg"
+   }
+  }
+ }
+}

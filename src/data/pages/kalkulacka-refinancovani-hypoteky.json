@@ -1,0 +1,310 @@
+{
+ "path": "/kalkulacka-refinancovani-hypoteky/",
+ "kind": "post",
+ "title": "Kalkulačka refinancování hypotéky: úspora a poplatky | Úvěrko",
+ "description": "Kalkulačka refinancování hypotéky: nová splátka, úspora na úrocích za fixaci a návratnost poplatků. Kdy je převod zdarma a kolik smí banka účtovat.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/kalkulacka-refinancovani-hypoteky/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/kalkulacka-refinancovani-hypoteky/#webpage",
+     "url": "https://uverko.cz/kalkulacka-refinancovani-hypoteky/",
+     "name": "Kalkulačka refinancování hypotéky: úspora a poplatky | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Kalkulačka refinancování hypotéky: úspora a poplatky | Úvěrko",
+     "keywords": "Kalkulačka refinancování hypotéky: kolik ušetříte",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Kalkulačka refinancování hypotéky: nová splátka, úspora na úrocích za fixaci a návratnost poplatků. Kdy je převod zdarma a kolik smí banka účtovat.",
+     "name": "Kalkulačka refinancování hypotéky: úspora a poplatky | Úvěrko",
+     "@id": "https://uverko.cz/kalkulacka-refinancovani-hypoteky/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/kalkulacka-refinancovani-hypoteky/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/kalkulacka-refinancovani-hypoteky/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Kalkulačka refinancování hypotéky: kolik ušetříte",
+     "item": "https://uverko.cz/kalkulacka-refinancovani-hypoteky/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Kalkulačka refinancování hypotéky: úspora a poplatky | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Kalkulačka refinancování hypotéky: nová splátka, úspora na úrocích za fixaci a návratnost poplatků. Kdy je převod zdarma a kolik smí banka účtovat."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/kalkulacka-refinancovani-hypoteky/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Kalkulačka refinancování hypotéky: kolik ušetříte"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Kalkulačka refinancování hypotéky: úspora a poplatky | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Kalkulačka refinancování hypotéky: nová splátka, úspora na úrocích za fixaci a návratnost poplatků. Kdy je převod zdarma a kolik smí banka účtovat."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Kalkulačka refinancování hypotéky: kolik ušetříte",
+  "h1": "Kalkulačka refinancování hypotéky: kolik ušetříte",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg 1024w, /wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-768x512.jpg 768w, /wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Kalkulačka s klíči a dokumenty ke koupi nemovitosti"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti zákonu o spotřebitelském úvěru (§ 102 odst. 3, § 117 a § 117a zákona č. 257/2016 Sb.).</div><p class=\"wp-block-paragraph\">Refinancování znamená, že hypotéku převedete k jiné bance s nižší sazbou, nebo vyjednáte lepší podmínky u té současné. Kalkulačka porovná současnou a novou splátku, spočítá úsporu na úrocích za dobu nové fixace a ukáže, za kolik měsíců se vrátí poplatky za převod.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k9h-zustatek\">Zůstatek hypotéky (Kč)<small>najdete ve výpisu nebo internetovém bankovnictví</small></label><input id=\"k9h-zustatek\" inputmode=\"numeric\" placeholder=\"3 000 000\"></div><div class=\"hyk-row\"><label for=\"k9h-urok\">Současná úroková sazba (% ročně)</label><input id=\"k9h-urok\" inputmode=\"numeric\" placeholder=\"5,5\"></div><div class=\"hyk-row\"><label for=\"k9h-roky\">Zbývající doba splácení (roky)</label><input id=\"k9h-roky\" inputmode=\"numeric\" placeholder=\"25\"></div><div class=\"hyk-row\"><label for=\"k9h-novy\">Nová úroková sazba (% ročně)<small>z nabídky jiné banky nebo od současné banky</small></label><input id=\"k9h-novy\" inputmode=\"numeric\" placeholder=\"4,5\"></div><div class=\"hyk-row\"><label for=\"k9h-fixace\">Délka nové fixace (roky)</label><input id=\"k9h-fixace\" inputmode=\"numeric\" value=\"5\"></div><div class=\"hyk-row\"><label for=\"k9h-poplatky\">Náklady na převod (Kč)<small>odhad nemovitosti, vklad do katastru, případná náhrada bance</small></label><input id=\"k9h-poplatky\" inputmode=\"numeric\" placeholder=\"0\"></div> <button id=\"k9h-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat úsporu</button></div><div id=\"k9h-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Měsíční splátka se změní o</span><strong id=\"k9h-val\"></strong><div id=\"k9h-grid\" class=\"hyk-grid\"></div><div id=\"k9h-hlas\" class=\"hyk-hlas\"></div><div id=\"k9h-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=7\"></script><h2 class=\"wp-block-heading\" id=\"kolik-usetrite\">Kolik ušetříte na hypotéce 3 miliony Kč</h2><p class=\"wp-block-paragraph\">Zůstatek 3 000 000 Kč, zbývá 25 let, současná sazba 5,5 % (splátka 18 423 Kč):</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Nová sazba</th><th>Nová splátka</th><th>Měsíčně méně</th><th>Úspora na úrocích za 5 let</th></tr></thead><tbody><tr><td>5,0 %</td><td>17 538 Kč</td><td>885 Kč</td><td>73 835 Kč</td></tr><tr><td>4,5 %</td><td>16 675 Kč</td><td>1 748 Kč</td><td>147 268 Kč</td></tr><tr><td>4,0 %</td><td>15 835 Kč</td><td>2 588 Kč</td><td>220 258 Kč</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">I rozdíl půl procentního bodu dělá za pětiletou fixaci desítky tisíc korun. Splatnost se refinancováním nemění — pokud ji prodloužíte, splátka klesne víc, ale celkově zaplatíte víc na úrocích.</p><h2 class=\"wp-block-heading\" id=\"kdy-je-refinancovani-zdarma\">Kdy je refinancování zdarma</h2><ul class=\"wp-block-list\"><li><strong>Na konci fixace.</strong> Banka vám musí poslat nabídku nové sazby nejpozději 3 měsíce před koncem fixace. Do 3 měsíců od tohoto sdělení můžete hypotéku splatit nebo převést bez náhrady nákladů.</li><li><strong>Při prodeji nemovitosti</strong>, pokud od uzavření smlouvy uplynulo aspoň 24 měsíců.</li><li><strong>Při úmrtí, dlouhodobé nemoci nebo invaliditě</strong> dlužníka nebo jeho manžela či partnera, pokud výrazně sníží schopnost splácet.</li><li><strong>Mimořádná splátka do 25 %</strong> celkové výše úvěru jednou ročně v měsíci před výročím uzavření smlouvy.</li></ul><h2 class=\"wp-block-heading\" id=\"poplatek-mimo-fixaci\">Refinancování během fixace</h2><p class=\"wp-block-paragraph\">Mimo tyto případy smí banka chtít jen náhradu skutečně a účelně vynaložených nákladů, nejvýš <strong>0,25 % splácené částky za každý započatý rok</strong> zbývající do konce fixace a celkem nejvýš <strong>1 %</strong>. U zůstatku 3 milionů Kč a dvou zbývajících let fixace je strop 15 000 Kč — zadejte ho do pole „Náklady na převod“ a kalkulačka ukáže, jestli se převod i tak vyplatí.</p><h2 class=\"wp-block-heading\" id=\"jak-postupovat\">Jak postupovat</h2><ol class=\"wp-block-list\"><li>Zjistěte zůstatek, sazbu a datum konce fixace (smlouva, výpis, internetové bankovnictví).</li><li>Asi 4–6 měsíců před koncem fixace si nechte udělat nabídky u jiných bank.</li><li>S konkurenční nabídkou vyjednávejte u současné banky — často sazbu sníží bez převodu.</li><li>Nová banka zaplatí zůstatek staré, převede se zástavní právo v katastru a splácíte už jen nové bance.</li></ol><p class=\"wp-block-paragraph\">Podrobný postup krok za krokem popisuje článek <a href=\"/jak-probiha-refinancovani-hypoteky/\">jak probíhá refinancování hypotéky</a>; co znamená refixace, vysvětluje heslo <a href=\"/slovnik/refixace-hypoteky/\">refixace hypotéky</a>. Novou hypotéku si spočítáte v <a href=\"/hypotecni-kalkulacka/\">hypoteční kalkulačce</a>.</p><p class=\"wp-block-paragraph\"><em>Kalkulačka počítá anuitní splácení se stejnou splatností a sazbou platnou po celou dobu fixace. Neobsahuje pojištění ani poplatky za vedení úvěru — ty zohledněte v nákladech nebo porovnejte RPSN nabídek.</em></p><p class=\"wp-block-paragraph\"><em>Foto: RDNE Stock project, <a href=\"https://www.pexels.com/photo/8293750/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96044,
+  "slug": "kalkulacka-refinancovani-hypoteky",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Kalkulačka refinancování hypotéky: kolik ušetříte",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg",
+   "alt": "Kalkulačka s klíči a dokumenty ke koupi nemovitosti",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-refinancovani-hypoteky-768x512.jpg"
+   }
+  }
+ }
+}
