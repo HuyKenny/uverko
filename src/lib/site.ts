@@ -22,6 +22,7 @@ export interface Page {
 	path: string;
 	kind: string; // post | page | casino | casino-category | game | game-category | bonus | bonus-category | category
 	title: string;
+	liveTitle?: string;
 	description: string;
 	robots: string;
 	canonical: string;
@@ -41,7 +42,8 @@ export interface Page {
 }
 
 const files = import.meta.glob<Page>('../data/pages/*.json', { eager: true, import: 'default' });
-export const pages: Page[] = Object.values(files).map((p) => ({ ...p, ...seoMeta(p.path, p) }));
+// liveTitle: the title WordPress printed, so JSON-LD copies of it can follow a title override (Wp.astro)
+export const pages: Page[] = Object.values(files).map((p) => ({ ...p, ...seoMeta(p.path, p), liveTitle: p.title }));
 export const byPath = new Map(pages.map((p) => [p.path, p]));
 export const nav = navData;
 export const index = indexData as { path: string; kind: string; title: string; h1: string; date?: string; modified?: string }[];

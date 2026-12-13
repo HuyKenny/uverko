@@ -2,7 +2,7 @@
 // One WordPress page, 1:1. The head meta (title, description, robots, canonical, social, JSON-LD) is
 // what Google knows (seed/live-meta.json via src/data/pages); everything else is the live theme output.
 import { SITE, type Page } from '../lib/site';
-import { wpHeader, type WpShell } from '../lib/wp';
+import { wpHeader, relabel, type WpShell } from '../lib/wp';
 
 interface Props {
 	page: Page;
@@ -41,6 +41,9 @@ const ld = (page.ld || [])
 	.map((j) => {
 		let s = JSON.stringify(j);
 		if (modIso) s = s.replace(/"dateModified":"[^"]*"/g, `"dateModified":"${modIso}"`);
+		// WebPage name / headline are copies of the title and H1: follow title overrides and year labels
+		if (page.liveTitle && page.liveTitle !== page.title) s = s.split(JSON.stringify(page.liveTitle).slice(1, -1)).join(JSON.stringify(page.title).slice(1, -1));
+		s = relabel(s);
 		return s.replace(/</g, '\\u003c');
 	});
 ---
