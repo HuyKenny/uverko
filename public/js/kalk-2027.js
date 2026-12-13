@@ -478,6 +478,57 @@
 			'Krácení je trvalé: ' + obdobi + ' × ' + (r45 ? '0,75' : '1,5') + ' % výpočtového základu ' + kc(vz) + '. Do důchodového věku si navíc smíte přivydělávat jen v omezeném rozsahu. Výsledek je orientační (přiznání v roce 2027).');
 	};
 
+	// ══ kolo 3 (13. 12. 2026): stravenkový paušál, inflace, náhrada mzdy ══
+	// § 6 odst. 9 písm. b) ZDP: 70 % horní hranice stravného 5–12 h (§ 176 ZP, vyhláška MPSV); 2027 = 2026, dokud MPSV nevydá novou vyhlášku
+	var STRAV = { 2026: 185, 2027: 185 };
+	C.k7s = function (pre) {
+		var dny = num(pre + '-dny'), dl = num(pre + '-dlouhe'), c = num(pre + '-castka'), rok = val(pre + '-rok') || '2027';
+		var lim = Math.round(STRAV[rok] * 0.7 * 100) / 100;
+		if (!(dny > 0)) return fail(pre, 'Zadejte počet odpracovaných dní.');
+		if (!(dl >= 0)) dl = 0;
+		if (dl > dny) return fail(pre, 'Dlouhých směn nemůže být víc než odpracovaných dní.');
+		if (!(c > 0)) c = lim;
+		var kusu = Math.round(dny) + Math.round(dl), celkem = c * kusu, osv = Math.min(c, lim) * kusu, nad = celkem - osv;
+		var cisty = osv + nad * (1 - 0.15 - 0.071 - 0.045);
+		show(pre, kc2(Math.round(cisty * 100) / 100), [['Limit na den', kc2(lim)], ['Od daně osvobozeno', kc2(osv)], ['Zdaněná část', kc2(nad)], ['Příspěvek celkem', kc2(celkem)]],
+			(nad > 0 ? 'Část nad limit ' + kc2(lim) + ' za den se daní a platí se z ní pojistné jako ze mzdy (odhad 15 % daň, 7,1 % sociální a 4,5 % zdravotní). ' : 'Celý příspěvek je bez daně a pojistného. ') +
+			'Nárok je jen za dny, kdy jste odpracovali aspoň 3 hodiny a nedostali stravné z pracovní cesty.' + (rok === '2027' ? ' Limit pro rok 2027 počítá s 185 Kč, dokud MPSV nevydá vyhlášku o stravném na rok 2027.' : ''));
+	};
+
+	// průměrná roční míra inflace ČSÚ (12měsíční klouzavý průměr k prosinci); 2026 = údaj za listopad 2026
+	var INF = { 2000: 3.9, 2001: 4.7, 2002: 1.8, 2003: 0.1, 2004: 2.8, 2005: 1.9, 2006: 2.5, 2007: 2.8, 2008: 6.3, 2009: 1.0, 2010: 1.5, 2011: 1.9, 2012: 3.3,
+		2013: 1.4, 2014: 0.4, 2015: 0.3, 2016: 0.7, 2017: 2.5, 2018: 2.1, 2019: 2.8, 2020: 3.2, 2021: 3.8, 2022: 15.1, 2023: 10.7, 2024: 2.4, 2025: 2.5, 2026: 2.0 };
+	C.k7f = function (pre) {
+		var c = num(pre + '-castka'), od = parseInt(val(pre + '-od'), 10), dk = parseInt(val(pre + '-do'), 10);
+		if (!(c > 0)) return fail(pre, 'Zadejte částku.');
+		if (!INF[od] || !INF[dk]) return fail(pre, 'Vyberte roky 2000 až 2026.');
+		if (od === dk) return fail(pre, 'Vyberte dva různé roky.');
+		var a = Math.min(od, dk), b = Math.max(od, dk), k = 1;
+		for (var y = a + 1; y <= b; y++) k *= 1 + INF[y] / 100;
+		var vysl = od < dk ? c * k : c / k;
+		var t = od < dk ? kc(c) + ' z roku ' + od + ' má v roce ' + dk + ' stejnou kupní sílu jako ' + kc(vysl) + '. Ceny mezi těmito roky vzrostly o ' + pct(Math.round((k - 1) * 1000) / 10) + '.'
+			: kc(c) + ' v roce ' + od + ' odpovídá ' + kc(vysl) + ' v cenách roku ' + dk + '.';
+		show(pre, kc(vysl), [['Růst cen ' + a + '–' + b, '+' + pct(Math.round((k - 1) * 1000) / 10)], ['Kupní síla původní částky', od < dk ? kc(c / k) : kc(c * k)]],
+			t + (b === 2026 ? ' Rok 2026 počítá s inflací 2,0 % za 12 měsíců do listopadu; definitivní údaj ČSÚ zveřejní v lednu 2027.' : ''));
+	};
+
+	// § 192 ZP: 60 % průměrného hodinového výdělku po redukci; hranice = hranice nemocenského × 0,175 (zaokrouhleno na haléře nahoru)
+	var NAHR = { 2027: [1723, 2584, 5167], 2026: [1633, 2449, 4897] };
+	C.k7r = function (pre) {
+		var hr = num(pre + '-hruba'), ty = num(pre + '-tyden'), hod = num(pre + '-hod'), dny = num(pre + '-dny'), rok = val(pre + '-rok') || '2027';
+		if (!(hr > 0)) return fail(pre, 'Zadejte hrubou měsíční mzdu.');
+		if (!(ty > 0)) ty = 40;
+		if (!(hod > 0)) hod = 8;
+		if (!(dny >= 0)) dny = 10;
+		if (dny > 10) return fail(pre, 'Náhrada mzdy se platí jen za pracovní dny v prvních 14 kalendářních dnech nemoci — obvykle nejvýš 10 dní.');
+		var H = NAHR[rok].map(function (x) { return Math.ceil(x * 0.175 * 100 - 1e-6) / 100; });
+		var h = Math.round(hr * 12 / 52 / ty * 100) / 100;
+		var red = 0.9 * Math.min(h, H[0]) + 0.6 * Math.max(0, Math.min(h, H[1]) - H[0]) + 0.3 * Math.max(0, Math.min(h, H[2]) - H[1]);
+		var nh = Math.round(red * 0.6 * 100) / 100, den = nh * hod, celk = den * dny;
+		show(pre, kc(celk), [['Náhrada za hodinu', kc2(nh)], ['Za pracovní den', kc2(Math.round(den * 100) / 100)], ['Průměrný hodinový výdělek', kc2(h)], ['Mzda za stejnou dobu', kc(h * hod * dny)]],
+			'Náhradu mzdy platí zaměstnavatel za pracovní dny v prvních 14 dnech nemoci, od 15. dne platí nemocenskou ČSSZ. Zákonná náhrada mzdy je osvobozená od daně a neplatí se z ní pojistné, takže ji dostanete celou.');
+	};
+
 	Object.keys(C).forEach(function (pre) {
 		var b = $(pre + '-go');
 		if (!b) return;

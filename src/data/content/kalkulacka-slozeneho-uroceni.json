@@ -1,0 +1,13 @@
+{
+ "insert": [
+  {
+   "before": "</ul><p class=\"uverko-sub\">",
+   "html": "<li><a href=\"/inflacni-kalkulacka/\">Inflační kalkulačka: kolik mají peníze dnes hodnotu</a></li>"
+  },
+  {
+   "before": "<h2 style=\"color: #1b5e20; margin-top: 40px;\" id=\"casto-kladene-otazky-faq\">",
+   "html": "<h2 style=\"color: #1b5e20;\" id=\"kalkulacka-sporeni\">Kalkulačka spoření: kolik naspoříte měsíčním vkladem</h2><p>Kalkulačka výše funguje i jako kalkulačka spoření: do pole <strong>Pravidelná měsíční investice</strong> zadejte, kolik si odložíte, a jako úrok sazbu spořicího účtu nebo očekávaný výnos. Tabulka ukazuje, kolik naspoříte vkladem 2 000 Kč měsíčně při měsíčním připisování úroků (před zdaněním úroků):</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Roční úrok / výnos</th><th>Za 10 let</th><th>Za 20 let</th><th>Za 30 let</th></tr></thead><tbody><tr><td>bez úroku</td><td>240 000 Kč</td><td>480 000 Kč</td><td>720 000 Kč</td></tr><tr><td>3 %</td><td>279 500 Kč</td><td>656 600 Kč</td><td>1 165 500 Kč</td></tr><tr><td>5 %</td><td>310 600 Kč</td><td>822 100 Kč</td><td>1 664 500 Kč</td></tr><tr><td>8 %</td><td>365 900 Kč</td><td>1 178 000 Kč</td><td>2 980 700 Kč</td></tr></tbody></table></div><p>Na spořicím účtu se z úroků strhává 15% daň, takže čistý výnos je nižší. Aby úspory nepřicházely o hodnotu, musí úrok po zdanění aspoň pokrýt inflaci — kolik peníze ztrácejí, ukáže <a href=\"/inflacni-kalkulacka/\">inflační kalkulačka</a>.</p>"
+  }
+ ],
+ "modified": "2026-12-13"
+}

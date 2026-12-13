@@ -1,0 +1,29 @@
+{
+ "replace": [
+  {
+   "find": "<h2 class=\"wp-block-heading\" id=\"jak-se-predcasny-duchod-krati\">Jak se předčasný důchod krátí</h2>",
+   "html": "<h2 class=\"wp-block-heading\" id=\"jak-se-predcasny-duchod-krati\">Krácení předčasného důchodu: tabulka a výpočet</h2>"
+  },
+  {
+   "find": "<h2 class=\"wp-block-heading\" id=\"vyplati-se-predcasny-duchod\">Vyplatí se předčasný důchod?</h2>",
+   "html": "<h2 class=\"wp-block-heading\" id=\"vyplati-se-predcasny-duchod\">Komu se vyplatí předčasný důchod</h2>"
+  }
+ ],
+ "insert": [
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"privydelek-a-valorizace\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"predcasny-duchod-podle-rocniku\">Předčasný důchod podle ročníku</h2><p class=\"wp-block-paragraph\">Nejdřívější možný odchod do předčasného důchodu (3 roky před důchodovým věkem) pro muže a ženy bez dětí nebo s jedním dítětem:</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Ročník</th><th>Důchodový věk</th><th>Předčasný nejdříve ve věku</th><th>Rok odchodu</th></tr></thead><tbody><tr><td>1962</td><td>64 let a 6 měs.</td><td>61 let a 6 měs.</td><td>2023–2024</td></tr><tr><td>1963</td><td>64 let a 8 měs.</td><td>61 let a 8 měs.</td><td>2024–2025</td></tr><tr><td>1964</td><td>64 let a 10 měs.</td><td>61 let a 10 měs.</td><td>2025–2026</td></tr><tr><td>1965</td><td>65 let</td><td>62 let</td><td>2027</td></tr><tr><td>1966</td><td>65 let a 1 měs.</td><td>62 let a 1 měs.</td><td>2028–2029</td></tr><tr><td>1967</td><td>65 let a 2 měs.</td><td>62 let a 2 měs.</td><td>2029–2030</td></tr><tr><td>1968</td><td>65 let a 3 měs.</td><td>62 let a 3 měs.</td><td>2030–2031</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Rok odchodu závisí na měsíci narození. Ženy s více dětmi mají důchodový věk nižší — tabulku podle počtu dětí najdete v <a href=\"/kalkulacka-odchodu-do-duchodu/\">kalkulačce odchodu do důchodu</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Lze jít do předčasného důchodu po 45 letech bez krácení?",
+   "a": "Ne. I po 45 letech pojištění se předčasný důchod krátí, jen poloviční sazbou 0,75 % výpočtového základu za každých započatých 90 dní. Do 45 let se počítá hlavně výdělečná činnost a jen některé náhradní doby."
+  },
+  {
+   "q": "Kdy může ročník 1964 do předčasného důchodu?",
+   "a": "Muž nebo žena s nejvýš jedním dítětem narození v roce 1964 mají důchodový věk 64 let a 10 měsíců. Předčasně mohou odejít nejdříve v 61 letech a 10 měsících, tedy v letech 2025–2026 podle měsíce narození, pokud mají 40 let pojištění."
+  }
+ ],
+ "modified": "2026-12-13"
+}

@@ -1,0 +1,310 @@
+{
+ "path": "/nahrada-mzdy-za-nemoc/",
+ "kind": "post",
+ "title": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní | Úvěrko",
+ "description": "Kalkulačka náhrady mzdy za nemoc 2027: kolik vám zaplatí zaměstnavatel za prvních 14 dní neschopnosti. 60 % průměrného výdělku po redukci, hranice 2027.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/nahrada-mzdy-za-nemoc/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/nahrada-mzdy-za-nemoc/#webpage",
+     "url": "https://uverko.cz/nahrada-mzdy-za-nemoc/",
+     "name": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní | Úvěrko",
+     "keywords": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Kalkulačka náhrady mzdy za nemoc 2027: kolik vám zaplatí zaměstnavatel za prvních 14 dní neschopnosti. 60 % průměrného výdělku po redukci, hranice 2027.",
+     "name": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní | Úvěrko",
+     "@id": "https://uverko.cz/nahrada-mzdy-za-nemoc/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/nahrada-mzdy-za-nemoc/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/nahrada-mzdy-za-nemoc/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní",
+     "item": "https://uverko.cz/nahrada-mzdy-za-nemoc/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Kalkulačka náhrady mzdy za nemoc 2027: kolik vám zaplatí zaměstnavatel za prvních 14 dní neschopnosti. 60 % průměrného výdělku po redukci, hranice 2027."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/nahrada-mzdy-za-nemoc/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Kalkulačka náhrady mzdy za nemoc 2027: kolik vám zaplatí zaměstnavatel za prvních 14 dní neschopnosti. 60 % průměrného výdělku po redukci, hranice 2027."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní",
+  "h1": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg 1024w, /wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-768x512.jpg 768w, /wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Ruka drží digitální teploměr, v pozadí nemocná žena v posteli"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti zákoníku práce (§ 192 zákona č. 262/2006 Sb.) a redukčním hranicím nemocenského pro rok 2027 (1 723, 2 584 a 5 167 Kč).</div><p class=\"wp-block-paragraph\">Prvních 14 kalendářních dní pracovní neschopnosti platí zaměstnavatel náhradu mzdy, teprve od 15. dne posílá nemocenskou ČSSZ. Kalkulačka spočítá náhradu za pracovní dny nemoci z vaší hrubé mzdy a ukáže, kolik dostanete za hodinu a za den.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7r-hruba\">Hrubá měsíční mzda (Kč)<small>průměr za předchozí čtvrtletí</small></label><input id=\"k7r-hruba\" inputmode=\"numeric\" value=\"40 000\"></div><div class=\"hyk-row\"><label for=\"k7r-tyden\">Týdenní pracovní doba (hodiny)<small>plný úvazek obvykle 40</small></label><input id=\"k7r-tyden\" inputmode=\"numeric\" value=\"40\"></div><div class=\"hyk-row\"><label for=\"k7r-hod\">Délka směny (hodiny)</label><input id=\"k7r-hod\" inputmode=\"numeric\" value=\"8\"></div><div class=\"hyk-row\"><label for=\"k7r-dny\">Pracovní dny nemoci v prvních 14 dnech<small>nejvýš 10 při pětidenním týdnu</small></label><input id=\"k7r-dny\" inputmode=\"numeric\" value=\"10\"></div><div class=\"hyk-row\"><label for=\"k7r-rok\">Rok<small>podle data začátku nemoci</small></label><select id=\"k7r-rok\"><option value=\"2027\">2027</option><option value=\"2026\">2026</option></select></div> <button id=\"k7r-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat náhradu</button></div><div id=\"k7r-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Náhrada mzdy celkem</span><strong id=\"k7r-val\"></strong><div id=\"k7r-grid\" class=\"hyk-grid\"></div><div id=\"k7r-hlas\" class=\"hyk-hlas\"></div><div id=\"k7r-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=4\"></script><h2 class=\"wp-block-heading\" id=\"jak-se-pocita-nahrada-mzdy\">Jak se náhrada mzdy za nemoc počítá</h2><ol class=\"wp-block-list\"><li><strong>Průměrný hodinový výdělek</strong> — zaměstnavatel ho zjistí z hrubé mzdy a odpracovaných hodin za předchozí kalendářní čtvrtletí.</li><li><strong>Redukce</strong> — výdělek se sníží podobně jako u nemocenské: do 1. hranice se počítá 90 %, mezi 1. a 2. hranicí 60 %, mezi 2. a 3. hranicí 30 %, nad 3. hranicí nic.</li><li><strong>Náhrada</strong> — 60 % redukovaného průměrného výdělku za každou zameškanou hodinu směny.</li></ol><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Redukční hranice za hodinu</th><th>2026</th><th>2027</th><th>Započte se</th></tr></thead><tbody><tr><td>1. hranice</td><td>285,78 Kč</td><td>301,53 Kč</td><td>90 %</td></tr><tr><td>2. hranice</td><td>428,58 Kč</td><td>452,20 Kč</td><td>60 %</td></tr><tr><td>3. hranice</td><td>856,98 Kč</td><td>904,23 Kč</td><td>30 %</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Hodinové hranice jsou 0,175násobkem denních redukčních hranic nemocenského. Rozhoduje rok, ve kterém nemoc začala.</p><h3 class=\"wp-block-heading\">Kolik dostanete: příklady pro rok 2027</h3><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Hrubá mzda</th><th>Průměr za hodinu</th><th>Náhrada za hodinu</th><th>Za 10 pracovních dní</th></tr></thead><tbody><tr><td>25 000 Kč</td><td>144,23 Kč</td><td>77,88 Kč</td><td>6 230 Kč</td></tr><tr><td>40 000 Kč</td><td>230,77 Kč</td><td>124,62 Kč</td><td>9 970 Kč</td></tr><tr><td>60 000 Kč</td><td>346,15 Kč</td><td>178,89 Kč</td><td>14 311 Kč</td></tr><tr><td>100 000 Kč</td><td>576,92 Kč</td><td>239,52 Kč</td><td>19 162 Kč</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Výpočet počítá s úvazkem 40 hodin a osmihodinovými směnami. Při nemoci od pondělí do neděle druhého týdne (14 dní) zaplatí zaměstnavatel 10 pracovních dní.</p><h2 class=\"wp-block-heading\" id=\"kdo-plati\">Kdo platí: zaměstnavatel, pak ČSSZ</h2><ul class=\"wp-block-list\"><li><strong>1.–14. kalendářní den:</strong> náhradu mzdy platí zaměstnavatel, a to jen za dny, které by pro vás byly pracovní (a za svátky, za které byste jinak dostali náhradu).</li><li><strong>Od 15. dne:</strong> nemocenskou vyplácí ČSSZ, za kalendářní dny. Výši spočítáte v <a href=\"/kalkulacka-nemocenske/\">kalkulačce nemocenské</a>.</li><li><strong>Karenční doba</strong> (neplacené první 3 dny) už neplatí — náhrada náleží od prvního dne neschopnosti.</li></ul><p class=\"wp-block-paragraph\">Pokud neschopnost začne v den, kdy jste už odpracovali směnu, počítá se 14 dní až od následujícího dne. Nárok vzniká jen zaměstnancům účastným nemocenského pojištění — u dohod v roce 2027 od příjmu 5 000 Kč měsíčně u DPČ a 12 500 Kč u DPP.</p><h2 class=\"wp-block-heading\" id=\"dan-z-nahrady-mzdy\">Daní se náhrada mzdy?</h2><p class=\"wp-block-paragraph\">Ne. Náhrada mzdy za dobu neschopnosti v zákonné výši je <strong>osvobozená od daně z příjmů</strong> a neplatí se z ní sociální ani zdravotní pojištění. Kolik dostanete, tolik vám přijde na účet. Pokud zaměstnavatel dobrovolně platí víc, než ukládá zákon, část nad zákonné minimum se daní jako mzda.</p><p class=\"wp-block-paragraph\"><em>Kalkulačka odhaduje průměrný hodinový výdělek z měsíční mzdy (mzda × 12 / 52 / týdenní úvazek). Zaměstnavatel počítá ze skutečně vyplacené mzdy a odpracovaných hodin za předchozí čtvrtletí, takže se výsledek může lišit.</em></p><p class=\"wp-block-paragraph\"><em>Foto: cottonbro studio, <a href=\"https://www.pexels.com/photo/5858740/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96023,
+  "slug": "nahrada-mzdy-za-nemoc",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg",
+   "alt": "Ruka drží digitální teploměr, v pozadí nemocná žena v posteli",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/nahrada-mzdy-za-nemoc-768x512.jpg"
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "insert": [
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"co-delat-kdyz-dluznik-neplati\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"urok-z-prodleni-financni-urad\">Úrok z prodlení u finančního úřadu</h2><p class=\"wp-block-paragraph\">U daní platí podle daňového řádu (§ 252) vlastní pravidla. Úrok z prodlení vzniká <strong>od čtvrtého dne po splatnosti daně</strong> až do dne zaplacení a jeho výše odpovídá úroku z prodlení podle občanského zákoníku — repo sazba ČNB plus 8 procentních bodů. Po dobu posečkání daně úrok z prodlení nevzniká; místo něj se platí úrok z posečkané částky.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kdy začíná úrok z prodlení u daní?",
+   "a": "Čtvrtý den po původním dni splatnosti daně. Výše odpovídá úroku z prodlení podle občanského zákoníku."
+  }
+ ],
+ "modified": "2026-12-13"
+}

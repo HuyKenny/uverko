@@ -1,0 +1,15 @@
+{
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"nahradni-vyzivne\">Náhradní výživné, když rodič neplatí</h2><p class=\"wp-block-paragraph\">Když povinný rodič výživné neplatí, může dítě dostat od státu <strong>náhradní výživné</strong>. O dávce rozhoduje a vyplácí ji Úřad práce. Podmínky (zákon č. 588/2020 Sb.):</p><ul class=\"wp-block-list\"><li>dítě je nezaopatřené a má v Česku trvalý pobyt a bydliště,</li><li>výživné je určené soudem a kvůli dlužnému výživnému <strong>běží exekuce nebo soudní výkon rozhodnutí</strong>,</li><li>exekuce nebyla v posledních 4 měsících zastavena kvůli nemajetnosti povinného rodiče.</li></ul><p class=\"wp-block-paragraph\">Náhradní výživné je rozdíl mezi výživným určeným soudem a tím, co povinný rodič skutečně zaplatil, <strong>nejvýš 3 000 Kč měsíčně</strong>. Stanoví se vždy na 4 kalendářní měsíce podle průměru předchozích 4 měsíců.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kolik je náhradní výživné?",
+   "a": "Rozdíl mezi výživným určeným soudem a tím, co povinný rodič zaplatil, nejvýš 3 000 Kč měsíčně na dítě. Vyplácí ho Úřad práce, pokud kvůli dlužnému výživnému běží exekuce."
+  }
+ ],
+ "modified": "2026-12-13"
+}

@@ -7,6 +7,10 @@
   {
    "after": "<li><a href=\"/kalkulacka-nemocenske/\">Kalkulačka nemocenské</a></li>",
    "html": "<li><a href=\"/kalkulacka-procent/\">Kalkulačka procent: výpočet procent z čísla, slevy a změny</a></li><li><a href=\"/kalkulacka-sirotciho-duchodu/\">Kalkulačka sirotčího důchodu 2027: výše a nárok</a></li><li><a href=\"/valorizace-duchodu-2027/\">Valorizace důchodů 2027: o kolik se zvýší váš důchod</a></li><li><a href=\"/kalkulacka-predcasneho-duchodu/\">Předčasný důchod 2027: kalkulačka krácení a podmínky</a></li>"
+  },
+  {
+   "after": "<li><a href=\"/kalkulacka-nemocenske/\">Kalkulačka nemocenské</a></li>",
+   "html": "<li><a href=\"/stravenkovy-pausal/\">Stravenkový paušál 2027: kalkulačka a limit bez daně</a></li><li><a href=\"/inflacni-kalkulacka/\">Inflační kalkulačka: kolik mají peníze dnes hodnotu</a></li><li><a href=\"/nahrada-mzdy-za-nemoc/\">Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní</a></li>"
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "replace": [
+  {
+   "find": "<h2 class=\"wp-block-heading\" id=\"jak-pocitat-procenta\">Jak počítat procenta</h2>",
+   "html": "<h2 class=\"wp-block-heading\" id=\"jak-pocitat-procenta\">Výpočet procent: vzorce a příklady</h2>"
+  }
+ ],
+ "insert": [
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"procenta-a-procentni-body\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"vypocet-procent-z-celku\">Výpočet procent z celku</h2><p class=\"wp-block-paragraph\">Chcete vědět, kolik procent tvoří část z celku? Část vydělte celkem a vynásobte stem. Ze 40 000 Kč hrubé mzdy jde na sociální pojištění zaměstnance 2 840 Kč: 2 840 / 40 000 × 100 = <strong>7,1 %</strong>.</p><h2 class=\"wp-block-heading\" id=\"vypocet-procent-z-ceny\">Výpočet procent z ceny a slevy</h2><p class=\"wp-block-paragraph\">Kolik procent je sleva, spočítáte z původní a nové ceny: (původní − nová) / původní × 100. Bunda za 2 490 Kč zlevněná na 1 743 Kč: (2 490 − 1 743) / 2 490 × 100 = <strong>30 %</strong>. Obráceně cenu po slevě dostanete jako cena × (1 − sleva / 100).</p><p class=\"wp-block-paragraph\">Původní cenu ze zlevněné spočítáte dělením: 1 743 / 0,7 = 2 490 Kč. Odečíst 30 % z ceny po slevě by dalo špatný výsledek.</p><h2 class=\"wp-block-heading\" id=\"vypocet-procent-trojclenkou\">Výpočet procent trojčlenkou</h2><p class=\"wp-block-paragraph\">Ve škole se procenta počítají trojčlenkou: celek odpovídá 100 %, hledáte, kolik odpovídá části. Příklad — kolik procent je 360 z 2 400?</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th></th><th>Hodnota</th><th>Procenta</th></tr></thead><tbody><tr><td>celek</td><td>2 400</td><td>100 %</td></tr><tr><td>část</td><td>360</td><td>x %</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">x = 360 × 100 / 2 400 = <strong>15 %</strong>. Trojčlenka dává stejný výsledek jako vzorec „část / celek × 100“, jen je názornější.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jak vypočítat procenta z celku?",
+   "a": "Část vydělte celkem a vynásobte stem. Například 2 840 z 40 000 je 2 840 / 40 000 × 100 = 7,1 %."
+  },
+  {
+   "q": "Jak spočítat původní cenu před slevou?",
+   "a": "Cenu po slevě vydělte (1 − sleva / 100). Zboží za 1 743 Kč po slevě 30 % stálo původně 1 743 / 0,7 = 2 490 Kč."
+  }
+ ],
+ "modified": "2026-12-13"
+}

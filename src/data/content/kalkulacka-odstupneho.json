@@ -1,0 +1,19 @@
+{
+ "insert": [
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"prumerny-vydelek\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"kdy-neni-narok-na-odstupne\">Kdy není nárok na odstupné</h2><ul class=\"wp-block-list\"><li>dáte výpověď sami nebo odcházíte dohodou bez organizačního důvodu,</li><li>zaměstnavatel dá výpověď kvůli neuspokojivým výsledkům, porušení povinností nebo nesplnění předpokladů (§ 52 písm. f) až h)),</li><li>pracovní poměr skončí okamžitým zrušením, zrušením ve zkušební době nebo uplynutím doby určité,</li><li>pracujete na <strong>dohodu o provedení práce nebo o pracovní činnosti</strong> — na ně se odstupné nevztahuje.</li></ul><p class=\"wp-block-paragraph\">Pozor také na návrat ke stejnému zaměstnavateli: když u něj začnete znovu pracovat dřív, než uplyne počet měsíců, ze kterých bylo odstupné spočítané, musíte odstupné nebo jeho poměrnou část vrátit.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kdy nemám nárok na odstupné?",
+   "a": "Když odcházíte na vlastní žádost, dohodou bez organizačního důvodu, po výpovědi pro porušení povinností nebo neuspokojivé výsledky, ve zkušební době, uplynutím doby určité nebo pracujete na DPP či DPČ."
+  },
+  {
+   "q": "Musím vracet odstupné?",
+   "a": "Jen když začnete znovu pracovat u stejného zaměstnavatele dřív, než uplyne počet měsíců, ze kterých se odstupné počítalo. Vrací se poměrná část podle kalendářních dnů."
+  }
+ ],
+ "modified": "2026-12-13"
+}

@@ -1,0 +1,23 @@
+{
+ "insert": [
+  {
+   "before": "</ul><p class=\"uverko-sub\">",
+   "html": "<li><a href=\"/nahrada-mzdy-za-nemoc/\">Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní</a></li>"
+  },
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"delka-osetrovneho\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"osetrovne-na-dite-starsi-10-let\">Ošetřovné na dítě starší 10 let</h2><p class=\"wp-block-paragraph\">U dítěte mladšího 10 let stačí, že je nemocné. Na starší dítě — i na 15leté nebo dospělé — ošetřovné dostanete také, ale jen když lékař potvrdí, že jeho zdravotní stav <strong>nezbytně vyžaduje ošetřování</strong> jinou osobou. Rodič nemusí s dítětem žít ve společné domácnosti.</p><h2 class=\"wp-block-heading\" id=\"osetrovne-na-rodice-a-manzela\">Ošetřovné na rodiče, manžela nebo partnera</h2><p class=\"wp-block-paragraph\">Stejně jako u starších dětí: ošetřovné náleží, když lékař potvrdí, že ošetřovaný potřebuje péči. Bez společné domácnosti ho dostanete při péči o příbuzné v přímé linii (rodiče, prarodiče, děti), sourozence, manžela nebo registrovaného partnera a jejich rodiče. U ostatních osob musíte žít ve společné domácnosti. Na delší péči po hospitalizaci je určené dlouhodobé ošetřovné.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Mám nárok na ošetřovné na dítě starší 10 let?",
+   "a": "Ano, pokud lékař potvrdí, že zdravotní stav dítěte nezbytně vyžaduje ošetřování. U dětí do 10 let stačí, že jsou nemocné."
+  },
+  {
+   "q": "Kdo vyplácí ošetřovné?",
+   "a": "Česká správa sociálního zabezpečení prostřednictvím okresní správy sociálního zabezpečení. Rozhodnutí o potřebě ošetřování vystaví lékař, vy ho předáte zaměstnavateli a ten podklady pošle OSSZ."
+  }
+ ],
+ "modified": "2026-12-13"
+}

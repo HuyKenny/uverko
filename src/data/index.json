@@ -3558,5 +3558,35 @@
 "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "modified": "2026-12-13T09:00:00+01:00",
 "date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/stravenkovy-pausal/",
+"file": "stravenkovy-pausal.json",
+"kind": "post",
+"title": "Stravenkový paušál 2027: kalkulačka a limit na den | Úvěrko",
+"h1": "Stravenkový paušál 2027: kalkulačka a limit bez daně",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/inflacni-kalkulacka/",
+"file": "inflacni-kalkulacka.json",
+"kind": "post",
+"title": "Inflační kalkulačka: hodnota peněz podle inflace ČSÚ | Úvěrko",
+"h1": "Inflační kalkulačka: kolik mají peníze dnes hodnotu",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/nahrada-mzdy-za-nemoc/",
+"file": "nahrada-mzdy-za-nemoc.json",
+"kind": "post",
+"title": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní | Úvěrko",
+"h1": "Náhrada mzdy za nemoc 2027: kalkulačka prvních 14 dní",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
 }
 ]

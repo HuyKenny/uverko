@@ -1,0 +1,310 @@
+{
+ "path": "/stravenkovy-pausal/",
+ "kind": "post",
+ "title": "Stravenkový paušál 2027: kalkulačka a limit na den | Úvěrko",
+ "description": "Stravenkový paušál 2027: kolik může zaměstnavatel dát bez daně a odvodů, kdy na něj máte nárok a kolik dostanete za měsíc. Limit 129,50 Kč na směnu.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/stravenkovy-pausal/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/stravenkovy-pausal/#webpage",
+     "url": "https://uverko.cz/stravenkovy-pausal/",
+     "name": "Stravenkový paušál 2027: kalkulačka a limit na den | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Stravenkový paušál 2027: kalkulačka a limit na den | Úvěrko",
+     "keywords": "Stravenkový paušál 2027: kalkulačka a limit bez daně",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Stravenkový paušál 2027: kolik může zaměstnavatel dát bez daně a odvodů, kdy na něj máte nárok a kolik dostanete za měsíc. Limit 129,50 Kč na směnu.",
+     "name": "Stravenkový paušál 2027: kalkulačka a limit na den | Úvěrko",
+     "@id": "https://uverko.cz/stravenkovy-pausal/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/stravenkovy-pausal/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/stravenkovy-pausal/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Stravenkový paušál 2027: kalkulačka a limit bez daně",
+     "item": "https://uverko.cz/stravenkovy-pausal/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Stravenkový paušál 2027: kalkulačka a limit na den | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Stravenkový paušál 2027: kolik může zaměstnavatel dát bez daně a odvodů, kdy na něj máte nárok a kolik dostanete za měsíc. Limit 129,50 Kč na směnu."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/stravenkovy-pausal/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Stravenkový paušál 2027: kalkulačka a limit bez daně"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Stravenkový paušál 2027: kalkulačka a limit na den | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Stravenkový paušál 2027: kolik může zaměstnavatel dát bez daně a odvodů, kdy na něj máte nárok a kolik dostanete za měsíc. Limit 129,50 Kč na směnu."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Stravenkový paušál 2027: kalkulačka a limit bez daně",
+  "h1": "Stravenkový paušál 2027: kalkulačka a limit bez daně",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg 1024w, /wp-content/uploads/2026/12/stravenkovy-pausal-768x512.jpg 768w, /wp-content/uploads/2026/12/stravenkovy-pausal-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Žena obědvá salát u pracovního stolu s notebookem"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti zákonu o daních z příjmů (§ 6 odst. 9 písm. b) zákona č. 586/1992 Sb.), zákoníku práce (§ 176) a vyhlášce MPSV č. 573/2025 Sb. o stravném.</div><p class=\"wp-block-paragraph\">Stravenkový paušál je peněžitý příspěvek na jídlo, který zaměstnavatel posílá spolu se mzdou místo stravenek. Do zákonného limitu za směnu je bez daně a bez sociálního i zdravotního pojištění. Kalkulačka spočítá, kolik dostanete za měsíc a jestli část příspěvku nepřesahuje limit.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7s-dny\">Odpracované směny v měsíci<small>jen směny, kdy jste pracovali aspoň 3 hodiny</small></label><input id=\"k7s-dny\" inputmode=\"numeric\" value=\"20\"></div><div class=\"hyk-row\"><label for=\"k7s-dlouhe\">Z toho směny delší než 11 hodin<small>za ně náleží druhý příspěvek; jinak nechte 0</small></label><input id=\"k7s-dlouhe\" inputmode=\"numeric\" value=\"0\"></div><div class=\"hyk-row\"><label for=\"k7s-castka\">Příspěvek za směnu (Kč)<small>kolik dává zaměstnavatel; prázdné = zákonný limit</small></label><input id=\"k7s-castka\" inputmode=\"numeric\" placeholder=\"129,50\"></div><div class=\"hyk-row\"><label for=\"k7s-rok\">Rok</label><select id=\"k7s-rok\"><option value=\"2027\">2027</option><option value=\"2026\">2026</option></select></div> <button id=\"k7s-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat paušál</button></div><div id=\"k7s-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Na účet za měsíc</span><strong id=\"k7s-val\"></strong><div id=\"k7s-grid\" class=\"hyk-grid\"></div><div id=\"k7s-hlas\" class=\"hyk-hlas\"></div><div id=\"k7s-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=4\"></script><h2 class=\"wp-block-heading\" id=\"limit-stravenkoveho-pausalu-2027\">Kolik je stravenkový paušál v roce 2027</h2><p class=\"wp-block-paragraph\">Zákon neurčuje, kolik musí zaměstnavatel dát — příspěvek na stravování je dobrovolný. Stanoví jen hranici, do které je příspěvek <strong>osvobozený od daně i od pojistného</strong>: 70 % horní hranice stravného, které stát platí svým zaměstnancům na pracovní cestě trvající 5 až 12 hodin.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Rok</th><th>Stravné 5–12 h (horní hranice)</th><th>Limit paušálu za směnu</th><th>Za 20 směn</th></tr></thead><tbody><tr><td>2026</td><td>185 Kč</td><td>129,50 Kč</td><td>2 590 Kč</td></tr><tr><td>2027</td><td>vyhláška zatím nevyšla</td><td>129,50 Kč do vydání vyhlášky</td><td>2 590 Kč</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Sazby stravného na další rok vydává Ministerstvo práce a sociálních věcí vyhláškou, obvykle v prosinci. K 13. 12. 2026 vyhláška pro rok 2027 ještě nevyšla, proto kalkulačka počítá s limitem 129,50 Kč. Jakmile ministerstvo sazby zveřejní, částku upravíme.</p><h2 class=\"wp-block-heading\" id=\"kdy-mate-narok\">Kdy máte na stravenkový paušál nárok</h2><ul class=\"wp-block-list\"><li>Během směny jste <strong>pracovali aspoň 3 hodiny</strong>.</li><li>Za tu směnu vám nevzniklo <strong>stravné z pracovní cesty</strong> — buď paušál, nebo stravné, ne obojí.</li><li>Pokud je směna i s povinnou přestávkou <strong>delší než 11 hodin</strong>, může zaměstnavatel dát druhý příspěvek, zase do 70 % stravného.</li><li>Dovolená, nemoc, svátek nebo home office bez odpracovaných 3 hodin se nepočítají. Práce z domova se počítá, pokud v ní odpracujete aspoň 3 hodiny.</li></ul><p class=\"wp-block-paragraph\">Paušál se obvykle vyplácí zpětně s výplatou za měsíc, kdy jste směny odpracovali. Jak se vám změní čistá mzda, ukáže <a href=\"/vypocet-ciste-mzdy-mzdova-kalkulacka/\">mzdová kalkulačka</a>.</p><h2 class=\"wp-block-heading\" id=\"dan-z-pausalu\">Daň a odvody: co když zaměstnavatel dá víc</h2><p class=\"wp-block-paragraph\">Do limitu je paušál pro zaměstnance <strong>čistý příjem</strong>: neplatí se z něj daň ani pojistné a nepočítá se do hrubé mzdy. Část nad limit se daní jako mzda — zaměstnanec z ní zaplatí 15 % zálohu na daň, 7,1 % sociální a 4,5 % zdravotní pojištění. Z přebytku tak dostanete zhruba tři čtvrtiny.</p><h3 class=\"wp-block-heading\">Příklad</h3><p class=\"wp-block-paragraph\">Zaměstnavatel dává 150 Kč za směnu a v měsíci máte 20 směn. Limit 129,50 Kč × 20 = 2 590 Kč je bez daně. Zbylých 410 Kč se zdaní, na účet z nich přijde asi 312 Kč. Celkem dostanete přibližně <strong>2 902 Kč</strong>.</p><h2 class=\"wp-block-heading\" id=\"pausal-nebo-stravenky\">Stravenkový paušál, nebo stravenky?</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th></th><th>Stravenkový paušál</th><th>Stravenky a stravenkové karty</th></tr></thead><tbody><tr><td>Forma</td><td>peníze se mzdou na účet</td><td>poukázky nebo karta u provozovatele</td></tr><tr><td>Kde utratíte</td><td>kdekoli, i v obchodě</td><td>jen v provozovnách, které je přijímají</td></tr><tr><td>Limit bez daně</td><td>70 % stravného za směnu</td><td>stejný limit na příspěvek zaměstnavatele</td></tr><tr><td>Poplatky</td><td>žádné</td><td>provozovatel si účtuje poplatky</td></tr><tr><td>Podíl zaměstnance</td><td>neplatí nic</td><td>často doplácí část hodnoty stravenky</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Zaměstnavatel si může vybrat, kterou formu nabídne, a nemusí dát obě. Volba mezi stravenkami a paušálem patří do vnitřního předpisu nebo kolektivní smlouvy.</p><p class=\"wp-block-paragraph\"><em>Kalkulačka počítá s odpracovanými směnami, které zadáte. U zaměstnanců bez rozvrhu směn (například při práci z domova bez pevné doby) se limit vztahuje na kalendářní den.</em></p><p class=\"wp-block-paragraph\"><em>Foto: kaboompics, <a href=\"https://www.pexels.com/photo/8547604/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96021,
+  "slug": "stravenkovy-pausal",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Stravenkový paušál 2027: kalkulačka a limit bez daně",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg",
+   "alt": "Žena obědvá salát u pracovního stolu s notebookem",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/stravenkovy-pausal-768x512.jpg"
+   }
+  }
+ }
+}

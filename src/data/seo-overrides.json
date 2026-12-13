@@ -202,8 +202,8 @@
 		"description": "Vinkulace pojistného plnění: banka u hypotéky chce, aby pojistka nemovitosti vyplatila peníze jí. Jak vinkulace funguje a jak ji zrušit."
 	},
 	"/kalkulacka-odchodu-do-duchodu/": {
-		"description": "Kalkulačka odchodu do důchodu 2027: zjistěte svůj důchodový věk podle data narození a počtu vychovaných dětí a kdy můžete jít do předčasného.",
-		"title": "Kalkulačka odchodu do důchodu 2027 | Úvěrko"
+		"description": "Výpočet odchodu do důchodu 2027: zjistěte důchodový věk podle data narození a počtu dětí, tabulka podle ročníku a nejbližší předčasný důchod.",
+		"title": "Výpočet odchodu do důchodu 2027: kalkulačka věku | Úvěrko"
 	},
 	"/co-je-brutto-a-netto/": {
 		"description": "Brutto a netto: rozdíl u mzdy (hrubá a čistá), u ceny (s DPH a bez DPH) i u hmotnosti zboží. Vysvětlení s příklady."
@@ -249,7 +249,8 @@
 		"description": "Všeobecné obchodní podmínky webu Úvěrko.cz: práva a povinnosti provozovatele a uživatelů, odpovědnost za informace a odkazy na partnery."
 	},
 	"/kalkulacka-slozeneho-uroceni/": {
-		"description": "Kalkulačka složeného úročení: spočítejte, kolik vám vydělají úspory nebo investice při pravidelném vkladu a úročení úroků. S vysvětlením."
+		"description": "Kalkulačka spoření a složeného úročení: kolik naspoříte pravidelným měsíčním vkladem při daném úroku, tabulka spoření na 10 až 30 let a vliv inflace.",
+		"title": "Kalkulačka spoření a složeného úročení | Úvěrko"
 	},
 	"/jak-zrusit-povinne-ruceni-pri-prodeji-auta/": {
 		"description": "Prodej auta povinné ručení sám neukončí. Jak ho zrušit, jaké doklady pojišťovně poslat, kdy vám vrátí přeplatek a co s bonusem."
@@ -918,5 +919,24 @@
 	"/zivotni-minimum/": {
 		"title": "Životní minimum 2027: kolik je a jak se počítá | Úvěrko",
 		"description": "Životní minimum 2027: jednotlivec 5 500 Kč, existenční minimum 3 130 Kč. Kalkulačka pro domácnost, tabulka částek a vliv na srážky ze mzdy."
+	},
+	"/kalkulacka-procent/": {
+		"title": "Výpočet procent: kalkulačka procent z čísla a celku | Úvěrko",
+		"description": "Výpočet procent online: kolik je X % z čísla, kolik procent je část z celku, sleva a změna v procentech. Vzorce, trojčlenka a příklady."
+	},
+	"/kalkulacka-dph/": {
+		"title": "Výpočet DPH 2027: kalkulačka ceny s DPH a bez DPH | Úvěrko",
+		"description": "Výpočet DPH 2027: cena s DPH a bez DPH, DPH z celkové částky (shora), základ daně a koeficient 1,21 a 1,12. Sazby 21 % a 12 %."
+	},
+	"/kalkulacka-dovolene/": {
+		"title": "Nárok na dovolenou 2027: kalkulačka dovolené v hodinách | Úvěrko",
+		"description": "Nárok na dovolenou 2027: kolik hodin dovolené vám patří, poměrná část, dovolená na DPP a DPČ, ve zkušební době a tabulka podle odpracovaných týdnů."
+	},
+	"/kalkulacka-vyzivneho/": {
+		"title": "Výživné 2027: kalkulačka výživného na dítě | Úvěrko",
+		"description": "Kalkulačka výživného 2027 podle doporučující tabulky ministerstva: kolik platit na dítě podle příjmu a věku, kontrolní částka a náhradní výživné."
+	},
+	"/kalkulacka-predcasneho-duchodu/": {
+		"title": "Předčasný důchod 2027: kalkulačka krácení a ročníky | Úvěrko"
 	}
 }

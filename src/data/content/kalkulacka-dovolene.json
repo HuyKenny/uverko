@@ -1,0 +1,19 @@
+{
+ "insert": [
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"co-se-pocita-jako-odpracovano\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"kdy-vznika-narok-na-dovolenou\">Kdy vzniká nárok na dovolenou</h2><ul class=\"wp-block-list\"><li><strong>Dovolená za celý rok</strong> — když u stejného zaměstnavatele odpracujete v kalendářním roce 52 týdnů.</li><li><strong>Poměrná část</strong> — když pracovní poměr netrvá celý rok, ale odpracujete aspoň <strong>4 týdny</strong>. Za každý odpracovaný týden dostanete 1/52 ročního nároku.</li><li>Kdy dovolenou čerpáte, určuje zaměstnavatel podle rozvrhu dovolené.</li></ul><h3 class=\"wp-block-heading\">Tabulka nároku podle odpracovaných týdnů (úvazek 40 hodin)</h3><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Odpracované týdny</th><th>Výměra 4 týdny</th><th>Výměra 5 týdnů</th></tr></thead><tbody><tr><td>4</td><td>13 h</td><td>16 h</td></tr><tr><td>13</td><td>40 h</td><td>50 h</td></tr><tr><td>26</td><td>80 h</td><td>100 h</td></tr><tr><td>39</td><td>120 h</td><td>150 h</td></tr><tr><td>52</td><td>160 h</td><td>200 h</td></tr></tbody></table></div><h2 class=\"wp-block-heading\" id=\"dovolena-na-dpp-a-dpc\">Dovolená na DPP a DPČ</h2><p class=\"wp-block-paragraph\">Na dohodu o provedení práce i dohodu o pracovní činnosti máte nárok na dovolenou od roku 2024. Zákon pro ni počítá s fiktivní týdenní pracovní dobou <strong>20 hodin</strong>. Nárok vzniká, když odpracujete aspoň 4 × 20 = <strong>80 hodin</strong>; za každých odpracovaných 20 hodin pak dostanete 1/52 ročního nároku.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Odpracováno na dohodu</th><th>Dovolená (výměra 4 týdny)</th></tr></thead><tbody><tr><td>méně než 80 h</td><td>nevzniká</td></tr><tr><td>80 h</td><td>7 h</td></tr><tr><td>200 h</td><td>16 h</td></tr><tr><td>520 h</td><td>40 h</td></tr><tr><td>1 040 h (celý rok)</td><td>80 h</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Dovolená na dohodu se proplácí průměrným výdělkem. Pokud ji nevyčerpáte do konce dohody, zaměstnavatel ji musí proplatit.</p><h2 class=\"wp-block-heading\" id=\"dovolena-ve-zkusebni-dobe\">Dovolená ve zkušební době</h2><p class=\"wp-block-paragraph\">Ve zkušební době vzniká nárok na dovolenou stejně jako jindy a čerpat ji můžete, když ji zaměstnavatel určí. Zkušební doba se ale o dny dovolené <strong>prodlužuje</strong> — za každý celý den volna se posune její konec o den.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Mám nárok na dovolenou na DPP?",
+   "a": "Ano, od roku 2024. Musíte odpracovat aspoň 80 hodin. Za rok s 1 040 odpracovanými hodinami vznikne nárok na 80 hodin dovolené při výměře 4 týdny."
+  },
+  {
+   "q": "Můžu si vzít dovolenou ve zkušební době?",
+   "a": "Ano, nárok vzniká i ve zkušební době. Zkušební doba se ale o dny vyčerpané dovolené prodlouží."
+  }
+ ],
+ "modified": "2026-12-13"
+}

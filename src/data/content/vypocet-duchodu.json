@@ -3,6 +3,31 @@
   {
    "before": "</ul><p class=\"uverko-sub\">",
    "html": "<li><a href=\"/kalkulacka-predcasneho-duchodu/\">Předčasný důchod 2027: kalkulačka krácení a podmínky</a></li><li><a href=\"/valorizace-duchodu-2027/\">Valorizace důchodů 2027: o kolik se zvýší váš důchod</a></li>"
+  },
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"minimalni-duchod\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"vypocet-duchodu-z-platu\">Výpočet důchodu z platu: tabulka</h2><p class=\"wp-block-paragraph\">Orientační starobní důchod přiznaný v roce 2027 při 40 letech pojištění, bez výchovného. Plat je průměrný hrubý měsíční příjem za celou kariéru přepočtený na dnešní úroveň.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Průměrný hrubý plat</th><th>Procentní výměra</th><th>Důchod celkem</th></tr></thead><tbody><tr><td>25 000 Kč</td><td>13 630 Kč</td><td>18 800 Kč</td></tr><tr><td>35 000 Kč</td><td>15 179 Kč</td><td>20 349 Kč</td></tr><tr><td>45 000 Kč</td><td>16 729 Kč</td><td>21 899 Kč</td></tr><tr><td>60 000 Kč</td><td>19 053 Kč</td><td>24 223 Kč</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Kvůli redukčním hranicím roste důchod pomaleji než plat: o 35 000 Kč vyšší průměrný plat přidá k důchodu jen asi 5 400 Kč měsíčně.</p>"
+  },
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"jak-zjistit-presnou-vysi\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"predbezny-vypocet-duchodu-cssz\">Předběžný výpočet důchodu od ČSSZ</h2><p class=\"wp-block-paragraph\">Přesnější odhad než kalkulačka dá ČSSZ, která zná vaše skutečné výdělky a doby pojištění. Na <a href=\"https://www.cssz.gov.cz/web/cz/informativni-duchodova-aplikace-ida-\" rel=\"noopener\" target=\"_blank\">ePortálu ČSSZ</a> máte zdarma dvě služby:</p><ul class=\"wp-block-list\"><li><strong>Informativní důchodová aplikace (IDA)</strong> — ukáže, kolik let pojištění ČSSZ eviduje, a odhad výše důchodu, kdybyste o něj žádali v aktuálním roce.</li><li><strong>Informativní výpočet starobního důchodu</strong> — pro ty, kdo mají do důchodu nejvýš 5 let. Odhadne důchod až 5 let dopředu ve třech variantách (minimalistické, střední a optimistické).</li></ul><p class=\"wp-block-paragraph\">Přihlásíte se přes Identitu občana (bankovní identita, eObčanka) nebo datovou schránku. Závazně důchod spočítá ČSSZ až po podání žádosti o důchod.</p>"
   }
- ]
+ ],
+ "replace": [
+  {
+   "find": "<h2 class=\"wp-block-heading\" id=\"jak-se-pocita-duchod-2027\">Jak se počítá starobní důchod v roce 2027</h2>",
+   "html": "<h2 class=\"wp-block-heading\" id=\"jak-se-pocita-duchod-2027\">Jak se počítá důchod v roce 2027: vzorec</h2>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jak si nechat udělat předběžný výpočet důchodu?",
+   "a": "Na ePortálu ČSSZ v Informativní důchodové aplikaci (IDA), kam se přihlásíte přes Identitu občana nebo datovou schránku. Ukáže evidované doby pojištění a odhad důchodu pro aktuální rok. Kdo má do důchodu nejvýš 5 let, může využít i informativní výpočet s odhadem až 5 let dopředu."
+  },
+  {
+   "q": "Kolik bude důchod při platu 35 000 Kč?",
+   "a": "Při průměrném hrubém příjmu 35 000 Kč a 40 letech pojištění vychází důchod přiznaný v roce 2027 zhruba na 20 349 Kč měsíčně."
+  }
+ ],
+ "modified": "2026-12-13"
 }

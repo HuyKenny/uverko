@@ -1,0 +1,27 @@
+{
+ "insert": [
+  {
+   "before": "</ul><p class=\"uverko-sub\">",
+   "html": "<li><a href=\"/inflacni-kalkulacka/\">Inflační kalkulačka: kolik mají peníze dnes hodnotu</a></li>"
+  },
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"nejnizsi-duchody-2027\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"valorizace-invalidnich-vdovskych-a-sirotcich-duchodu\">Valorizace invalidních, vdovských a sirotčích důchodů</h2><p class=\"wp-block-paragraph\">Valorizace se týká všech vyplácených důchodů. Invalidní, vdovský, vdovecký i sirotčí důchod dostane od ledna 2027 vyšší základní výměru (5 170 Kč) a procentní výměru zvýšenou o 0,2 %. Kalkulačka výše proto funguje pro všechny druhy důchodů — zadejte celkovou částku z prosince 2026.</p>"
+  },
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"kdy-bude-dalsi-valorizace\">Kdy bude další valorizace</h2><ul class=\"wp-block-list\"><li><strong>Řádná valorizace</strong> je vždy od 1. ledna. Další tedy přijde v lednu 2028. Rozhoduje růst cen za období od července do června a třetina růstu reálné mzdy.</li><li><strong>Mimořádná valorizace</strong> přichází, když růst cen dosáhne aspoň 5 %. Pokud se to stane do února, zvýší se procentní výměry od července; při dosažení v březnu až červnu od pátého následujícího měsíce.</li></ul><p class=\"wp-block-paragraph\">Jak rychle rostou ceny, si můžete ověřit v <a href=\"/inflacni-kalkulacka/\">inflační kalkulačce</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kdy bude další valorizace důchodů?",
+   "a": "Řádná valorizace je vždy od 1. ledna, další tedy v lednu 2028. Mimořádně se důchody zvyšují jen tehdy, když růst cen dosáhne aspoň 5 %."
+  },
+  {
+   "q": "Zvyšují se i invalidní a vdovské důchody?",
+   "a": "Ano. Valorizace se týká všech vyplácených důchodů — starobních, invalidních, vdovských, vdoveckých i sirotčích. Základní výměra roste na 5 170 Kč a procentní výměra o 0,2 %."
+  }
+ ],
+ "modified": "2026-12-13"
+}

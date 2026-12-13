@@ -3,6 +3,27 @@
   {
    "before": "</ul><p class=\"uverko-sub\">",
    "html": "<li><a href=\"/kalkulacka-procent/\">Kalkulačka procent: výpočet procent z čísla, slevy a změny</a></li>"
+  },
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"kdo-plati-dph\">",
+   "html": "<h2 class=\"wp-block-heading\" id=\"vypocet-zakladu-dph\">Výpočet základu DPH a ceny bez DPH</h2><p class=\"wp-block-paragraph\">Základ daně je cena bez DPH. Z ceny včetně daně ho spočítáte vydělením <strong>koeficientem 1,21</strong> (základní sazba) nebo <strong>1,12</strong> (snížená sazba). Daň je rozdíl mezi cenou s DPH a základem — přesně tak to od roku 2019 předepisuje § 37 zákona o DPH.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Cena s DPH</th><th>Sazba</th><th>Základ (cena bez DPH)</th><th>DPH</th></tr></thead><tbody><tr><td>5 000 Kč</td><td>21 %</td><td>4 132,23 Kč</td><td>867,77 Kč</td></tr><tr><td>12 100 Kč</td><td>21 %</td><td>10 000 Kč</td><td>2 100 Kč</td></tr><tr><td>5 000 Kč</td><td>12 %</td><td>4 464,29 Kč</td><td>535,71 Kč</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Na fakturách plátců DPH musí být základ a daň uvedené zvlášť pro každou sazbu. Pokud kupujete jako firma, porovnávejte ceny bez DPH — daň z nákupu si plátce odečte. Spotřebitel naopak platí cenu s DPH.</p>"
   }
- ]
+ ],
+ "replace": [
+  {
+   "find": "<h3 class=\"wp-block-heading\">Z ceny s DPH (shora)</h3>",
+   "html": "<h3 class=\"wp-block-heading\">Výpočet DPH z celkové částky (shora)</h3>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jak spočítat DPH z celkové částky?",
+   "a": "Celkovou částku vydělte 1,21 (nebo 1,12 u snížené sazby) — dostanete cenu bez DPH. DPH je rozdíl mezi celkovou částkou a cenou bez DPH. Z 5 000 Kč je to při 21 % 867,77 Kč."
+  },
+  {
+   "q": "Jaký je koeficient DPH v roce 2027?",
+   "a": "Pro výpočet ceny bez DPH se celková částka dělí koeficientem 1,21 u základní sazby a 1,12 u snížené. Starý zaokrouhlený koeficient (0,1736) se od roku 2019 nepoužívá."
+  }
+ ],
+ "modified": "2026-12-13"
 }
