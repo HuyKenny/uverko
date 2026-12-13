@@ -39,6 +39,14 @@
 		var o = $(pre + '-out');
 		o.hidden = false;
 		$(pre + '-err').textContent = '';
+		// theme CSS has word-break:break-all on the big value, so a trailing word would split mid-word on phones
+		var lab = o.querySelector('.hyk-label');
+		if (lab) {
+			if (lab.getAttribute('data-l') === null) lab.setAttribute('data-l', lab.textContent);
+			var per = / měsíčně$/.test(main);
+			lab.textContent = lab.getAttribute('data-l') + (per ? ' měsíčně' : '');
+			if (per) main = main.slice(0, -8);
+		}
 		$(pre + '-val').textContent = main;
 		var g = $(pre + '-grid'), h = $(pre + '-hlas');
 		g.textContent = '';
@@ -176,8 +184,8 @@
 		var zem = num(pre + '-zem'), z26 = val(pre + '-rok') === '2026', vlastni = num(pre + '-vlastni');
 		if (!(zem > 0)) return fail(pre, 'Zadejte výši důchodu zemřelého.');
 		function proc27(total) { return z26 ? up(Math.max(0, total - DUCH.zakl2026) * DUCH.valorizace) : Math.max(0, total - DUCH.zakl); }
-		var pz = proc27(zem), vd = DUCH.zakl + up(pz * 0.5);
-		var grid = [['Základní výměra 2027', kc(DUCH.zakl)], ['Procentní výměra (50 %)', kc(up(pz * 0.5))], ['Vdovský důchod sám', kc(vd)]];
+		var pz = proc27(zem), pvd = Math.max(up(pz * 0.5), 2585), vd = DUCH.zakl + pvd;
+		var grid = [['Základní výměra 2027', kc(DUCH.zakl)], ['Procentní výměra (50 %, nejméně 2 585 Kč)', kc(pvd)], ['Vdovský důchod sám', kc(vd)]];
 		if (vlastni > 0) {
 			var pv = proc27(vlastni), own = DUCH.zakl + pv, vyplata, t;
 			if (own >= vd) { vyplata = own + up(pz * 0.5 * 0.5); t = 'Vyšší je váš vlastní důchod — ten dostanete celý a k němu polovinu procentní výměry vdovského.'; }
@@ -387,6 +395,87 @@
 		var dospeli = sam ? 5500 : dosp ? ZM.prvni + (dosp - 1) * ZM.dalsi : 0, zm = dospeli + deti;
 		show(pre, kc(zm) + ' měsíčně', [['Dospělí', kc(dospeli)], ['Děti', kc(deti)], ['Existenční minimum dospělého', kc(3130)]],
 			sam ? 'Jednotlivec, který žije sám, má vyšší částku (5 500 Kč) než první dospělý ve vícečlenné domácnosti (5 000 Kč).' : 'Životní minimum domácnosti je součet částek všech společně posuzovaných osob.');
+	};
+
+	// ══ kolo 2 (13. 12. 2026): důchodový věk, procenta, sirotčí, valorizace, předčasný ══
+	// příloha č. 1 zákona 155/1995 Sb. (ročníky 1936–1973): měsíce věku pro [muž, žena 0, 1, 2, 3–4, 5+ dětí]
+	var VEK = [[722,684,672,660,648,636],[724,684,672,660,648,636],[726,684,672,660,648,636],[728,688,672,660,648,636],[730,692,676,660,648,636],[732,696,680,664,648,636],[734,700,684,668,652,636],[736,704,688,672,656,640],[738,708,692,676,660,644],[740,712,696,680,664,648],[742,716,700,684,668,652],[744,720,704,688,672,656],[746,724,708,692,676,660],[748,728,712,696,680,664],[750,732,716,700,684,668],[752,736,720,704,688,672],[754,740,724,708,692,676],[756,744,728,712,696,680],[758,748,732,716,700,684],[760,752,736,720,704,688],[762,758,740,724,708,692],[764,764,746,728,712,696],[766,766,752,734,716,700],[768,768,758,740,722,704],[770,770,764,746,728,710],[772,772,770,752,734,716],[774,774,774,758,740,722],[776,776,776,764,746,728],[778,778,778,770,752,734],[780,780,780,776,758,740],[781,781,781,781,764,746],[782,782,782,782,770,752],[783,783,783,783,776,758],[784,784,784,784,782,764],[785,785,785,785,785,770],[786,786,786,786,786,776],[787,787,787,787,787,782],[788,788,788,788,788,788]];
+	function vekMesice(rok, zena, deti) {
+		if (rok >= 1989) return 804;
+		if (rok >= 1974) return 788 + (rok - 1973);
+		if (rok < 1936) return null;
+		var col = !zena ? 0 : deti >= 5 ? 5 : deti >= 3 ? 4 : deti + 1;
+		return VEK[rok - 1936][col];
+	}
+	// § 32 odst. 2: den, který se číslem shoduje se dnem narození, jinak poslední den měsíce
+	function plusMesice(d, m) {
+		var y = d.getUTCFullYear(), mo = d.getUTCMonth() + m, day = d.getUTCDate();
+		var ty = y + Math.floor(mo / 12), tm = ((mo % 12) + 12) % 12, last = new Date(Date.UTC(ty, tm + 1, 0)).getUTCDate();
+		return new Date(Date.UTC(ty, tm, Math.min(day, last)));
+	}
+	function dfmt(d) { return d.getUTCDate() + '. ' + (d.getUTCMonth() + 1) + '. ' + d.getUTCFullYear(); }
+	function rm(m) { var r = Math.floor(m / 12), k = m % 12; return r + ' let' + (k ? ' a ' + k + ' ' + (k === 1 ? 'měsíc' : k < 5 ? 'měsíce' : 'měsíců') : ''); }
+	C.k7a = function (pre) {
+		var nar = datum(pre + '-narozeni'), zena = val(pre + '-pohlavi') === 'z', deti = num(pre + '-deti');
+		if (!nar) return fail(pre, 'Zadejte datum narození.');
+		if (!(deti >= 0)) deti = 0;
+		var m = vekMesice(nar.getUTCFullYear(), zena, Math.floor(deti));
+		if (m === null) return fail(pre, 'Kalkulačka počítá pro ročníky od 1936.');
+		var d = plusMesice(nar, m), pred = plusMesice(nar, m - 36);
+		var t = (zena && nar.getUTCFullYear() < 1973 ? 'U žen narozených do roku 1972 snižuje důchodový věk počet vychovaných dětí. ' : '') +
+			'Předčasně můžete odejít nejdříve 3 roky před důchodovým věkem, pokud máte aspoň 40 let pojištění — důchod se ale trvale krátí.';
+		show(pre, dfmt(d), [['Důchodový věk', rm(m)], ['Nejdříve předčasně', dfmt(pred)]], t);
+	};
+
+	// ── procenta ──
+	C.k7x = function (pre) {
+		var a = num(pre + '-a'), b = num(pre + '-b'), typ = val(pre + '-typ'), r, popis;
+		if (isNaN(a) || isNaN(b)) return fail(pre, 'Vyplňte obě čísla.');
+		function f(x) { return (Math.round(x * 100) / 100).toLocaleString('cs-CZ'); }
+		if (typ === 'zcisla') { r = a / 100 * b; popis = f(a) + ' % z ' + f(b) + ' je ' + f(r) + '.'; }
+		else if (typ === 'kolik') { if (!b) return fail(pre, 'Druhé číslo nesmí být nula.'); r = a / b * 100; popis = f(a) + ' je ' + f(r) + ' % z ' + f(b) + '.'; return show(pre, f(r) + ' %', [], popis); }
+		else if (typ === 'zmena') { if (!a) return fail(pre, 'Původní hodnota nesmí být nula.'); r = (b - a) / a * 100; popis = 'Z ' + f(a) + ' na ' + f(b) + ' je to ' + (r >= 0 ? 'nárůst' : 'pokles') + ' o ' + f(Math.abs(r)) + ' %.'; return show(pre, (r >= 0 ? '+' : '−') + f(Math.abs(r)) + ' %', [['Rozdíl', f(b - a)]], popis); }
+		else if (typ === 'plus') { r = b * (1 + a / 100); popis = f(b) + ' zvýšeno o ' + f(a) + ' % je ' + f(r) + '.'; }
+		else { r = b * (1 - a / 100); popis = f(b) + ' snížené o ' + f(a) + ' % (sleva) je ' + f(r) + ', ušetříte ' + f(b - r) + '.'; }
+		show(pre, f(r), [], popis);
+	};
+
+	// ── sirotčí důchod ── § 53 zákona 155/1995 Sb., NV 177/2026 Sb.
+	C.k7w = function (pre) {
+		var zem = num(pre + '-zem'), z26 = val(pre + '-rok') === '2026';
+		if (!(zem > 0)) return fail(pre, 'Zadejte výši důchodu zemřelého rodiče.');
+		var pz = z26 ? up(Math.max(0, zem - DUCH.zakl2026) * DUCH.valorizace) : Math.max(0, zem - DUCH.zakl), ps = Math.max(up(pz * 0.4), 2068);
+		show(pre, kc(DUCH.zakl + ps) + ' měsíčně', [['Základní výměra 2027', kc(DUCH.zakl)], ['Procentní výměra (40 %, nejméně 2 068 Kč)', kc(ps)], ['Procentní výměra zemřelého', kc(pz)]],
+			'Sirotčí důchod náleží po každém zemřelém rodiči zvlášť, dokud je dítě nezaopatřené (nejdéle do 26 let).' + (z26 ? ' Částku z roku 2026 jsme přepočítali o lednovou valorizaci 2027.' : ''));
+	};
+
+	// ── valorizace důchodů 2027 ── NV 177/2026 Sb. § 5
+	C.k7j = function (pre) {
+		var d = num(pre + '-duchod'), pv = num(pre + '-proc'), pred = val(pre + '-pred') === '1';
+		if (!(d > 0)) return fail(pre, 'Zadejte výši důchodu v prosinci 2026.');
+		var zakl = 4900, proc = pv > 0 ? pv : Math.max(0, d - zakl);
+		var nproc = pred ? proc : up(proc * 1.002), nove = d + 270 + (nproc - proc);
+		show(pre, kc(nove) + ' měsíčně', [['Zvýšení celkem', '+' + kc(nove - d)], ['Základní výměra', '+270 Kč'], ['Procentní výměra', '+' + kc(nproc - proc)]],
+			pred ? 'U předčasného důchodu přiznaného po 30. 9. 2023 se procentní výměra nezvyšuje, dokud nedosáhnete důchodového věku (před 1. 1. 2027 jste ho nedosáhli). Zvýší se jen základní výměra.' :
+			'Od ledna 2027 roste základní výměra o 270 Kč na 5 170 Kč a procentní výměra o 0,2 %.' + (pv > 0 ? '' : ' Procentní výměru jsme odvodili jako důchod minus 4 900 Kč; přesnou najdete v rozhodnutí o důchodu.'));
+	};
+
+	// ── předčasný důchod ── § 31 a § 36 zákona 155/1995 Sb.
+	C.k7k = function (pre) {
+		var ovz = num(pre + '-ovz'), roky = num(pre + '-roky'), mes = num(pre + '-mesice'), deti = num(pre + '-deti'), r45 = val(pre + '-r45') === '1';
+		if (!(ovz > 0)) return fail(pre, 'Zadejte průměrný hrubý měsíční příjem.');
+		if (!(roky > 0)) return fail(pre, 'Zadejte dobu pojištění.');
+		if (!(mes > 0)) return fail(pre, 'Zadejte, o kolik měsíců dříve chcete odejít.');
+		if (!(deti >= 0)) deti = 0;
+		roky = Math.floor(roky); mes = Math.round(mes);
+		if (mes > 36) return show(pre, 'Nárok nevznikne', [], 'Předčasně můžete odejít nejvýš 3 roky (36 měsíců) před důchodovým věkem.', false);
+		if (roky < 40) return show(pre, 'Nárok nevznikne', [], 'Na předčasný důchod je potřeba aspoň 40 let pojištění. Zkuste počítat s řádným důchodem.', false);
+		var d = STAR[2027], vz = up(Math.min(ovz, d.h1) * d.k1 + Math.max(0, Math.min(ovz, d.h2) - d.h1) * 0.26);
+		var dny = Math.round(mes * 365.25 / 12), obdobi = Math.ceil(dny / 90), sazba = r45 ? 0.0075 : 0.015;
+		var plna = up(roky * d.sazba * vz), snizeni = up(obdobi * sazba * vz), vych = Math.min(Math.floor(deti), 10) * 500;
+		var pv = Math.max(plna - snizeni + vych, d.zakl), riadny = d.zakl + Math.max(plna + vych, d.zakl);
+		show(pre, kc(d.zakl + pv) + ' měsíčně', [['Krácení', '−' + kc(snizeni)], ['Stejný důchod bez krácení', kc(riadny)], ['Období po 90 dnech', String(obdobi)], ['Krácení za období', r45 ? '0,75 %' : '1,5 %']],
+			'Krácení je trvalé: ' + obdobi + ' × ' + (r45 ? '0,75' : '1,5') + ' % výpočtového základu ' + kc(vz) + '. Do důchodového věku si navíc smíte přivydělávat jen v omezeném rozsahu. Výsledek je orientační (přiznání v roce 2027).');
 	};
 
 	Object.keys(C).forEach(function (pre) {

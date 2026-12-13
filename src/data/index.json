@@ -3518,5 +3518,45 @@
 "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "modified": "2026-12-13T09:00:00+01:00",
 "date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-procent/",
+"file": "kalkulacka-procent.json",
+"kind": "post",
+"title": "Kalkulačka procent: kolik je procento z čísla | Úvěrko",
+"h1": "Kalkulačka procent: výpočet procent z čísla, slevy a změny",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-sirotciho-duchodu/",
+"file": "kalkulacka-sirotciho-duchodu.json",
+"kind": "post",
+"title": "Kalkulačka sirotčího důchodu 2027: výše a nárok | Úvěrko",
+"h1": "Kalkulačka sirotčího důchodu 2027: výše a nárok",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/valorizace-duchodu-2027/",
+"file": "valorizace-duchodu-2027.json",
+"kind": "post",
+"title": "Valorizace důchodů 2027: kalkulačka zvýšení důchodu | Úvěrko",
+"h1": "Valorizace důchodů 2027: o kolik se zvýší váš důchod",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-predcasneho-duchodu/",
+"file": "kalkulacka-predcasneho-duchodu.json",
+"kind": "post",
+"title": "Předčasný důchod 2027: kalkulačka krácení důchodu | Úvěrko",
+"h1": "Předčasný důchod 2027: kalkulačka krácení a podmínky",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
 }
 ]

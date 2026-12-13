@@ -1,0 +1,310 @@
+{
+ "path": "/kalkulacka-predcasneho-duchodu/",
+ "kind": "post",
+ "title": "Předčasný důchod 2027: kalkulačka krácení důchodu | Úvěrko",
+ "description": "Kalkulačka předčasného důchodu 2027: nejvýš 3 roky před důchodovým věkem, 40 let pojištění, krácení 1,5 % (při 45 letech 0,75 %) výpočtového základu za 90 dní.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/kalkulacka-predcasneho-duchodu/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/kalkulacka-predcasneho-duchodu/#webpage",
+     "url": "https://uverko.cz/kalkulacka-predcasneho-duchodu/",
+     "name": "Předčasný důchod 2027: kalkulačka krácení důchodu | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Předčasný důchod 2027: kalkulačka krácení důchodu | Úvěrko",
+     "keywords": "Předčasný důchod 2027: kalkulačka krácení a podmínky",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Kalkulačka předčasného důchodu 2027: nejvýš 3 roky před důchodovým věkem, 40 let pojištění, krácení 1,5 % (při 45 letech 0,75 %) výpočtového základu za 90 dní.",
+     "name": "Předčasný důchod 2027: kalkulačka krácení důchodu | Úvěrko",
+     "@id": "https://uverko.cz/kalkulacka-predcasneho-duchodu/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/kalkulacka-predcasneho-duchodu/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/kalkulacka-predcasneho-duchodu/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Předčasný důchod 2027: kalkulačka krácení a podmínky",
+     "item": "https://uverko.cz/kalkulacka-predcasneho-duchodu/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Předčasný důchod 2027: kalkulačka krácení důchodu | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Kalkulačka předčasného důchodu 2027: nejvýš 3 roky před důchodovým věkem, 40 let pojištění, krácení 1,5 % (při 45 letech 0,75 %) výpočtového základu za 90 dní."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/kalkulacka-predcasneho-duchodu/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Předčasný důchod 2027: kalkulačka krácení a podmínky"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Předčasný důchod 2027: kalkulačka krácení důchodu | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Kalkulačka předčasného důchodu 2027: nejvýš 3 roky před důchodovým věkem, 40 let pojištění, krácení 1,5 % (při 45 letech 0,75 %) výpočtového základu za 90 dní."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Předčasný důchod 2027: kalkulačka krácení a podmínky",
+  "h1": "Předčasný důchod 2027: kalkulačka krácení a podmínky",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg 1024w, /wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-768x512.jpg 768w, /wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Senior s čerstvou zeleninou na zahradě"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti zákonu o důchodovém pojištění (§ 31, § 34 a § 36 zákona č. 155/1995 Sb.) a nařízení vlády č. 177/2026 Sb.</div><p class=\"wp-block-paragraph\">Kalkulačka spočítá, jak velký bude předčasný starobní důchod přiznaný v roce 2027 a o kolik ho krácení sníží oproti důchodu bez krácení. Zadejte průměrný hrubý příjem za kariéru, dobu pojištění a o kolik měsíců dřív chcete odejít.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7k-ovz\">Průměrný hrubý měsíční příjem (Kč)<small>za celou kariéru, v dnešních cenách</small></label><input id=\"k7k-ovz\" inputmode=\"numeric\" value=\"40 000\"></div><div class=\"hyk-row\"><label for=\"k7k-roky\">Doba pojištění (roky)<small>ke dni odchodu do předčasného důchodu</small></label><input id=\"k7k-roky\" inputmode=\"numeric\" value=\"42\"></div><div class=\"hyk-row\"><label for=\"k7k-mesice\">O kolik měsíců dříve<small>nejvýš 36</small></label><input id=\"k7k-mesice\" inputmode=\"numeric\" value=\"36\"></div><div class=\"hyk-row\"><label for=\"k7k-deti\">Počet vychovaných dětí<small>výchovné 500 Kč za dítě</small></label><input id=\"k7k-deti\" inputmode=\"numeric\" value=\"0\"></div><div class=\"hyk-row\"><label for=\"k7k-r45\">Máte aspoň 45 let pojištění?</label><select id=\"k7k-r45\"><option value=\"0\">ne</option><option value=\"1\">ano — počítají se jen doby uvedené v § 36 odst. 1</option></select></div> <button id=\"k7k-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat předčasný důchod</button></div><div id=\"k7k-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Předčasný důchod</span><strong id=\"k7k-val\"></strong><div id=\"k7k-grid\" class=\"hyk-grid\"></div><div id=\"k7k-hlas\" class=\"hyk-hlas\"></div><div id=\"k7k-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=3\"></script><h2 class=\"wp-block-heading\" id=\"podminky-predcasneho-duchodu\">Podmínky předčasného důchodu</h2><ul class=\"wp-block-list\"><li>Získáte aspoň <strong>40 let pojištění</strong>. Náhradní doby se započítávají jen v omezeném rozsahu.</li><li>Do důchodového věku vám chybějí <strong>nejvýš 3 roky</strong>.</li><li>Důchod se přizná nejdříve ode dne podání žádosti.</li></ul><p class=\"wp-block-paragraph\">Důchodový věk a nejbližší datum předčasného odchodu zjistíte v <a href=\"/kalkulacka-odchodu-do-duchodu/\">kalkulačce odchodu do důchodu</a>.</p><h2 class=\"wp-block-heading\" id=\"jak-se-predcasny-duchod-krati\">Jak se předčasný důchod krátí</h2><p class=\"wp-block-paragraph\">Nejdřív se spočítá důchod obvyklým způsobem (v roce 2027 1,49 % výpočtového základu za každý rok pojištění). Procentní výměra se pak snižuje za <strong>každých i započatých 90 dní</strong>, které zbývají do důchodového věku:</p><ul class=\"wp-block-list\"><li>o <strong>1,5 % výpočtového základu</strong>, pokud máte méně než 45 let pojištění,</li><li>o <strong>0,75 % výpočtového základu</strong>, pokud máte aspoň 45 let pojištění — do nich se ale počítá hlavně výdělečná činnost a jen některé náhradní doby (například péče o dítě do 4 let nebo o závislou osobu), ne třeba evidence na úřadu práce.</li></ul><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Odchod dříve o</th><th>Počet 90denních období</th><th>Krácení (1,5 %)</th><th>Krácení (0,75 % při 45 letech)</th></tr></thead><tbody><tr><td>6 měsíců</td><td>3</td><td>4,5 % VZ</td><td>2,25 % VZ</td></tr><tr><td>1 rok</td><td>5</td><td>7,5 % VZ</td><td>3,75 % VZ</td></tr><tr><td>2 roky</td><td>9</td><td>13,5 % VZ</td><td>6,75 % VZ</td></tr><tr><td>3 roky</td><td>13</td><td>19,5 % VZ</td><td>9,75 % VZ</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Procentní výměra po krácení nesmí klesnout pod 5 170 Kč. Krácení je <strong>trvalé</strong> — důchod se nedorovná ani po dosažení důchodového věku.</p><h3 class=\"wp-block-heading\">Příklad</h3><p class=\"wp-block-paragraph\">Průměrný příjem 40 000 Kč, 42 let pojištění, odchod o 3 roky dříve. Výpočtový základ je 26 768 Kč, plná procentní výměra 16 752 Kč. Krácení 13 × 1,5 % = 19,5 % výpočtového základu, tedy 5 220 Kč. Předčasný důchod: 5 170 + 11 532 = <strong>16 702 Kč</strong> místo 21 922 Kč bez krácení. Navíc byste za 3 roky práce navíc získali další roky pojištění.</p><h2 class=\"wp-block-heading\" id=\"privydelek-a-valorizace\">Přivýdělek a valorizace</h2><ul class=\"wp-block-list\"><li>Do dosažení důchodového věku se předčasný důchod nevyplácí, pokud vykonáváte činnost, která zakládá účast na pojištění. V roce 2027 to jsou dohody od 5 000 Kč měsíčně u DPČ a od 12 500 Kč u DPP.</li><li>U předčasného důchodu přiznaného po 30. 9. 2023 se procentní výměra při lednové valorizaci nezvyšuje, dokud nedosáhnete důchodového věku — viz <a href=\"/valorizace-duchodu-2027/\">valorizace důchodů 2027</a>.</li></ul><h2 class=\"wp-block-heading\" id=\"vyplati-se-predcasny-duchod\">Vyplatí se předčasný důchod?</h2><p class=\"wp-block-paragraph\">Kvůli trvalému krácení vychází předčasný důchod finančně hůř, pokud se dožijete průměrného věku. Má smysl hlavně tehdy, když nemůžete pracovat ze zdravotních důvodů a nemáte nárok na invalidní důchod, nebo když nemáte jiný příjem. Před rozhodnutím si nechte od ČSSZ spočítat Informativní osobní list důchodového pojištění.</p><p class=\"wp-block-paragraph\"><em>Výpočet je orientační. Doba pojištění pro 45 let se posuzuje podle § 36 odst. 1 zákona o důchodovém pojištění.</em></p><p class=\"wp-block-paragraph\"><em>Foto: Gustavo Fring, <a href=\"https://www.pexels.com/photo/4975378/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96014,
+  "slug": "kalkulacka-predcasneho-duchodu",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Předčasný důchod 2027: kalkulačka krácení a podmínky",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg",
+   "alt": "Senior s čerstvou zeleninou na zahradě",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-predcasneho-duchodu-768x512.jpg"
+   }
+  }
+ }
+}
