@@ -73,14 +73,15 @@
 		"description": "Akontace je první navýšená splátka u leasingu nebo úvěru na auto. Kolik bývá (10–20 %), jak ovlivní splátku a celkovou cenu a kdy se vyplatí."
 	},
 	"/pojistovna/klik-cz/": {
-		"title": "Klik.cz recenze 2026: zkušenosti i cestovní pojištění | Úvěrko"
+		"title": "Klik.cz recenze 2027: zkušenosti i cestovní pojištění | Úvěrko",
+		"description": "Klik.cz recenze 2027: jak funguje srovnávač pojištění, co umí porovnat, pro koho se hodí a na co si dát pozor před sjednáním."
 	},
 	"/eet/pokladna-a-terminal/": {
-		"title": "EET pokladna 2026: MOJE eet zdarma, nebo systém?",
+		"title": "EET pokladna 2027: MOJE eet zdarma, nebo systém?",
 		"description": "EET pokladna pro EET 2.0: komu stačí bezplatná MOJE eet (2 provozovny, 4 zaměstnanci), kdy pokladní systém, pokladna pro restauraci a platby kartou."
 	},
 	"/uver-pro-zacinajici-podnikatele-2026/": {
-		"title": "Úvěr pro začínající podnikatele 2026: kdo půjčí nové firmě | Úvěrko",
+		"title": "Úvěr pro začínající podnikatele 2027: kdo půjčí nové firmě | Úvěrko",
 		"description": "Úvěr pro začínající podnikatele a OSVČ bez historie: proč banky váhají, kdy půjčí a jaké jsou alternativy (programy NRB, leasing, osobní půjčka)."
 	},
 	"/co-je-spotrebitelsky-uver-a-jak-funguje/": {
@@ -91,11 +92,12 @@
 		"title": "ROI: výpočet návratnosti investice a příklady | Úvěrko"
 	},
 	"/jak-si-vypocitat-cistou-hodinovou-mzdu/": {
-		"description": "Jak vypočítat čistou hodinovou mzdu v roce 2026: odvody 7,1 % a 4,5 %, daň 15 % po slevě a tabulka čisté mzdy za hodinu pro 30–60 tisíc hrubého.",
-		"title": "Čistá hodinová mzda 2026: výpočet a tabulka | Úvěrko"
+		"description": "Jak vypočítat čistou hodinovou mzdu v roce 2027: odvody 7,1 % a 4,5 %, daň 15 % po slevě a tabulka čisté mzdy za hodinu pro 30–60 tisíc hrubého.",
+		"title": "Čistá hodinová mzda 2027: výpočet a tabulka | Úvěrko"
 	},
 	"/pojistovna/erv-evropska-pojistovna/": {
-		"description": "ERV Evropská pojišťovna se specializuje na cestovní pojištění. Recenze 2026: varianty pojištění, limity, asistence a pro koho se ERV hodí."
+		"description": "ERV Evropská pojišťovna se specializuje na cestovní pojištění. Recenze 2027: varianty pojištění, limity, asistence a pro koho se ERV hodí.",
+		"title": "ERV Evropská pojišťovna Recenze 2027 | Úvěrko"
 	},
 	"/kdo-plati-zdravotni-pojisteni-kdyz-jste-na-nemocenske/": {
 		"description": "Na nemocenské zdravotní pojištění neplatíte sami: za zaměstnance i OSVČ ho za dobu pracovní neschopnosti hradí stát. Kdy a za jakých podmínek."
@@ -104,7 +106,8 @@
 		"description": "Pojištění schopnosti splácet úvěr kryje splátky při nemoci, ztrátě práce nebo invaliditě. Co kryje, jaké má výluky a kdy se ho vyplatí sjednat."
 	},
 	"/penzijni-sporeni/": {
-		"description": "Penzijní spoření 2026: státní příspěvek až 340 Kč měsíčně a daňový odpočet až 48 000 Kč ročně. Rozdíl DPS a DIP a jak vybrat fond."
+		"description": "Penzijní spoření 2027: státní příspěvek až 340 Kč měsíčně a daňový odpočet až 48 000 Kč ročně. Rozdíl DPS a DIP a jak vybrat fond.",
+		"title": "Penzijní spoření 2027: státní příspěvek, daně a jak vybrat | Úvěrko"
 	},
 	"/ucty-a-karty/kreditni-karta-style-s-cashbackem/": {
 		"description": "Kreditní karta Style s cashbackem: jak funguje vracení peněz z plateb, bezúročné období a poplatky. Pro koho se karta s cashbackem vyplatí."
@@ -120,7 +123,8 @@
 		"description": "Zástavce je ten, kdo dal svůj majetek do zástavy za dluh. Nemusí to být dlužník. Jaká má práva, rizika a co se stane, když dlužník nesplácí."
 	},
 	"/co-je-insolvence-2026/": {
-		"description": "Insolvence a oddlužení 2026: jak probíhá insolvenční řízení, jak dlouho trvá oddlužení po reformě z října 2024 a co se stane s majetkem."
+		"description": "Insolvence a oddlužení 2027: jak probíhá insolvenční řízení, jak dlouho trvá oddlužení po reformě z října 2024 a co se stane s majetkem.",
+		"title": "Insolvence 2027: jak probíhá insolvenční řízení | Úvěrko"
 	},
 	"/o-nas/": {
 		"description": "Úvěrko je nezávislý srovnávač půjček, úvěrů a finančních produktů. Jak řadíme nabídky podle ověřeného RPSN, odkud bereme data a jak vyděláváme."
@@ -129,10 +133,12 @@
 		"description": "SOLUS a registry dlužníků: kdo do nich zapisuje, jak dlouho záznam zůstává, jak získat vlastní výpis a co záznam znamená pro žádost o půjčku."
 	},
 	"/pujcky/creditportal-pujcka/": {
-		"description": "CreditPortal recenze 2026: krátkodobá půjčka 500 až 30 000 Kč na 5–30 dní. Podmínky, kontakt, přihlášení a na co si dát před žádostí pozor."
+		"description": "CreditPortal recenze 2027: krátkodobá půjčka 500 až 30 000 Kč na 5–30 dní. Podmínky, kontakt, přihlášení a na co si dát před žádostí pozor.",
+		"title": "CreditPortal recenze 2027: kontakt a přihlášení | Úvěrko"
 	},
 	"/kalkulacka-materske-dovolene/": {
-		"description": "Kalkulačka mateřské dovolené 2026: spočítejte si výši peněžité pomoci v mateřství, nárok a délku mateřské podle vašeho příjmu."
+		"description": "Kalkulačka mateřské 2027: spočítejte si peněžitou pomoc v mateřství. 70 % redukovaného základu, strop 2 111 Kč denně, 28 týdnů (37 u vícerčat).",
+		"title": "Kalkulačka mateřské 2027: výše a délka mateřské | Úvěrko"
 	},
 	"/finance/": {
 		"description": "Finanční rozcestník Úvěrka: půjčky, hypotéky, účty, pojištění, dávky a kalkulačky na jednom místě, rozdělené podle toho, co právě řešíte."
@@ -144,11 +150,11 @@
 		"description": "Zaměstnavatel neodvádí zdravotní pojištění? Jak to zjistit, co dělat, na koho se obrátit a jaké to má důsledky pro vás jako zaměstnance."
 	},
 	"/pujcka-pro-nezamestnane-2026/": {
-		"title": "Půjčka pro nezaměstnané 2026: co reálně funguje | Úvěrko",
+		"title": "Půjčka pro nezaměstnané 2027: co reálně funguje | Úvěrko",
 		"description": "Půjčka pro nezaměstnané: proč banky bez příjmu nepůjčí, jakou podporu v nezaměstnanosti můžete čerpat a jaké alternativy zvážit dřív."
 	},
 	"/pujcka-pro-duchodce-2026/": {
-		"title": "Půjčka pro důchodce 2026: kdo půjčí a na co pozor | Úvěrko",
+		"title": "Půjčka pro důchodce 2027: kdo půjčí a na co pozor | Úvěrko",
 		"description": "Půjčka pro důchodce: kdy ji dostanete od banky i nebankovní firmy, jak se posuzuje výše důchodu a na co si dát pozor u nabídek pro seniory."
 	},
 	"/co-znamena-nezaopatrene-dite/": {
@@ -165,7 +171,8 @@
 		"title": "Jak dlouho trvá schválení půjčky a úvěru | Úvěrko"
 	},
 	"/co-je-exekuce-2026/": {
-		"description": "Exekuce 2026: kdo ji provádí, jak začíná, co může exekutor zabavit (mzda, účet, majetek), co vám musí zůstat a jak exekuci zastavit."
+		"description": "Exekuce 2027: kdo ji provádí, jak začíná, co může exekutor zabavit (mzda, účet, majetek), co vám musí zůstat a jak exekuci zastavit.",
+		"title": "Exekuce 2027: jak probíhá a co vám musí zůstat | Úvěrko"
 	},
 	"/ucty-a-karty/podnikatelsky-ucet/": {
 		"description": "Podnikatelský účet pro OSVČ a firmy: poplatky, platby zdarma, karta a bonusy. Na co se dívat při výběru účtu pro podnikání."
@@ -175,7 +182,7 @@
 		"title": "Kdy je lepší půjčit si, než roky šetřit | Úvěrko"
 	},
 	"/pujcka-bez-dolozeni-prijmu-2026/": {
-		"title": "Půjčka bez doložení příjmu 2026: kdy je reálná a riziková | Úvěrko",
+		"title": "Půjčka bez doložení příjmu 2027: kdy je reálná a riziková | Úvěrko",
 		"description": "Půjčka bez doložení příjmu: jak poskytovatel ověří příjem jinak, kdy je nabídka reálná, kdy riziková a co si pohlídat před podpisem."
 	},
 	"/jak-zjistit-bonus-povinne-ruceni/": {
@@ -195,7 +202,8 @@
 		"description": "Vinkulace pojistného plnění: banka u hypotéky chce, aby pojistka nemovitosti vyplatila peníze jí. Jak vinkulace funguje a jak ji zrušit."
 	},
 	"/kalkulacka-odchodu-do-duchodu/": {
-		"description": "Kalkulačka odchodu do důchodu 2026: zjistěte svůj důchodový věk podle data narození a počtu vychovaných dětí a kdy můžete jít do předčasného."
+		"description": "Kalkulačka odchodu do důchodu 2027: zjistěte svůj důchodový věk podle data narození a počtu vychovaných dětí a kdy můžete jít do předčasného.",
+		"title": "Kalkulačka odchodu do důchodu 2027 | Úvěrko"
 	},
 	"/co-je-brutto-a-netto/": {
 		"description": "Brutto a netto: rozdíl u mzdy (hrubá a čistá), u ceny (s DPH a bez DPH) i u hmotnosti zboží. Vysvětlení s příklady."
@@ -217,7 +225,8 @@
 		"description": "Nezaplacené povinné ručení: pokuta, příspěvek do fondu ČKP a v nejhorším případě plná náhrada škody. Co dělat, když jste platbu zmeškali."
 	},
 	"/kalkulacka-vdovskeho-duchodu/": {
-		"description": "Kalkulačka vdovského důchodu 2026: kdo má nárok, jak se vdovský a vdovecký důchod počítá a na jak dlouho ho dostanete."
+		"description": "Kalkulačka vdovského důchodu 2027: základní výměra 5 170 Kč a 50 % procentní výměry zemřelého. Souběh s vlastním důchodem, délka nároku a žádost.",
+		"title": "Kalkulačka vdovského důchodu 2027: výše a nárok | Úvěrko"
 	},
 	"/svycarska-dalnicni-znamka-2025-kompletni-pruvodce/": {
 		"description": "Švýcarská dálniční známka: cena, kde ji koupit (i elektronicky), platnost a pokuta za jízdu bez známky. Kompletní průvodce pro řidiče."
@@ -226,10 +235,12 @@
 		"description": "mKonto od mBank: běžný účet bez poplatků za vedení, podmínky, karta, výběry z bankomatů a pro koho se mKonto hodí."
 	},
 	"/pojistovna/epojisteni/": {
-		"description": "ePojištění recenze 2026: jak funguje srovnávač pojištění, jaké pojistky porovná (povinné ručení, havarijní, majetek) a jak sjednat online."
+		"description": "ePojištění recenze 2027: jak funguje srovnávač pojištění, jaké pojistky porovná (povinné ručení, havarijní, majetek) a jak sjednat online.",
+		"title": "ePojištění Recenze 2027 | Úvěrko"
 	},
 	"/pojistovna/pojisteni-cz/": {
-		"description": "Pojištění.cz recenze 2026: portál pro srovnání a sjednání pojištění online. Jaká pojištění porovná, jak funguje sjednání a na co si dát pozor."
+		"description": "Pojištění.cz recenze 2027: portál pro srovnání a sjednání pojištění online. Jaká pojištění porovná, jak funguje sjednání a na co si dát pozor.",
+		"title": "Pojištění.cz Recenze 2027 | Úvěrko"
 	},
 	"/rakouska-dalnicni-znamka-2026-kompletni-pruvodce-pro-ridice/": {
 		"description": "Rakouská dálniční známka 2026: ceny, digitální známka, platnost, kde ji koupit a pokuty. Vše, co potřebujete před cestou do Rakouska."
@@ -247,7 +258,8 @@
 		"description": "Proč si lidé berou půjčky: bydlení, auto, nečekané výdaje i splácení jiných dluhů. Kdy má půjčka smysl a jaká rizika s sebou nese."
 	},
 	"/pojistovna/generali-ceska-pojistovna/": {
-		"description": "Generali Česká pojišťovna recenze 2026: pojištění auta, majetku i cestovní pojištění, hodnocení, výhody a nevýhody a jak sjednat online."
+		"description": "Generali Česká pojišťovna recenze 2027: pojištění auta, majetku i cestovní pojištění, hodnocení, výhody a nevýhody a jak sjednat online.",
+		"title": "Generali Česká pojišťovna Recenze 2027 | Úvěrko"
 	},
 	"/co-znamena-predschvalena-pujcka/": {
 		"description": "Předschválená půjčka není jistá půjčka. Co znamená předschválení od banky, kdy vás stejně mohou odmítnout a na co si dát pozor."
@@ -257,7 +269,8 @@
 		"title": "Pojištění auta online: jak sjednat a ušetřit | Úvěrko"
 	},
 	"/pojistovna/top-pojisteni/": {
-		"description": "Top-Pojištění.cz recenze 2026: jak funguje srovnávač pojištění, co porovná, jak sjednat pojistku online a jestli se vyplatí."
+		"description": "Top-Pojištění.cz recenze 2027: jak funguje srovnávač pojištění, co porovná, jak sjednat pojistku online a jestli se vyplatí.",
+		"title": "Top-Pojištění Recenze 2027 | Úvěrko"
 	},
 	"/kolik-stoji-ridicsky-prukaz-na-motorku-kompletni-prehled-nakladu-v-roce-2025/": {
 		"title": "Kolik stojí řidičák na motorku: přehled nákladů | Úvěrko",
@@ -268,7 +281,8 @@
 		"title": "Studentská půjčka: jak funguje a kdo ji nabízí | Úvěrko"
 	},
 	"/spocitejte-si-rodicovsky-prispevek/": {
-		"description": "Kalkulačka rodičovského příspěvku 2026: jak čerpat 350 000 Kč, jak rychle ho vyčerpat podle vašeho příjmu a kolik dostanete měsíčně."
+		"description": "Kalkulačka rodičovského příspěvku 2027: 350 000 Kč (vícerčata 700 000 Kč) do 3 let dítěte. Spočítejte si nejvyšší měsíční částku a jak rychle ho vyčerpáte.",
+		"title": "Rodičovský příspěvek 2027: kalkulačka a strop | Úvěrko"
 	},
 	"/kdo-plati-zdravotni-pojisteni-kdyz-jste-na-rodicovske-dovolene/": {
 		"description": "Na rodičovské dovolené za vás zdravotní pojištění platí stát. Kdy to platí, co když při rodičovské podnikáte nebo pracujete a co ohlásit.",
@@ -288,27 +302,30 @@
 		"title": "Pojištění auta do zahraničí: jak vybrat | Úvěrko"
 	},
 	"/pojistovna/csob-pojistovna/": {
-		"description": "ČSOB Pojišťovna recenze 2026: pojištění auta, majetku, životní i cestovní pojištění. Hodnocení, výhody, nevýhody a jak sjednat online."
+		"description": "ČSOB Pojišťovna recenze 2027: pojištění auta, majetku, životní i cestovní pojištění. Hodnocení, výhody, nevýhody a jak sjednat online.",
+		"title": "ČSOB Pojišťovna Recenze 2027 | Úvěrko"
 	},
 	"/jak-zdanit-uroky-z-pujcky-prehledny-navod/": {
 		"description": "Jak zdanit úroky z půjčky: kdy úroky danit jako věřitel, kdy je odečíst jako dlužník a jak je uvést v daňovém přiznání."
 	},
 	"/kalkulacka-porodneh-kdo-ma-narok-a-jak-o-davku-zadat/": {
-		"title": "Porodné 2026: kdo má nárok a jak o dávku žádat | Úvěrko",
-		"description": "Porodné je jednorázová dávka pro rodiny s nižšími příjmy. Kdo má nárok, kolik činí na první a druhé dítě a jak o porodné požádat."
+		"title": "Porodné 2027: kalkulačka, nárok a žádost | Úvěrko",
+		"description": "Porodné 2027 je 13 000 Kč na první a 10 000 Kč na druhé dítě. Kalkulačka spočítá hranici příjmu (2,7× životní minimum rodiny) a jestli máte nárok."
 	},
 	"/kategorie-vozidel-kompletni-prehled-a-jejich-vyznam/": {
 		"description": "Kategorie vozidel L, M, N, O a další: co znamenají, kam patří osobní auto, dodávka nebo motorka a proč na kategorii záleží u řidičáku a pojištění."
 	},
 	"/pojistovna/axa-pojisteni/": {
-		"description": "AXA pojištění recenze 2026: cestovní pojištění AXA, varianty krytí, limity, asistence a sjednání online. Pro koho se AXA hodí."
+		"description": "AXA pojištění recenze 2027: cestovní pojištění AXA, varianty krytí, limity, asistence a sjednání online. Pro koho se AXA hodí.",
+		"title": "AXA pojištění Recenze 2027 | Úvěrko"
 	},
 	"/telefonni-predvolby-do-zahranici-jak-funguji-a-na-co-si-dat-pozor/": {
 		"description": "Telefonní předvolby do zahraničí: jak volat do ciziny, předvolby nejčastějších zemí, co znamená 00 a + a jak nepřeplatit za hovory.",
 		"title": "Telefonní předvolby do zahraničí: jak volat | Úvěrko"
 	},
 	"/pojistovna/petexpert/": {
-		"description": "PetExpert recenze 2026: pojištění psů a koček, co kryje (veterinář, operace, odpovědnost), výluky a cena. Pro koho se pojištění mazlíčka vyplatí."
+		"description": "PetExpert recenze 2027: pojištění psů a koček, co kryje (veterinář, operace, odpovědnost), výluky a cena. Pro koho se pojištění mazlíčka vyplatí.",
+		"title": "PetExpert Recenze 2027 | Úvěrko"
 	},
 	"/jak-zjistit-jestli-dostanete-pujcku/": {
 		"description": "Jak zjistit, jestli dostanete půjčku: co poskytovatel posuzuje (příjem, výdaje, registry), jak si to ověřit předem a jak zvýšit šanci na schválení."
@@ -320,46 +337,585 @@
 		"description": "Povinné ručení musíte platit, dokud je auto v registru vozidel, i když s ním nejezdíte. Jak se povinnosti zbavit vyřazením auta z provozu."
 	},
 	"/kalkulacka-otcovske-dovolene/": {
-		"description": "Kalkulačka otcovské: spočítejte si dávku otcovské poporodní péče. Kdo má nárok, jak dlouho otcovská trvá a kolik dostanete."
+		"description": "Kalkulačka otcovské 2027: dávka je 70 % redukovaného denního základu za 14 dní, nejvýš 29 554 Kč. Kdo má nárok, výpočet s příklady a jak o otcovskou požádat.",
+		"title": "Kalkulačka otcovské 2027: kolik dostanete za 14 dní | Úvěrko"
 	},
 	"/konsolidace-nebankovnich-pujcek-2026/": {
-		"title": "Konsolidace nebankovních půjček 2026: kdy pomůže | Úvěrko"
+		"title": "Konsolidace nebankovních půjček 2027: kdy pomůže | Úvěrko"
 	},
 	"/nebankovni-pujcka-2026/": {
-		"title": "Nebankovní půjčka 2026: jak funguje a na co pozor | Úvěrko"
+		"title": "Nebankovní půjčka 2027: jak funguje a na co pozor | Úvěrko"
 	},
 	"/podnikatelsky-uver-bez-registru-2026/": {
-		"title": "Podnikatelský úvěr bez registru 2026: rizika | Úvěrko"
+		"title": "Podnikatelský úvěr bez registru 2027: rizika | Úvěrko"
 	},
 	"/pujcka-na-auto-bez-registru-2026/": {
-		"title": "Půjčka na auto bez registru 2026: rizika a alternativy | Úvěrko"
+		"title": "Půjčka na auto bez registru 2027: rizika a alternativy | Úvěrko"
 	},
 	"/pujcka-na-vyplaceni-dluhu-bez-zastavy-2026/": {
-		"title": "Půjčka na vyplacení dluhů bez zástavy 2026 | Úvěrko"
+		"title": "Půjčka na vyplacení dluhů bez zástavy 2027 | Úvěrko"
 	},
 	"/pujcka-pro-dluzniky-2026/": {
-		"title": "Půjčka pro dlužníky 2026: kdy má smysl a na co pozor | Úvěrko"
+		"title": "Půjčka pro dlužníky 2027: kdy má smysl a na co pozor | Úvěrko"
 	},
 	"/pujcka-v-exekuci-2026/": {
-		"title": "Půjčka v exekuci 2026: rizika a jaké máte možnosti | Úvěrko"
+		"title": "Půjčka v exekuci 2027: rizika a jaké máte možnosti | Úvěrko"
 	},
 	"/pujcka-v-insolvenci-2026/": {
-		"title": "Půjčka v insolvenci 2026: kdy je reálná a rizika | Úvěrko"
+		"title": "Půjčka v insolvenci 2027: kdy je reálná a rizika | Úvěrko"
 	},
 	"/pujcky/fair-credit-pujcka/": {
-		"title": "Fair Credit už nepůjčuje: co teď a kam jinam (2026) | Úvěrko"
+		"title": "Fair Credit už nepůjčuje: co teď a kam jinam (2027) | Úvěrko"
 	},
 	"/pujcky/simfina-fajnpujcka/": {
-		"title": "Simfina Fajnpůjčka recenze 2026: RPSN pod lupou | Úvěrko"
+		"title": "Simfina Fajnpůjčka recenze 2027: RPSN pod lupou | Úvěrko"
 	},
 	"/refinancovani-nebankovni-pujcky-2026/": {
-		"title": "Refinancování nebankovní půjčky 2026: kdy se vyplatí | Úvěrko"
+		"title": "Refinancování nebankovní půjčky 2027: kdy se vyplatí | Úvěrko"
 	},
 	"/co-je-promlceni-dluhu-2026/": {
 		"title": "Promlčení dluhu a exekuce: lhůty a námitka | Úvěrko",
 		"description": "Promlčení dluhu: obecně 3 roky, uznaný dluh a rozsudek 10 let. Kdy lhůta neběží (exekuce, soud), jak vznést námitku a proč nepodepisovat uznání."
 	},
 	"/hypoteka-na-druzstevni-byt/": {
-		"description": "Hypotéka a půjčka na družstevní byt: byt vlastní družstvo, proto jsou tři cesty financování. Srovnání splátek, postup a na co se zeptat družstva."
+		"description": "Hypotéka a půjčka na družstevní byt: byt vlastní družstvo, proto jsou tři cesty financování. Srovnání splátek, postup a na co se zeptat družstva.",
+		"title": "Hypotéka na družstevní byt 2027: jak ho financovat | Úvěrko"
+	},
+	"/kalkulacka-nemocenske/": {
+		"title": "Kalkulačka nemocenské 2027: výpočet a redukční hranice | Úvěrko",
+		"description": "Kalkulačka nemocenské 2027: spočítejte si nemocenskou od 15. dne neschopnosti. Redukční hranice 1 723, 2 584 a 5 167 Kč, sazby 60, 66 a 72 %."
+	},
+	"/kalkulacka-podpory-v-nezamestnanosti/": {
+		"title": "Podpora v nezaměstnanosti 2027: kalkulačka a výše | Úvěrko",
+		"description": "Kalkulačka podpory v nezaměstnanosti 2027: 80 % čistého výdělku první měsíce, pak 50 a 40 %, strop zhruba 40 306 Kč. Podpůrčí doba 5, 8 nebo 11 měsíců."
+	},
+	"/kalkulacka-invalidniho-duchodu/": {
+		"title": "Kalkulačka invalidního důchodu 2027: výpočet | Úvěrko",
+		"description": "Kalkulačka invalidního důchodu 2027: základní výměra 5 170 Kč a procentní výměra podle stupně a doby pojištění. Minimum od 6 894 Kč, valorizace +0,2 %."
+	},
+	"/kalkulacka-pausalni-dane/": {
+		"title": "Paušální daň 2027: kalkulačka, pásma a EET OFF | Úvěrko",
+		"description": "Paušální daň 2027: 1. pásmo 9 661 Kč, 2. pásmo 16 745 Kč, 3. pásmo 27 139 Kč měsíčně, EET OFF +1 400 Kč. Kalkulačka pásma a srovnání s běžným režimem."
+	},
+	"/vypocet-ciste-mzdy-mzdova-kalkulacka/": {
+		"title": "Výpočet čisté mzdy 2027: kalkulačka | Úvěrko",
+		"description": "Spočítejte si čistou mzdu podle sazeb pro rok 2027: sociální 7,1 %, zdravotní 4,5 %, daň 15 a 23 % nad 154 989 Kč, sleva 2 570 Kč a nově i sleva na studenta."
+	},
+	"/nezabavitelna-castka/": {
+		"title": "Nezabavitelná částka 2027: kalkulačka a kolik vám musí zůstat | Úvěrko",
+		"description": "Nezabavitelná částka 2027 vychází orientačně na 14 646 Kč na dlužníka a 3 662 Kč na vyživovanou osobu (2026: 14 102 Kč). Kalkulačka srážek ze mzdy."
+	},
+	"/insolvencni-kalkulacka/": {
+		"title": "Insolvenční kalkulačka 2027: splátka v oddlužení | Úvěrko",
+		"description": "Insolvenční kalkulačka 2027: spočítejte si orientační měsíční splátku v oddlužení podle čisté mzdy a vyživovaných osob. Nezabavitelná částka 2027 i 2026."
+	},
+	"/": {
+		"title": "Úvěrko – nebankovní půjčky a úvěry přehledně 2027"
+	},
+	"/americka-hypoteka/": {
+		"title": "Americká hypotéka 2027: kalkulačka, sazby a podmínky | Úvěrko"
+	},
+	"/ceska-sporitelna-hypoteka/": {
+		"title": "Hypotéka Česká spořitelna 2027: sazby a RPSN | Úvěrko",
+		"description": "Hypotéka České spořitelny 2027: sazba od 5,39 %, RPSN 5,84 % v reprezentativním příkladu, LTV až 90 % a splatnost 35 let."
+	},
+	"/cestovni-pojisteni-srovnani/": {
+		"title": "Srovnání cestovního pojištění 2027: co porovnávat | Úvěrko"
+	},
+	"/csob-hypoteka/": {
+		"title": "Hypotéka ČSOB 2027: sazby a RPSN | Úvěrko",
+		"description": "Hypotéka ČSOB 2027: sazba od 5,59 %, RPSN 6,02 % v reprezentativním příkladu, odhad zdarma a až 90 % LTV. Pozor na slevy, které sazba už obsahuje."
+	},
+	"/fio-hypoteka/": {
+		"title": "Hypotéka Fio banka 2027: sazba 4,58 % | Úvěrko",
+		"description": "Hypotéka Fio banky 2027: sazba 4,58 % s tříletou fixací, 1,5 až 50 mil. Kč, odměna za řádné splácení a na co si dát pozor."
+	},
+	"/havarijni-pojisteni-kalkulacka/": {
+		"title": "Kalkulačka havarijního pojištění 2027: cena a spoluúčast | Úvěrko"
+	},
+	"/hypotecni-kalkulacka/": {
+		"title": "Hypoteční kalkulačka 2027: splátka, LTV a přeplacení | Úvěrko"
+	},
+	"/hypoteka-pro-mlade/": {
+		"title": "Hypotéka pro mladé 2027: až 90 % LTV do 36 let | Úvěrko"
+	},
+	"/hypoteky/": {
+		"title": "Srovnání hypoték 2027: sazby bank vedle sebe | Úvěrko",
+		"description": "Srovnání hypoték českých bank 2027 — sazby, LTV a podmínky vedle sebe. Průměr trhu 5,51 %. Bez kalkulačky, tu najdete zvlášť."
+	},
+	"/investice/": {
+		"title": "Investice 2027: kam investovat, srovnání platforem | Úvěrko",
+		"description": "Kam investovat v roce 2027: akcie, ETF, fondy a spoření. Srovnání investičních platforem, poplatky a rizika. Nejde o investiční doporučení."
+	},
+	"/jak-probiha-refinancovani-hypoteky/": {
+		"title": "Refinancování hypotéky 2027: kalkulačka úspory | Úvěrko"
+	},
+	"/kb-hypoteka/": {
+		"title": "Hypotéka Komerční banka 2027: sazby a RPSN | Úvěrko",
+		"description": "Hypotéka KB 2027: sazba od 5,49 %, RPSN 5,65 % ve vzorovém příkladu, 25 % jistiny ročně zdarma a až 2 miliony navíc."
+	},
+	"/kde-mi-pujci/": {
+		"title": "Kde mi půjčí? Průvodce podle vaší situace 2027 | Úvěrko"
+	},
+	"/konsolidace-pujcek-bez-registru-2026/": {
+		"title": "Konsolidace půjček bez registru 2027 | Úvěrko"
+	},
+	"/konsolidace-pujcek/": {
+		"title": "Konsolidace půjček 2027: srovnání a kalkulačka | Úvěrko"
+	},
+	"/moneta-hypoteka/": {
+		"title": "Hypotéka MONETA 2027: sazby od 4,79 % | Úvěrko",
+		"description": "Hypotéka MONETA 2027: sazba od 4,79 %, splatnost až 35 let, předčasné splacení zdarma kdykoli a garance nejnižšího úroku."
+	},
+	"/nebankovni-hypoteka/": {
+		"title": "Nebankovní hypotéka 2027: kdy dává smysl | Úvěrko",
+		"description": "Nebankovní hypotéka 2027: kdy dává smysl, kolik stojí (RPSN od 15 %) a pět věcí, podle kterých poznáte podvodnou nabídku."
+	},
+	"/operativni-leasing-vs-uver-na-auto-2026/": {
+		"title": "Operativní leasing vs úvěr na auto 2027: co je výhodnější | Úvěrko"
+	},
+	"/operativni-leasing/": {
+		"title": "Operativní leasing 2027 – co obsahuje a kdy se vyplatí | Úvěrko"
+	},
+	"/podnikatelsky-uver/": {
+		"title": "Podnikatelský úvěr 2027: financování pro OSVČ a firmy | Úvěrko",
+		"description": "Podnikatelský úvěr pro OSVČ a firmy: typy úvěrů (provozní, investiční, kontokorent), jak ho získat, jaké doklady doložit a jak vybrat nejvýhodnější. Srovnání 2027."
+	},
+	"/pojisteni-odpovednosti-zamestnance/": {
+		"title": "Pojištění odpovědnosti zaměstnance 2027 (pojistka na blbost) | Úvěrko",
+		"description": "Pojištění odpovědnosti zaměstnance: co kryje pojistka na blbost, jak vybrat limit (4,5násobek mzdy), co je z pojištění vyloučeno a kolik stojí. Srovnání 2027."
+	},
+	"/pojisteni/": {
+		"title": "Pojištění 2027: srovnání a online kalkulačky | Úvěrko",
+		"description": "Srovnání pojištění 2027: povinné ručení, havarijní, cestovní, životní i majetkové pojištění. Online kalkulačky a průvodci, jak vybrat. Zdarma a nezávazně."
+	},
+	"/pojisteni/cestovni-pojisteni/": {
+		"title": "Cestovní pojištění 2027: srovnání a online sjednání | Úvěrko",
+		"description": "Cestovní pojištění 2027: porovnejte ceny a krytí léčebných výloh, storna i zavazadel. Online sjednání na pár kliknutí. Jak vybrat cestovní pojištění na míru."
+	},
+	"/pojisteni/havarijni-pojisteni/": {
+		"title": "Havarijní pojištění 2027: kalkulačka a srovnání | Úvěrko",
+		"description": "Havarijní pojištění 2027: porovnejte ceny a krytí v kalkulačce. Co havarijní pojištění kryje, spoluúčast, připojištění a jak vybrat to nejvýhodnější."
+	},
+	"/pojisteni/pojisteni-domacich-mazlicku/": {
+		"title": "Pojištění domácích mazlíčků 2027: pojištění psa a kočky | Úvěrko",
+		"description": "Pojištění domácích mazlíčků 2027: úhrada veterinárních nákladů za psa, kočku i další zvířata. Co kryje, kdy se vyplatí a jak vybrat. Srovnání pojišťoven."
+	},
+	"/pojisteni/pojisteni-domacnosti/": {
+		"title": "Pojištění domácnosti 2027: srovnání a co kryje | Úvěrko",
+		"description": "Pojištění domácnosti 2027: ochrana vybavení bytu před vykradením, požárem i vodou. Co kryje, jak stanovit pojistnou částku a jak vybrat. Srovnání pojišťoven."
+	},
+	"/pojisteni/pojisteni-elektrokolobezky/": {
+		"title": "Pojištění elektrokoloběžky 2027: odpovědnost, krádež, úraz | Úvěrko",
+		"description": "Pojištění elektrokoloběžky 2027: krytí odpovědnosti, krádeže i úrazu při jízdě. Co kryje, kdy je potřeba a jak vybrat. Srovnání nabídek pojišťoven."
+	},
+	"/pojisteni/pojisteni-kybernetickych-rizik/": {
+		"title": "Pojištění kybernetických rizik 2027: pro firmy i jednotlivce | Úvěrko",
+		"description": "Pojištění kybernetických rizik 2027: ochrana před hackery, únikem dat, ransomwarem a online podvody. Co kryje, pro koho se hodí a jak vybrat. Srovnání."
+	},
+	"/pojisteni/pojisteni-nemovitosti/": {
+		"title": "Pojištění nemovitosti 2027: srovnání a co kryje | Úvěrko",
+		"description": "Pojištění nemovitosti 2027: ochrana domu nebo bytu před požárem, živlem i vodou. Co kryje, jak stanovit částku, požadavky banky u hypotéky a jak vybrat."
+	},
+	"/pojisteni/pojisteni-odpovednosti/": {
+		"title": "Pojištění odpovědnosti 2027: srovnání a co kryje | Úvěrko",
+		"description": "Pojištění odpovědnosti 2027 (pojistka na blbost): kryje škody, které způsobíte druhým v běžném životě i práci. Co kryje, limity a jak vybrat. Srovnání pojišťoven."
+	},
+	"/pojisteni/pojisteni-pro-cizince/": {
+		"title": "Pojištění pro cizince 2027: zdravotní pojištění a srovnání | Úvěrko",
+		"description": "Pojištění pro cizince 2027: komerční zdravotní pojištění pro pobyt v ČR. Co kryje, jaké jsou požadavky pro vízum a pobyt a jak vybrat. Srovnání a online sjednání."
+	},
+	"/pojisteni/pojisteni-pro-podnikatele/": {
+		"title": "Pojištění pro podnikatele 2027: srovnání a co kryje | Úvěrko",
+		"description": "Pojištění pro podnikatele a firmy 2027: odpovědnost, majetek, přerušení provozu i profesní rizika. Co kryje, pro koho se hodí a jak vybrat. Srovnání nabídek."
+	},
+	"/pojisteni/povinne-ruceni-motocykl/": {
+		"title": "Povinné ručení na motorku 2027: kalkulačka a ceny | Úvěrko",
+		"description": "Povinné ručení na motocykl 2027: srovnání cen pojišťoven a online sjednání. Sezonní pojištění, limity, připojištění a jak ušetřit na povinném ručení motorky."
+	},
+	"/pojisteni/povinne-ruceni/": {
+		"title": "Povinné ručení 2027: kalkulačka a srovnání cen | Úvěrko",
+		"description": "Povinné ručení 2027: porovnejte ceny pojišťoven v kalkulačce a sjednejte online. Co kryje, zákonné limity, připojištění a jak ušetřit na povinném ručení."
+	},
+	"/pojisteni/urazove-pojisteni/": {
+		"title": "Úrazové pojištění 2027: srovnání a co kryje | Úvěrko",
+		"description": "Úrazové pojištění 2027: finanční ochrana při úrazu, trvalých následcích i pracovní neschopnosti. Co kryje, pro koho se hodí a jak vybrat. Srovnání pojišťoven."
+	},
+	"/pojisteni/zivotni-pojisteni/": {
+		"title": "Životní pojištění 2027: srovnání a jak vybrat | Úvěrko",
+		"description": "Životní pojištění 2027: ochrana příjmu rodiny při úmrtí, invaliditě či vážné nemoci. Co kryje, rizikové vs investiční, jak nastavit částky a jak vybrat."
+	},
+	"/pojistovna/mutumutu/": {
+		"title": "Mutumutu Recenze 2027 | Úvěrko"
+	},
+	"/pojistovna/rixo-cz/": {
+		"title": "RIXO.cz Recenze 2027 | Úvěrko"
+	},
+	"/pojistovna/slavia-pojistovna/": {
+		"title": "Slavia pojišťovna Recenze 2027 | Úvěrko"
+	},
+	"/povinne-ruceni-kalkulacka/": {
+		"title": "Kalkulačka povinného ručení 2027: srovnání cen | Úvěrko",
+		"description": "Kalkulačka povinného ručení 2027: porovnejte ceny všech pojišťoven a sjednejte online. Zdarma a nezávazně, doklady obratem e-mailem."
+	},
+	"/promo/bezne-ucty/": {
+		"title": "Běžný účet 2027: srovnání účtů bank | Úvěrko"
+	},
+	"/promo/debetni-karty/": {
+		"title": "Debetní karty 2027: srovnání karet k běžnému účtu | Úvěrko",
+		"description": "Srovnání debetních karet 2027. Poplatky, výběry z bankomatů, platby v zahraničí a Apple/Google Pay u karet k běžným účtům. Vyberte si nejlepší debetní kartu."
+	},
+	"/promo/detske-ucty/": {
+		"title": "Dětský účet 2027: srovnání účtů pro děti a kapesné | Úvěrko",
+		"description": "Srovnání dětských účtů 2027. Poplatky, karta s rodičovskou kontrolou, úrok na spoření a bonusy. Vyberte dětský účet, který naučí děti hospodařit."
+	},
+	"/promo/kreditni-karty/": {
+		"title": "Kreditní karty 2027: srovnání, bezúročné období | Úvěrko"
+	},
+	"/promo/podnikatelske-ucty/": {
+		"title": "Podnikatelský účet 2027: srovnání účtů pro OSVČ a firmy | Úvěrko",
+		"description": "Srovnání podnikatelských účtů 2027 pro OSVČ i firmy. Poplatky, platby zdarma, karty a vstupní bonusy. Vyberte si podnikatelský účet zdarma."
+	},
+	"/promo/sporici-ucty/": {
+		"title": "Spořicí účet 2027: srovnání nejvýhodnějších účtů a úroků | Úvěrko",
+		"description": "Srovnání spořicích účtů 2027. Porovnejte úrokové sazby, podmínky a limity nejvýhodnějších spořicích účtů na jednom místě. Aktuální úroky a tipy, jak vybrat."
+	},
+	"/promo/studentske-ucty/": {
+		"title": "Studentský účet 2027: srovnání účtů a bonusů | Úvěrko"
+	},
+	"/prvni-pujcka-zdarma-kde-ji-ziskat-a-na-co-si-dat-pozor/": {
+		"title": "První půjčka zdarma 2027: kdo ji nabízí | Úvěrko"
+	},
+	"/pujcka-bez-registru-2026/": {
+		"title": "Půjčka bez registru 2027: kdy dává smysl a na co si dát pozor | Úvěrko"
+	},
+	"/pujcka-bez-volani-2026/": {
+		"title": "Půjčka bez volání 2027: ověření bez telefonátu | Úvěrko"
+	},
+	"/pujcka-na-ruku-bez-uctu-2026/": {
+		"title": "Půjčka na ruku bez účtu 2027: jak funguje | Úvěrko"
+	},
+	"/pujcka-na-vyplaceni-exekuce-2026/": {
+		"title": "Půjčka na vyplacení exekuce 2027: kdy pomůže | Úvěrko"
+	},
+	"/pujcka-pro-cizince-2026/": {
+		"title": "Půjčka pro cizince 2027: doklady a typ pobytu | Úvěrko"
+	},
+	"/pujcka-pro-osvc-bez-danoveho-priznani-2026/": {
+		"title": "Půjčka pro OSVČ bez daňového přiznání 2027 | Úvěrko"
+	},
+	"/pujcky/": {
+		"title": "Půjčky 2027: druhy, podmínky a jak si vybrat | Úvěrko"
+	},
+	"/pujcky/acema-credit-pujcka/": {
+		"title": "Acema Credit recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Acema Credit recenze 2027: půjčka 20 000–5 000 000 Kč, RPSN 17,88 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/air-bank-pujcka/": {
+		"title": "Air Bank recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Air Bank recenze 2027: půjčka 5 000–2 000 000 Kč, RPSN 8,74 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/bankerat-pujcka/": {
+		"title": "Bankerat recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Bankerat recenze 2027: půjčka 10 000–400 000 Kč, RPSN právě ověřujeme. Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/ceska-sporitelna/": {
+		"title": "Česká spořitelna recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Česká spořitelna recenze 2027: půjčka 2 000–2 500 000 Kč, RPSN 7,33 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/cofidis-pujcka/": {
+		"title": "Cofidis půjčka Recenze 2027 | Úvěrko"
+	},
+	"/pujcky/cool-credit-pujcka/": {
+		"title": "Cool Credit recenze 2027: kontakt a přihlášení | Úvěrko",
+		"description": "Cool Credit recenze 2027: půjčka 1 000–30 000 Kč, RPSN 3091,0 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/creditea-pujcka/": {
+		"title": "Creditea recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Creditea recenze 2027: půjčka 3 000–130 000 Kč, RPSN 69,59 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/creditgo-pujcka/": {
+		"title": "CreditGo recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "CreditGo recenze 2027: půjčka 500–30 000 Kč, RPSN 9055,69 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/crediton-pujcka/": {
+		"title": "AvaFin recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "AvaFin recenze 2027: půjčka 1 000–40 000 Kč, RPSN 44,0 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/csob-pujcka/": {
+		"title": "ČSOB recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "ČSOB recenze 2027: půjčka 20 000–1 500 000 Kč, RPSN 8,95 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/expresscash-pujcka/": {
+		"title": "ExpressCash recenze 2027: kontakt a přihlášení | Úvěrko",
+		"description": "ExpressCash recenze 2027: půjčka 3 000–130 000 Kč, RPSN právě ověřujeme. Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/ferratum-pujcka/": {
+		"title": "Ferratum recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Ferratum recenze 2027: půjčka 2 500–50 000 Kč, RPSN 299,98 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/fio-pujcka/": {
+		"title": "Fio půjčka Recenze 2027 | Úvěrko"
+	},
+	"/pujcky/flexifin-pujcka/": {
+		"title": "FlexiFin recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "FlexiFin recenze 2027: půjčka 5 000–250 000 Kč, RPSN 14,05 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/home-credit-pujcka/": {
+		"title": "Home Credit recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Home Credit recenze 2027: půjčka 10 000–250 000 Kč, RPSN 17,1 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/kamali-pujcka/": {
+		"title": "Kamali půjčka (ukončena) – alternativy 2027 Recenze 2027 | Úvěrko",
+		"description": "Kamali půjčka byla ukončena (od června 2026 ji nelze sjednat). Podívejte se na ověřené alternativy krátkodobých půjček a srovnání nabídek 2027."
+	},
+	"/pujcky/komercni-banka-pujcka/": {
+		"title": "Komerční banka recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Komerční banka recenze 2027: půjčka 30 000–2 500 000 Kč, RPSN 5,13 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/mbank-mpujcka/": {
+		"title": "mBank recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "mBank recenze 2027: půjčka 10 000–600 000 Kč, RPSN právě ověřujeme. Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/moneta-pujcka/": {
+		"title": "MONETA recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "MONETA recenze 2027: půjčka 5 000–1 000 000 Kč, RPSN 4,99 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/movinero-pujcka/": {
+		"title": "Movinero recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Movinero recenze 2027: půjčka 500–40 000 Kč, RPSN 4678,99 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/open-factor-pujcka/": {
+		"title": "Open Factor recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Open Factor recenze 2027: půjčka 5 000–30 000 Kč, RPSN právě ověřujeme. Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/pojistena-pujcka/": {
+		"title": "Pojištěná půjčka recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Pojištěná půjčka recenze 2027: půjčka 10 000–250 000 Kč, RPSN 7,45 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/provident-pujcka/": {
+		"title": "Provident recenze 2027: kontakt a přihlášení | Úvěrko",
+		"description": "Provident recenze 2027: půjčka 5 000–130 000 Kč, RPSN 41,3 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/pujcimevsem/": {
+		"title": "PůjčímeVšem recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "PůjčímeVšem recenze 2027: půjčka 1 000–30 000 Kč, RPSN právě ověřujeme. Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/pujcka-plus/": {
+		"title": "Půjčka Plus recenze 2027: kontakt a přihlášení | Úvěrko",
+		"description": "Půjčka Plus recenze 2027: půjčka 1 000–30 000 Kč, RPSN 5395,58 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/raiffeisenbank-pujcka/": {
+		"title": "Raiffeisenbank recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "Raiffeisenbank recenze 2027: půjčka 20 000–2 000 000 Kč, RPSN 5,0 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/razdva-pujcka/": {
+		"title": "Razdva půjčka recenze 2027: kontakt a přihlášení | Úvěrko",
+		"description": "Razdva půjčka recenze 2027: půjčka 10 000–250 000 Kč, RPSN 7,43 % (ověřeno 28. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/skip-pay-pujcka/": {
+		"title": "Skip Pay Recenze 2027 | Úvěrko"
+	},
+	"/pujcky/soscredit-pujcka/": {
+		"title": "SOScredit recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "SOScredit recenze 2027: půjčka 1 000–30 000 Kč, RPSN 5632,2 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/trinity-bank-pujcka/": {
+		"title": "Trinity Bank Lepší půjčka Recenze 2027 | Úvěrko"
+	},
+	"/pujcky/twisto-pujcka/": {
+		"title": "Twisto Recenze 2027 | Úvěrko"
+	},
+	"/pujcky/unicredit-pujcka/": {
+		"title": "UniCredit Bank PRESTO půjčka Recenze 2027 | Úvěrko"
+	},
+	"/pujcky/viasms-pujcka/": {
+		"title": "ViaSMS recenze 2027: kontakt a přihlášení | Úvěrko",
+		"description": "ViaSMS recenze 2027: půjčka 2 000–130 000 Kč, RPSN 117,42 % (ověřeno 18. 10. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/vistacredit-pujcka/": {
+		"title": "VistaCredit recenze 2027: RPSN a podmínky | Úvěrko",
+		"description": "VistaCredit recenze 2027: půjčka 3 000–25 000 Kč, RPSN 1571,0 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/zaplo-pujcka/": {
+		"title": "Zaplo recenze 2027: kontakt a přihlášení | Úvěrko",
+		"description": "Zaplo recenze 2027: půjčka 1 000–30 000 Kč, RPSN 1141,0 % (ověřeno 14. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/pujcky/zonky/": {
+		"title": "Zonky půjčka recenze 2027: kontakt a přihlášení | Úvěrko",
+		"description": "Zonky recenze 2027: půjčka 5 000–2 000 000 Kč, RPSN 7,25 % (ověřeno 28. 9. 2026). Podmínky, klady, zápory a zkušenosti."
+	},
+	"/recenze-poskytovatelu/": {
+		"title": "Recenze poskytovatelů půjček 2027 | Úvěrko"
+	},
+	"/refinancovani-pujcky/": {
+		"title": "Refinancování půjčky 2027: jak snížit úrok a splátku | Úvěrko"
+	},
+	"/revolvingovy-uver/": {
+		"title": "Revolvingový úvěr 2027: jak funguje a na co si dát pozor | Úvěrko",
+		"description": "Revolvingový úvěr: opakovaně čerpatelný úvěrový rámec a kreditní karta. Jak funguje, bezúročné období, rizika minimální splátky a kdy se vyplatí. Srovnání 2027."
+	},
+	"/slovnik/": {
+		"title": "Finanční slovník 2027: pojmy o půjčkách a dluzích | Úvěrko"
+	},
+	"/sporeni-pro-deti/": {
+		"title": "Spoření pro děti 2027: jak našetřit dítěti na start | Úvěrko"
+	},
+	"/srovnani-pujcek/": {
+		"title": "Srovnání půjček 2027: kalkulačka a nejlevnější půjčka | Úvěrko"
+	},
+	"/srovnavac-pojisteni/": {
+		"title": "Srovnání pojištění 2027: porovnejte ceny online | Úvěrko",
+		"description": "Srovnání pojištění 2027: porovnejte povinné ručení, havarijní i cestovní pojištění online a u dalších druhů využijte ověřené srovnávače. Zdarma a nezávazně."
+	},
+	"/stavebni-sporeni/": {
+		"title": "Stavební spoření 2027: státní podpora a jak vybrat | Úvěrko",
+		"description": "Stavební spoření 2027: státní podpora až 1 000 Kč ročně, vázací doba 6 let, úvěr ze stavebního spoření i překlenovací úvěr. Jak vybrat spořitelnu a kdy se vyplatí."
+	},
+	"/svycarska-pujcka-2026/": {
+		"title": "Švýcarská půjčka 2027: co to je a proč je drahá | Úvěrko"
+	},
+	"/terminovany-vklad/": {
+		"title": "Termínovaný vklad 2027: srovnání úrokových sazeb | Úvěrko",
+		"description": "Srovnání termínovaných vkladů 2027 podle doby vázání. Aktuální úrokové sazby bank, daně, předčasný výběr a kdy se termínovaný vklad vyplatí víc než spořicí účet."
+	},
+	"/ucty-a-karty/": {
+		"title": "Účty a karty 2027: srovnání bankovních účtů a karet | Úvěrko",
+		"description": "Srovnání bankovních účtů a karet 2027. Běžné, spořicí, studentské i podnikatelské účty, debetní a kreditní karty. Aktuální poplatky, úroky a bonusy na jednom místě."
+	},
+	"/uvery/autopujcka/": {
+		"title": "Autopůjčka 2027 – financování auta, úvěr vs. leasing | Úvěrko",
+		"description": "Autopůjčka 2027. Úvěr na auto, leasing nebo bezúčelová půjčka? Jak financovat nový i ojetý vůz, co je výhodnější a na co pozor. Srovnání nabídek."
+	},
+	"/uvery/bankovni-pujcky/": {
+		"title": "Bankovní půjčky 2027 – srovnání úvěrů od bank | Úvěrko",
+		"description": "Srovnání bankovních půjček 2027. Nízké RPSN, vyšší částky, jak banka posuzuje žádost a jak získat nejlepší sazbu. Porovnání úvěrů od bank."
+	},
+	"/uvery/bezurocna-pujcka/": {
+		"title": "Bezúročná půjčka 2027 – kde si půjčit s 0% úrokem | Úvěrko",
+		"description": "Bezúročná půjčka 2027. Jak funguje půjčka s nulovým úrokem, kde ji získat (první půjčka zdarma, kreditní karta, nákup na splátky) a na co pozor."
+	},
+	"/uvery/dlouhodoba-pujcka-pro-dluzniky/": {
+		"title": "Dlouhodobá půjčka pro dlužníky 2027: splátky | Úvěrko"
+	},
+	"/uvery/dlouhodoba-pujcka/": {
+		"title": "Dlouhodobá půjčka na splátky 2027: srovnání | Úvěrko"
+	},
+	"/uvery/kratkodobe-pujcky/": {
+		"title": "Krátkodobé půjčky 2027 – na pár dní či měsíců | Úvěrko",
+		"description": "Krátkodobé půjčky 2027. Jak fungují, na jak dlouho, kolik stojí a kdy se hodí. Rozdíl proti splátkovým půjčkám a srovnání nabídek."
+	},
+	"/uvery/nebankovni-pujcky/": {
+		"title": "Nebankovní půjčka 2027: srovnání podle RPSN | Úvěrko"
+	},
+	"/uvery/p2p-pujcky/": {
+		"title": "P2P půjčky 2027 – půjčka od lidí, jak funguje | Úvěrko",
+		"description": "P2P půjčky 2027. Půjčka od lidí přes online platformu, jak funguje, výhody a rizika pro žadatele i investora. Srovnání P2P nabídek."
+	},
+	"/uvery/prvni-pujcka-zdarma/": {
+		"title": "První půjčka zdarma 2027 – kde půjčí s 0% RPSN | Úvěrko",
+		"description": "První půjčka zdarma 2027. Jak funguje půjčka s nulovým úrokem a poplatky pro nové klienty, kde ji získat a na co pozor. Srovnání nabídek."
+	},
+	"/uvery/pujcka-bez-volani/": {
+		"title": "Půjčka bez volání 2027 – online bez telefonování | Úvěrko",
+		"description": "Půjčka bez volání 2027. Vyřízení kompletně online bez telefonického ověřování, jak funguje a kde ji získat. Srovnání nabídek bez volání."
+	},
+	"/uvery/pujcka-na-bydleni/": {
+		"title": "Půjčka na bydlení 2027 – hypotéka i úvěr na rekonstrukci | Úvěrko",
+		"description": "Půjčka na bydlení 2027. Hypotéka, úvěr ze stavebního spoření a bezúčelová půjčka na rekonstrukci. Jak vybrat a kolik to stojí. Srovnání nabídek."
+	},
+	"/uvery/pujcka-na-dovolenou/": {
+		"title": "Půjčka na dovolenou 2027 – jak financovat cestování | Úvěrko",
+		"description": "Půjčka na dovolenou 2027. Jak rozumně financovat cestování, kolik si půjčit, nejlevnější možnosti a alternativy. Srovnání nabídek."
+	},
+	"/uvery/pujcka-na-ruku-bez-uctu/": {
+		"title": "Půjčka na ruku bez účtu 2027 – hotovost bez bankovního účtu | Úvěrko",
+		"description": "Půjčka na ruku bez účtu 2027. Jak si půjčit bez bankovního účtu, výplata i splácení v hotovosti a na co pozor. Srovnání nabídek."
+	},
+	"/uvery/pujcka-na-vanoce/": {
+		"title": "Půjčka na Vánoce 2027 – jak financovat svátky rozumně | Úvěrko",
+		"description": "Půjčka na Vánoce 2027. Jak financovat dárky a svátky, kolik si půjčit, jak nepřeplatit a alternativy. Srovnání nabídek a zodpovědný přístup."
+	},
+	"/uvery/pujcka-od-soukrome-osoby/": {
+		"title": "Půjčka od soukromé osoby 2027: jak na ni bezpečně | Úvěrko",
+		"description": "Půjčka od soukromé osoby 2027: jak si bezpečně půjčit od lidí přes ověřené P2P platformy, na co si dát pozor a jak poznat podvod. Srovnání a tipy."
+	},
+	"/uvery/pujcka-po-insolvenci/": {
+		"title": "Půjčka po insolvenci 2027: kdo půjčí po oddlužení | Úvěrko"
+	},
+	"/uvery/pujcka-pro-dluzniky-v-registru/": {
+		"title": "Půjčka pro dlužníky v registru 2027 – kdo půjčí | Úvěrko",
+		"description": "Půjčka i se záznamem v registru BRKI, NRKI nebo SOLUS. Kdo půjčí, podmínky, jak si zlepšit bonitu a jak se dostat z registru. Srovnání 2027."
+	},
+	"/uvery/pujcka-pro-podnikatele/": {
+		"title": "Půjčka pro podnikatele a OSVČ 2027: srovnání podle RPSN | Úvěrko"
+	},
+	"/uvery/pujcka-pro-studenty/": {
+		"title": "Půjčka pro studenty 2027: kdo půjčí studentům | Úvěrko"
+	},
+	"/uvery/pujcka-ve-zkusebni-dobe/": {
+		"title": "Půjčka ve zkušební době 2027 – kdo půjčí | Úvěrko",
+		"description": "Půjčka ve zkušební době 2027. Dostanu půjčku, když jsem v práci na zkušebce? Podmínky, kdo půjčí a na co pozor. Srovnání nabídek."
+	},
+	"/uvery/pujcka-zdarma/": {
+		"title": "Půjčka zdarma 2027 – kde si půjčit bez úroků a poplatků | Úvěrko",
+		"description": "Půjčka zdarma 2027. Jak získat půjčku s 0% úrokem a poplatky, kde platí nabídka zdarma a na co pozor. Srovnání bezúročných nabídek."
+	},
+	"/uvery/pujcky-bez-registru/": {
+		"title": "Půjčka bez registru 2027: co to znamená a kdo půjčí | Úvěrko"
+	},
+	"/uvery/pujcky-ihned/": {
+		"title": "Půjčka ihned na účet 2027: ještě dnes i okamžitě | Úvěrko"
+	},
+	"/uvery/pujcky-na-cokoliv/": {
+		"title": "Půjčka na cokoliv 2027: bez udání účelu | Úvěrko"
+	},
+	"/uvery/pujcky-na-materske-dovolene/": {
+		"title": "Půjčka na mateřské dovolené 2027 – kdo půjčí | Úvěrko",
+		"description": "Půjčka na mateřské a rodičovské 2027. Počítá se rodičovský příspěvek jako příjem? Kdo půjčí, podmínky a na co pozor. Srovnání nabídek."
+	},
+	"/uvery/pujcky-na-op/": {
+		"title": "Půjčka na OP 2027: SMS i splátková, jen na občanku | Úvěrko"
+	},
+	"/uvery/pujcky-na-ruku/": {
+		"title": "Půjčky na ruku 2027 – hotovost ihned bez účtu | Úvěrko",
+		"description": "Půjčky na ruku 2027. Peníze v hotovosti ihned, často i bez bankovního účtu. Jak fungují, kolik stojí a na co pozor. Srovnání nabídek."
+	},
+	"/uvery/pujcky-online/": {
+		"title": "Půjčky online 2027: žádost bez pobočky a papírů | Úvěrko"
+	},
+	"/uvery/pujcky-pred-vyplatou/": {
+		"title": "Půjčka před výplatou ihned na účet: srovnání 2027 | Úvěrko"
+	},
+	"/uvery/pujcky-pro-cizince/": {
+		"title": "Půjčky pro cizince a Slováky 2027: kdo půjčí v ČR | Úvěrko"
+	},
+	"/uvery/pujcky-pro-dluzniky/": {
+		"title": "Půjčka pro dlužníky 2027: kdo půjčí se záznamem | Úvěrko"
+	},
+	"/uvery/pujcky-v-exekuci/": {
+		"title": "Půjčka v exekuci 2027: realita a rizika | Úvěrko"
+	},
+	"/uvery/pujcky-v-hotovosti/": {
+		"title": "Půjčka v hotovosti 2027 – peníze na ruku | Úvěrko",
+		"description": "Půjčka v hotovosti 2027. Kde získat peníze na ruku, jak funguje výplata hotovosti a na co pozor. Srovnání nabídek a zodpovědný přístup."
+	},
+	"/uvery/pujcky-v-insolvenci/": {
+		"title": "Půjčka v insolvenci 2027: jde to během oddlužení? | Úvěrko"
+	},
+	"/uvery/rychle-pujcky/": {
+		"title": "Rychlé půjčky 2027: rychlé schválení a srovnání | Úvěrko"
+	},
+	"/uvery/sms-pujcky/": {
+		"title": "SMS půjčka 2027: co to opravdu je a kolik stojí | Úvěrko"
+	},
+	"/uvery/tesco-pujcka/": {
+		"title": "Tesco půjčka 2027: nabízí se ještě? | Úvěrko"
+	},
+	"/vybaveni-domacnosti-financovani/": {
+		"title": "Vybavení domácnosti: úspory, splátky, nebo úvěr? (2027)"
+	},
+	"/zivotni-minimum/": {
+		"title": "Životní minimum 2027: kolik je a jak se počítá | Úvěrko"
 	}
 }

@@ -1,0 +1,49 @@
+{
+ "modified": "2026-12-13",
+ "replace": [
+  {
+   "find": "<h1>Nezabavitelná částka 2026: kalkulačka a kolik vám musí zůstat</h1>",
+   "html": "<h1>Nezabavitelná částka 2027: kalkulačka a kolik vám musí zůstat</h1>"
+  },
+  {
+   "find": "<p>Nezabavitelná částka 2026 je 14 102 Kč na dlužníka a 3 526 Kč na vyživovanou osobu. Kalkulačka",
+   "html": "<p>Nezabavitelná částka 2027 vychází orientačně na 14 646 Kč na dlužníka a 3 662 Kč na vyživovanou osobu, v roce 2026 je 14 102 Kč. Kalkulačka"
+  },
+  {
+   "find": "<p><strong>Nezabavitelná částka pro rok 2026 je 14 102 Kč na dlužníka</strong> a na každou vyživovanou osobu se připočítá čtvrtina, tedy dalších 3 526 Kč.",
+   "html": "<p><strong>Od 1. 1. 2027 vychází nezabavitelná částka orientačně na 14 646 Kč na dlužníka</strong> a na každou vyživovanou osobu se připočítá čtvrtina, tedy dalších 3 662 Kč. Do konce roku 2026 platí 14 102 Kč a 3 526 Kč."
+  },
+  {
+   "find": "ve znění platném pro rok 2026. Výsledek je orientační.",
+   "html": "ve znění platném pro roky 2026 a 2027. Výsledek je orientační."
+  },
+  {
+   "find": "<div class=\"uverko-iban\"><div class=\"uverko-iban-form\"><div class=\"uverko-iban-row\"><label>Čistá měsíční mzda (Kč)</label><input id=\"nz-net\" inputmode=\"numeric\" placeholder=\"např. 32000\"></div><div class=\"uverko-iban-row\"><label>Počet vyživovaných osob<small>děti; manžel/ka se nezapočítává</small></label><input id=\"nz-dep\" inputmode=\"numeric\" placeholder=\"např. 0\"></div><div class=\"uverko-iban-row\"><label>Typ pohledávky<small>daně, výživné a pojistné jsou přednostní</small></label><select id=\"nz-typ\"><option value=\"1\">nepřednostní (běžný dluh, půjčka)</option><option value=\"2\">přednostní (výživné, daně, pojistné)</option></select></div><p><button id=\"nz-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat, kolik mi zůstane</button></div><div id=\"nz-out\" class=\"uverko-iban-out\" hidden><span class=\"uverko-iban-label\">Zůstane vám měsíčně</span><strong id=\"nz-val\"></strong></p><div id=\"nz-sub\" class=\"uverko-iban-label\"></div><div id=\"nz-err\" class=\"uverko-iban-err\"></div></div></div>",
+   "html": "<div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7z-net\">Čistá měsíční mzda (Kč)</label><input id=\"k7z-net\" inputmode=\"numeric\" placeholder=\"např. 32 000\"></div><div class=\"hyk-row\"><label for=\"k7z-dep\">Počet vyživovaných osob<small>děti; manžel/ka se nezapočítává</small></label><input id=\"k7z-dep\" inputmode=\"numeric\" value=\"0\"></div><div class=\"hyk-row\"><label for=\"k7z-typ\">Typ pohledávky<small>daně, výživné a pojistné jsou přednostní</small></label><select id=\"k7z-typ\"><option value=\"1\">nepřednostní (běžný dluh, půjčka)</option><option value=\"2\">přednostní (výživné, daně, pojistné)</option></select></div><div class=\"hyk-row\"><label for=\"k7z-rok\">Rok</label><select id=\"k7z-rok\"><option value=\"2027\">2027 (orientačně)</option><option value=\"2026\">2026</option></select></div> <button id=\"k7z-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat, kolik mi zůstane</button></div><div id=\"k7z-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Zůstane vám měsíčně</span><strong id=\"k7z-val\"></strong><div id=\"k7z-grid\" class=\"hyk-grid\"></div><div id=\"k7z-hlas\" class=\"hyk-hlas\"></div><div id=\"k7z-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=1\"></script>"
+  },
+  {
+   "find": "<div class=\"v4-tabulka-obal\"><table><thead><tr><th>Položka</th><th>Částka</th></tr></thead><tbody><tr><td>životní minimum jednotlivce <small>(hodnota k 1. 1. 2026)</small></td><td>4 860 Kč</td></tr><tr><td>normativní nájemné (jednočlenná domácnost, obec nad 70 000 obyvatel)</td><td>9 430 Kč</td></tr><tr><td>energetický paušál (jednočlenná domácnost)</td><td>2 300 Kč</td></tr><tr><td><strong>součet</strong></td><td><strong>16 590 Kč</strong></td></tr><tr><td>85 % ze součtu = <strong>nezabavitelná částka na dlužníka</strong></td><td><strong>14 102 Kč</strong></td></tr><tr><td>čtvrtina na každou vyživovanou osobu</td><td>3 526 Kč</td></tr></tbody></table></div>",
+   "html": "<div class=\"v4-tabulka-obal\"><table><thead><tr><th>Položka</th><th>2026</th><th>2027 (orientačně)</th></tr></thead><tbody><tr><td>životní minimum jednotlivce <small>(hodnota k 1. 1.)</small></td><td>4 860 Kč</td><td>5 500 Kč</td></tr><tr><td>normativní nájemné (jednočlenná domácnost, obec nad 70 000 obyvatel)</td><td>9 430 Kč</td><td>9 430 Kč*</td></tr><tr><td>energetický paušál (jednočlenná domácnost)</td><td>2 300 Kč</td><td>2 300 Kč</td></tr><tr><td><strong>součet</strong></td><td><strong>16 590 Kč</strong></td><td><strong>17 230 Kč</strong></td></tr><tr><td>85 % ze součtu = <strong>nezabavitelná částka na dlužníka</strong></td><td><strong>14 102 Kč</strong></td><td><strong>14 646 Kč</strong></td></tr><tr><td>čtvrtina na každou vyživovanou osobu</td><td>3 526 Kč</td><td>3 662 Kč</td></tr><tr><td>nad touto částkou se sráží vše (1,9× součtu)</td><td>31 521 Kč</td><td>32 737 Kč</td></tr></tbody></table></div><p class=\"uverko-sub\">* Normativní nájemné na rok 2027 ministerstvo zatím nevyhlásilo a od října 2026 se stanoví podle okresů. Pokud se změní, změní se i částka pro rok 2027.</p>"
+  },
+  {
+   "find": "<p><strong>Proč je v tabulce 4 860 Kč, když je dnes životní minimum 5 500 Kč?</strong> Protože pro výpočet srážek ze mzdy se po celý kalendářní rok používají hodnoty platné <strong>k 1. lednu</strong> toho roku. Životní minimum sice <a href=\"/zivotni-minimum/\">od 1. října 2026 stouplo na 5 500 Kč</a>, ale do nezabavitelné částky se to promítne až <strong>od 1. ledna 2027</strong>. Letos tedy zaměstnavatel počítá dál se 14 102 Kč — a kdyby vám od října srážel míň s odkazem na vyšší životní minimum, počítá špatně.</p>",
+   "html": "<p><strong>Proč se částka od ledna zvýší?</strong> Pro výpočet srážek ze mzdy se po celý kalendářní rok používají hodnoty platné <strong>k 1. lednu</strong> toho roku. Životní minimum <a href=\"/zivotni-minimum/\">od 1. října 2026 stouplo na 5 500 Kč</a>, ale do nezabavitelné částky se to promítne až <strong>od 1. ledna 2027</strong>. Do konce prosince 2026 tedy zaměstnavatel počítá dál se 14 102 Kč — a kdyby vám srážel míň s odkazem na vyšší životní minimum, počítá špatně.</p>"
+  },
+  {
+   "find": "Pro srovnání: člověk s jedním dítětem má nezabavitelnou částku 17 628 Kč, se dvěma dětmi 21 153 Kč.",
+   "html": "Pro srovnání: člověk s jedním dítětem má v roce 2026 nezabavitelnou částku 17 628 Kč, se dvěma dětmi 21 153 Kč; v roce 2027 orientačně 18 307 Kč a 21 969 Kč."
+  },
+  {
+   "find": "<p>Příjem nad <strong>31 521 Kč</strong> měsíčně se sráží celý,",
+   "html": "<p>Příjem nad <strong>31 521 Kč</strong> měsíčně (v roce 2027 orientačně nad <strong>32 737 Kč</strong>) se sráží celý,"
+  },
+  {
+   "find": "<h3>Kolik je nezabavitelná částka v roce 2026?</h3><p>14 102 Kč na dlužníka a 3 526 Kč na každou vyživovanou osobu.",
+   "html": "<h3>Kolik je nezabavitelná částka v roce 2027?</h3><p>Orientačně 14 646 Kč na dlužníka a 3 662 Kč na každou vyživovanou osobu; v roce 2026 je to 14 102 Kč a 3 526 Kč."
+  },
+  {
+   "find": "Ověřeno 14. 9. 2026.",
+   "html": "Ověřeno 13. 12. 2026."
+  }
+ ]
+}

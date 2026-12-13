@@ -1,0 +1,57 @@
+{
+ "modified": "2026-12-13",
+ "replace": [
+  {
+   "find": "<h1>Výpočet čisté mzdy 2026: kalkulačka a jak se počítá</h1>",
+   "html": "<h1>Výpočet čisté mzdy 2027: kalkulačka a jak se počítá</h1>"
+  },
+  {
+   "find": "<a href=\"#sazby-a-castky-pro-rok-2026\">Sazby a částky pro rok 2026</a>",
+   "html": "<a href=\"#sazby-a-castky-pro-rok-2026\">Sazby a částky pro rok 2027</a>"
+  },
+  {
+   "find": "<strong>Částky ověřeny k 9. 10. 2026</strong> proti MPSV, ČSSZ, VZP a Sbírce zákonů.",
+   "html": "<strong>Částky pro rok 2027 ověřeny 13. 12. 2026</strong> proti ČSSZ, vládě, Sbírce zákonů a zákonu o daních z příjmů ve znění od 1. 1. 2027."
+  },
+  {
+   "find": "Kalkulačka počítá podle sazeb platných pro rok 2026: sociální pojištění 7,1 %, zdravotní 4,5 %, daň 15 % a 23 % nad hranicí, sleva na poplatníka 2 570 Kč měsíčně a daňové zvýhodnění na děti.",
+   "html": "Kalkulačka počítá podle sazeb pro rok 2027 (přepnout můžete i na rok 2026): sociální pojištění 7,1 %, zdravotní 4,5 %, daň 15 % a 23 % nad 154 989 Kč, sleva na poplatníka 2 570 Kč měsíčně, od roku 2027 znovu sleva na studenta a daňové zvýhodnění na děti."
+  },
+  {
+   "find": "<div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"cm-hruba\">Hrubá měsíční mzda (Kč)</label><input id=\"cm-hruba\" inputmode=\"numeric\" value=\"40 000\"></div><div class=\"hyk-row\"><label for=\"cm-deti\">Počet vyživovaných dětí<small>na které uplatňujete daňové zvýhodnění</small></label><input id=\"cm-deti\" inputmode=\"numeric\" value=\"0\"></div><div class=\"hyk-row\"><label for=\"cm-student\">Jste student do 26 let?</label><select id=\"cm-student\"><option value=\"0\">ne</option><option value=\"1\">ano</option></select></div><div class=\"hyk-row\"><label for=\"cm-ztp\">Invalidita 3. stupně nebo ZTP/P?</label><select id=\"cm-ztp\"><option value=\"0\">ne</option><option value=\"1\">ano</option></select></div> <button id=\"cm-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat čistou mzdu</button></div><div id=\"cm-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Čistá mzda</span><strong id=\"cm-cista\"></strong><div class=\"hyk-grid\"><div><span>Sociální pojištění</span><b id=\"cm-sp\"></b></div><div><span>Zdravotní pojištění</span><b id=\"cm-zp\"></b></div><div><span>Záloha na daň</span><b id=\"cm-dan\"></b></div><div><span>Slevy a zvýhodnění</span><b id=\"cm-slevy\"></b></div><div><span>Celkem odvedeno</span><b id=\"cm-odvody\"></b></div></div><div id=\"cm-hlas\" class=\"hyk-hlas\"></div><div id=\"cm-err\" class=\"hyk-err\"></div></div></div>",
+   "html": "<div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7c-hruba\">Hrubá měsíční mzda (Kč)</label><input id=\"k7c-hruba\" inputmode=\"numeric\" value=\"40 000\"></div><div class=\"hyk-row\"><label for=\"k7c-deti\">Počet vyživovaných dětí<small>na které uplatňujete daňové zvýhodnění</small></label><input id=\"k7c-deti\" inputmode=\"numeric\" value=\"0\"></div><div class=\"hyk-row\"><label for=\"k7c-student\">Jste student do 26 let?</label><select id=\"k7c-student\"><option value=\"0\">ne</option><option value=\"1\">ano (sleva 335 Kč od roku 2027)</option></select></div><div class=\"hyk-row\"><label for=\"k7c-inv\">Pobíráte invalidní důchod?</label><select id=\"k7c-inv\"><option value=\"0\">ne</option><option value=\"1\">1. nebo 2. stupně</option><option value=\"3\">3. stupně</option></select></div><div class=\"hyk-row\"><label for=\"k7c-ztpp\">Máte průkaz ZTP/P?</label><select id=\"k7c-ztpp\"><option value=\"0\">ne</option><option value=\"1\">ano</option></select></div><div class=\"hyk-row\"><label for=\"k7c-rok\">Rok<small>sazby pro výplatu za daný rok</small></label><select id=\"k7c-rok\"><option value=\"2027\">2027</option><option value=\"2026\">2026</option></select></div> <button id=\"k7c-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat čistou mzdu</button></div><div id=\"k7c-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Čistá mzda</span><strong id=\"k7c-val\"></strong><div id=\"k7c-grid\" class=\"hyk-grid\"></div><div id=\"k7c-hlas\" class=\"hyk-hlas\"></div><div id=\"k7c-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=1\"></script>"
+  },
+  {
+   "find": "<strong>Záloha na daň</strong> — 15 % ze základu, a z části nad 146 901 Kč měsíčně 23 %.",
+   "html": "<strong>Záloha na daň</strong> — 15 % ze základu, a z části nad 154 989 Kč měsíčně 23 % (v roce 2026 nad 146 901 Kč)."
+  },
+  {
+   "find": "<h2 id=\"sazby-a-castky-pro-rok-2026\">Sazby a částky pro rok 2026</h2>",
+   "html": "<h2 id=\"sazby-a-castky-pro-rok-2026\">Sazby a částky pro rok 2027</h2>"
+  },
+  {
+   "find": "<tr><td>daň z příjmu</td><td>15 %, nad 146 901 Kč měsíčně 23 %</td></tr>",
+   "html": "<tr><td>daň z příjmu</td><td>15 %, nad 154 989 Kč měsíčně 23 % (3× průměrná mzda 51 663 Kč)</td></tr>"
+  },
+  {
+   "find": "<tr><td>zvýhodnění na 3. a další dítě</td><td>2 320 Kč měsíčně (27 840 Kč ročně)</td></tr></tbody></table>",
+   "html": "<tr><td>zvýhodnění na 3. a další dítě</td><td>2 320 Kč měsíčně (27 840 Kč ročně)</td></tr><tr><td>sleva na studenta (znovu od 1. 1. 2027)</td><td>335 Kč měsíčně (4 020 Kč ročně)</td></tr><tr><td>sleva na invaliditu 1. a 2. stupně / 3. stupně</td><td>210 Kč / 420 Kč měsíčně</td></tr><tr><td>sleva na držitele ZTP/P</td><td>1 345 Kč měsíčně</td></tr><tr><td>minimální mzda</td><td>24 900 Kč měsíčně (v roce 2026 22 400 Kč)</td></tr></tbody></table>"
+  },
+  {
+   "find": "Zdroj: Finanční správa a MPSV, ověřeno 14. 9. 2026.",
+   "html": "Zdroj: zákon o daních z příjmů ve znění od 1. 1. 2027, ČSSZ (průměrná mzda 2027) a vláda (minimální mzda 2027), ověřeno 13. 12. 2026."
+  },
+  {
+   "find": "<p>Podmínkou je, že jste v daném měsíci měli příjem <strong>alespoň ve výši poloviny minimální mzdy</strong>.",
+   "html": "<p>Podmínkou je, že jste v daném měsíci měli příjem <strong>alespoň ve výši poloviny minimální mzdy</strong> — v roce 2027 tedy 12 450 Kč (v roce 2026 11 200 Kč)."
+  },
+  {
+   "find": "Z části měsíčního základu nad 146 901 Kč, což odpovídá trojnásobku průměrné mzdy.",
+   "html": "Z části měsíčního základu nad 154 989 Kč (v roce 2026 nad 146 901 Kč), což odpovídá trojnásobku průměrné mzdy."
+  },
+  {
+   "find": "Sazby a částky podle Finanční správy a MPSV, ověřeno 14. 9. 2026.",
+   "html": "Sazby a částky pro rok 2027 podle zákona o daních z příjmů, ČSSZ a vlády, ověřeno 13. 12. 2026."
+  }
+ ]
+}

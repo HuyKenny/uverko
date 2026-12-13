@@ -1,0 +1,53 @@
+{
+ "modified": "2026-12-13",
+ "replace": [
+  {
+   "find": "<h1>Insolvenční kalkulačka 2026: spočítejte splátku v oddlužení</h1>",
+   "html": "<h1>Insolvenční kalkulačka 2027: spočítejte splátku v oddlužení</h1>"
+  },
+  {
+   "find": "Podle pravidel platných pro rok 2026.</p>",
+   "html": "Podle pravidel pro rok 2027 i 2026.</p>"
+  },
+  {
+   "find": "<span>Orientační výpočet 2026</span>",
+   "html": "<span>Orientační výpočet 2027</span>"
+  },
+  {
+   "find": "<p class=\"uverko-sub\">Výpočet vychází z nezabavitelné částky platné pro rok 2026. Výsledek je orientační.</p>",
+   "html": "<p class=\"uverko-sub\">Výpočet vychází z nezabavitelné částky pro rok 2027 (orientačně) nebo 2026. Výsledek je orientační.</p>"
+  },
+  {
+   "find": "<div class=\"uverko-iban\"><div class=\"uverko-iban-form\"><div class=\"uverko-iban-row\"><label>Čistá měsíční mzda (Kč)</label><input id=\"is-net\" inputmode=\"numeric\" placeholder=\"např. 28000\"></div><div class=\"uverko-iban-row\"><label>Počet vyživovaných osob<small>děti; manžel/ka se nezapočítává</small></label><input id=\"is-dep\" inputmode=\"numeric\" placeholder=\"např. 0\"></div> <button id=\"is-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat splátku v oddlužení</button></div><div id=\"is-out\" class=\"uverko-iban-out\" hidden><span class=\"uverko-iban-label\">Měsíční srážka (zabavitelná částka)</span><strong id=\"is-val\"></strong><div id=\"is-sub\" class=\"uverko-iban-label\"></div><div id=\"is-err\" class=\"uverko-iban-err\"></div></div></div>",
+   "html": "<div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7s-net\">Čistá měsíční mzda (Kč)</label><input id=\"k7s-net\" inputmode=\"numeric\" placeholder=\"např. 28 000\"></div><div class=\"hyk-row\"><label for=\"k7s-dep\">Počet vyživovaných osob<small>děti; manžel/ka se nezapočítává</small></label><input id=\"k7s-dep\" inputmode=\"numeric\" value=\"0\"></div><div class=\"hyk-row\"><label for=\"k7s-rok\">Rok</label><select id=\"k7s-rok\"><option value=\"2027\">2027 (orientačně)</option><option value=\"2026\">2026</option></select></div> <button id=\"k7s-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat splátku v oddlužení</button></div><div id=\"k7s-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Měsíční srážka (zabavitelná částka)</span><strong id=\"k7s-val\"></strong><div id=\"k7s-grid\" class=\"hyk-grid\"></div><div id=\"k7s-hlas\" class=\"hyk-hlas\"></div><div id=\"k7s-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=1\"></script>"
+  },
+  {
+   "find": "<h2 id=\"nezabavitelna-castka-2026\">Nezabavitelná částka 2026</h2><p>Od roku 2026 se nezabavitelná částka počítá novým způsobem:",
+   "html": "<h2 id=\"nezabavitelna-castka-2026\">Nezabavitelná částka 2027</h2><p>Od roku 2026 se nezabavitelná částka počítá novým způsobem:"
+  },
+  {
+   "find": "Na povinného (dlužníka) vychází orientačně <strong>14 101,50 Kč</strong> měsíčně, na každou vyživovanou osobu se připočítá čtvrtina této částky. Tyto hodnoty platí pro rok 2026 a každoročně se mění.",
+   "html": "Na povinného (dlužníka) to v roce 2026 dělá <strong>14 102 Kč</strong> měsíčně, od 1. 1. 2027 orientačně <strong>14 646 Kč</strong>, protože stouplo životní minimum. Na každou vyživovanou osobu se připočítá čtvrtina této částky. Normativní nájemné na rok 2027 ministerstvo zatím nevyhlásilo, proto je hodnota pro rok 2027 orientační."
+  },
+  {
+   "find": "<p class=\"uverko-acctab-note\">Výpočet je orientační a vychází z nezabavitelné částky platné pro rok 2026.",
+   "html": "<p class=\"uverko-acctab-note\">Výpočet je orientační a vychází z nezabavitelné částky pro zvolený rok."
+  },
+  {
+   "find": "<p>Platíte zabavitelnou část mzdy, tedy částku nad nezabavitelnou částku (pro rok 2026 zhruba 14 101,50 Kč na dlužníka plus čtvrtina na každou vyživovanou osobu).",
+   "html": "<p>Platíte zabavitelnou část mzdy, tedy částku nad nezabavitelnou částku (pro rok 2027 orientačně 14 646 Kč na dlužníka plus čtvrtina na každou vyživovanou osobu)."
+  },
+  {
+   "find": "\"text\": \"Platíte zabavitelnou část mzdy, tedy částku nad nezabavitelnou částku (pro rok 2026 zhruba 14 101,50 Kč na dlužníka plus čtvrtina na každou vyživovanou osobu).",
+   "html": "\"text\": \"Platíte zabavitelnou část mzdy, tedy částku nad nezabavitelnou částku (pro rok 2027 orientačně 14 646 Kč na dlužníka plus čtvrtina na každou vyživovanou osobu)."
+  },
+  {
+   "find": "<summary>Jak vysoká je nezabavitelná částka 2026?</summary><p>Od roku 2026 je to 85 % ze součtu životního minima jednotlivce a normativních nákladů na bydlení, orientačně 14 101,50 Kč měsíčně na dlužníka.",
+   "html": "<summary>Jak vysoká je nezabavitelná částka 2027?</summary><p>Je to 85 % ze součtu životního minima jednotlivce, normativního nájemného a energetického paušálu: v roce 2026 14 102 Kč, od 1. 1. 2027 orientačně 14 646 Kč měsíčně na dlužníka."
+  },
+  {
+   "find": "\"name\": \"Jak vysoká je nezabavitelná částka 2026?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Od roku 2026 je to 85 % ze součtu životního minima jednotlivce a normativních nákladů na bydlení, orientačně 14 101,50 Kč měsíčně na dlužníka.",
+   "html": "\"name\": \"Jak vysoká je nezabavitelná částka 2027?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Je to 85 % ze součtu životního minima jednotlivce, normativního nájemného a energetického paušálu: v roce 2026 14 102 Kč, od 1. 1. 2027 orientačně 14 646 Kč měsíčně na dlužníka."
+  }
+ ]
+}
