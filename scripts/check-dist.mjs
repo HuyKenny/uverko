@@ -102,6 +102,7 @@ for (const sm of idx.match(/<loc>[^<]+<\/loc>/g).map((x) => x.slice(5, -6).repla
 // 4. internal links + file limits
 let files = 0, links = 0;
 const broken = new Map();
+const calcPages = new Map(); // calculator prefix → pages (kalk-2027.js binds C.<prefix> to #<prefix>-go)
 const walk = (dir) => {
 	for (const e of readdirSync(dir, { withFileTypes: true })) {
 		const f = join(dir, e.name);
@@ -110,6 +111,7 @@ const walk = (dir) => {
 		if (statSync(f).size > 25 * 1024 * 1024) err(`file over 25 MiB: ${f}`);
 		if (!f.endsWith('.html')) continue;
 		const h = readFileSync(f, 'utf8');
+		for (const m of h.matchAll(/id="(k\w+)-go"/g)) calcPages.set(m[1], [...(calcPages.get(m[1]) || []), f.slice(D.length)]);
 		for (const m of h.matchAll(/\s(?:href|src)="(\/[^"#?]*)/g)) {
 			const p = m[1];
 			if (p.startsWith('//') || p.startsWith('/_pagefind/')) continue;
@@ -120,6 +122,18 @@ const walk = (dir) => {
 	}
 };
 walk(D);
+// 5. calculators: every prefix has exactly one C.<prefix> function and lives on one page
+{
+	const js = join(D, 'js/kalk-2027.js');
+	const keys = existsSync(js) ? [...readFileSync(js, 'utf8').matchAll(/^\s*C\.(k\w+) = function/gm)].map((m) => m[1]) : [];
+	const count = keys.reduce((o, k) => ((o[k] = (o[k] || 0) + 1), o), {});
+	for (const [k, n] of Object.entries(count)) if (n > 1) err(`kalk-2027.js defines C.${k} ${n}× — later one overrides the earlier calculator`);
+	for (const [k, pages] of calcPages) {
+		if (!count[k] && /^k7|^k8|^k9/.test(k)) err(`calculator #${k}-go has no C.${k} in kalk-2027.js (${pages[0]})`);
+		const uniq = [...new Set(pages)];
+		if (uniq.length > 1) err(`calculator prefix ${k} used on ${uniq.length} pages: ${uniq.slice(0, 3).join(', ')}`);
+	}
+}
 for (const [p, n] of broken) (legacy[p]?.status === 404 ? warn.push(`link dead on live WordPress too: ${p} (${n}×)`) : err(`broken internal link ${p} (${n}×)`));
 if (files > 19000) err(`${files} files — Cloudflare Pages allows 20 000`);
 
