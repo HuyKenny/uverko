@@ -1,0 +1,310 @@
+{
+ "path": "/dan-z-nemovitosti-2027/",
+ "kind": "post",
+ "title": "Daň z nemovitosti 2027: kalkulačka, sazby a termíny | Úvěrko",
+ "description": "Daň z nemovitosti 2027: kalkulačka pro byt, rodinný dům, chatu, garáž i pozemek. Sazby, koeficienty obcí, přiznání do 1. 2. 2027 a splatnost do 31. 5.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/dan-z-nemovitosti-2027/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/dan-z-nemovitosti-2027/#webpage",
+     "url": "https://uverko.cz/dan-z-nemovitosti-2027/",
+     "name": "Daň z nemovitosti 2027: kalkulačka, sazby a termíny | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Daň z nemovitosti 2027: kalkulačka, sazby a termíny | Úvěrko",
+     "keywords": "Daň z nemovitosti 2027: kalkulačka pro byt, dům i pozemek",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Daň z nemovitosti 2027: kalkulačka pro byt, rodinný dům, chatu, garáž i pozemek. Sazby, koeficienty obcí, přiznání do 1. 2. 2027 a splatnost do 31. 5.",
+     "name": "Daň z nemovitosti 2027: kalkulačka, sazby a termíny | Úvěrko",
+     "@id": "https://uverko.cz/dan-z-nemovitosti-2027/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/dan-z-nemovitosti-2027/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/dan-z-nemovitosti-2027/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Daň z nemovitosti 2027: kalkulačka pro byt, dům i pozemek",
+     "item": "https://uverko.cz/dan-z-nemovitosti-2027/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Daň z nemovitosti 2027: kalkulačka, sazby a termíny | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Daň z nemovitosti 2027: kalkulačka pro byt, rodinný dům, chatu, garáž i pozemek. Sazby, koeficienty obcí, přiznání do 1. 2. 2027 a splatnost do 31. 5."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/dan-z-nemovitosti-2027/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Daň z nemovitosti 2027: kalkulačka pro byt, dům i pozemek"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Daň z nemovitosti 2027: kalkulačka, sazby a termíny | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Daň z nemovitosti 2027: kalkulačka pro byt, rodinný dům, chatu, garáž i pozemek. Sazby, koeficienty obcí, přiznání do 1. 2. 2027 a splatnost do 31. 5."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Daň z nemovitosti 2027: kalkulačka pro byt, dům i pozemek",
+  "h1": "Daň z nemovitosti 2027: kalkulačka pro byt, dům i pozemek",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg 1024w, /wp-content/uploads/2026/12/dan-z-nemovitosti-2027-768x512.jpg 768w, /wp-content/uploads/2026/12/dan-z-nemovitosti-2027-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Letecký pohled na obytné domy ve Znojmě"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti zákonu o dani z nemovitých věcí (§ 6, § 10, § 11, § 11d, § 12 a § 15 zákona č. 338/1992 Sb.) a sdělení Ministerstva financí: inflační koeficient pro rok 2027 zůstává 1,0.</div><p class=\"wp-block-paragraph\">Daň z nemovitých věcí platí každý, kdo k 1. lednu vlastní byt, dům, chatu, garáž nebo pozemek. Pro rok 2027 se zákonné sazby ani inflační koeficient nemění — daň se může změnit jen tam, kde obec upravila místní koeficient. Kalkulačka spočítá daň podle typu nemovitosti a koeficientů.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7m-typ\">Typ nemovitosti</label><select id=\"k7m-typ\"><option value=\"byt\">byt v bytovém domě (jednotka)</option><option value=\"byt2\">jiná jednotka (nebytový prostor, byt bez podílu na pozemku)</option><option value=\"dum\">rodinný dům</option><option value=\"chata\">chata (rodinná rekreace)</option><option value=\"garaz\">garáž</option><option value=\"pozemek\">stavební pozemek</option><option value=\"zastaveny\">zastavěná plocha a nádvoří (pozemek pod domem)</option></select></div><div class=\"hyk-row\"><label for=\"k7m-plocha\">Výměra (m²)<small>byt: podlahová plocha z katastru; dům: zastavěná plocha; pozemek: výměra</small></label><input id=\"k7m-plocha\" inputmode=\"numeric\" value=\"60\"></div><div class=\"hyk-row\"><label for=\"k7m-podlazi\">Další nadzemní podlaží<small>jen u domu, chaty a garáže; podlaží nad přízemím</small></label><input id=\"k7m-podlazi\" inputmode=\"numeric\" value=\"0\"></div><div class=\"hyk-row\"><label for=\"k7m-obec\">Velikost obce<small>u bytu, domu a stavebního pozemku</small></label><select id=\"k7m-obec\"><option value=\"1\">do 1 000 obyvatel (1,0)</option><option value=\"1.4\">1 000–6 000 obyvatel (1,4)</option><option value=\"1.6\">6 000–10 000 obyvatel (1,6)</option><option value=\"2\">10 000–25 000 obyvatel (2,0)</option><option value=\"2.5\">25 000–50 000 obyvatel (2,5)</option><option value=\"3.5\">nad 50 000 a statutární města (3,5)</option><option value=\"4.5\">Praha (4,5)</option><option value=\"5\">zvýšený koeficient 5,0</option></select></div><div class=\"hyk-row\"><label for=\"k7m-mistni\">Místní koeficient obce<small>0,5 až 5,0; když ho obec nestanovila, nechte 1</small></label><input id=\"k7m-mistni\" inputmode=\"numeric\" value=\"1\"></div> <button id=\"k7m-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat daň</button></div><div id=\"k7m-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Daň z nemovitosti za rok</span><strong id=\"k7m-val\"></strong><div id=\"k7m-grid\" class=\"hyk-grid\"></div><div id=\"k7m-hlas\" class=\"hyk-hlas\"></div><div id=\"k7m-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=5\"></script><h2 class=\"wp-block-heading\" id=\"sazby-dane-z-nemovitosti-2027\">Sazby daně z nemovitosti 2027</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Nemovitost</th><th>Sazba za m²</th><th>Koeficient velikosti obce</th></tr></thead><tbody><tr><td>byt a jiná jednotka</td><td>3,50 Kč (z upravené podlahové plochy)</td><td>ano</td></tr><tr><td>rodinný a obytný dům</td><td>3,50 Kč + 1,40 Kč za každé další podlaží</td><td>ano</td></tr><tr><td>chata (rodinná rekreace)</td><td>11,00 Kč + 1,40 Kč za podlaží</td><td>ne</td></tr><tr><td>garáž</td><td>14,50 Kč</td><td>ne</td></tr><tr><td>stavby pro podnikání</td><td>18,00 Kč</td><td>ne</td></tr><tr><td>stavební pozemek</td><td>3,50 Kč</td><td>ano</td></tr><tr><td>zastavěná plocha a nádvoří</td><td>0,35 Kč</td><td>ne</td></tr><tr><td>ostatní zpevněné plochy</td><td>9,00 Kč</td><td>ne</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">U bytu se základ počítá z podlahové plochy zapsané v katastru, vynásobené koeficientem <strong>1,22</strong> (byt v bytovém domě s podílem na pozemku) nebo 1,20 (ostatní jednotky). Příplatek 1,40 Kč za další podlaží se počítá, jen když jeho plocha přesahuje dvě třetiny zastavěné plochy.</p><h2 class=\"wp-block-heading\" id=\"koeficienty\">Koeficient obce a místní koeficient</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Velikost obce</th><th>Koeficient</th></tr></thead><tbody><tr><td>do 1 000 obyvatel</td><td>1,0</td></tr><tr><td>1 000–6 000</td><td>1,4</td></tr><tr><td>6 000–10 000</td><td>1,6</td></tr><tr><td>10 000–25 000</td><td>2,0</td></tr><tr><td>25 000–50 000</td><td>2,5</td></tr><tr><td>nad 50 000, statutární města, vybrané lázně</td><td>3,5</td></tr><tr><td>Praha</td><td>4,5 (vyhláškou až 5,0)</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Obec může koeficient velikosti zvýšit o jednu kategorii a navíc stanovit <strong>místní koeficient</strong> od 0,5 do 5,0 pro celou obec, část obce nebo skupinu nemovitostí. Ten se násobí výslednou daní. Výpočet: základ × sazba × koeficient obce × inflační koeficient (1,0) × místní koeficient, vždy zaokrouhleno na koruny nahoru.</p><h3 class=\"wp-block-heading\">Příklady</h3><ul class=\"wp-block-list\"><li>Byt 60 m² v Praze, místní koeficient 1: 60 × 1,22 = 74 m² × 3,50 × 4,5 = <strong>1 166 Kč</strong>.</li><li>Rodinný dům se zastavěnou plochou 120 m² a obytným podkrovím v obci s 3 000 obyvateli, místní koeficient 2: 120 × (3,50 + 1,40) × 1,4 × 2 = <strong>1 648 Kč</strong>.</li><li>Samostatná garáž 18 m²: 18 × 14,50 = <strong>261 Kč</strong>.</li></ul><h2 class=\"wp-block-heading\" id=\"priznani-a-splatnost\">Daňové přiznání a splatnost</h2><ul class=\"wp-block-list\"><li><strong>Přiznání</strong> podáváte jen tehdy, když jste v roce 2026 nemovitost koupili, prodali, postavili nebo se změnilo něco rozhodného pro daň. Lhůta je do 31. ledna; protože v roce 2027 připadá na neděli, posouvá se na pondělí 1. února 2027.</li><li>Když se nic nezměnilo, přiznání nepodáváte — finanční úřad daň vyměří sám, i když obec změnila koeficient.</li><li><strong>Splatnost:</strong> daň do 5 000 Kč zaplatíte najednou do 31. května. Vyšší daň můžete rozdělit na dvě poloviny do 31. května a 30. listopadu (zemědělci do 31. srpna a 30. listopadu).</li><li>Rozhoduje stav k 1. lednu. Kdo koupí byt v průběhu roku 2027, platí daň poprvé za rok 2028.</li></ul><p class=\"wp-block-paragraph\"><em>Kalkulačka počítá jednu nemovitost bez osvobození a bez zvýšení daně za podnikání v bytě. Výši místního koeficientu ověřte ve vyhlášce své obce.</em></p><p class=\"wp-block-paragraph\"><em>Foto: Tom Jurman, <a href=\"https://www.pexels.com/photo/30006104/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96034,
+  "slug": "dan-z-nemovitosti-2027",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Daň z nemovitosti 2027: kalkulačka pro byt, dům i pozemek",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg",
+   "alt": "Letecký pohled na obytné domy ve Znojmě",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/dan-z-nemovitosti-2027-768x512.jpg"
+   }
+  }
+ }
+}

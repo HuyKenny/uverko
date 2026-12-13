@@ -1,0 +1,310 @@
+{
+ "path": "/sleva-na-dite-2027/",
+ "kind": "post",
+ "title": "Sleva na dítě 2027: kalkulačka daňového bonusu | Úvěrko",
+ "description": "Sleva na dítě 2027: 1 267 Kč měsíčně na první, 1 860 Kč na druhé a 2 320 Kč na třetí dítě. Kalkulačka daňového bonusu, podmínky a novinka školkovné.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/sleva-na-dite-2027/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/sleva-na-dite-2027/#webpage",
+     "url": "https://uverko.cz/sleva-na-dite-2027/",
+     "name": "Sleva na dítě 2027: kalkulačka daňového bonusu | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Sleva na dítě 2027: kalkulačka daňového bonusu | Úvěrko",
+     "keywords": "Sleva na dítě 2027: daňové zvýhodnění a bonus",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Sleva na dítě 2027: 1 267 Kč měsíčně na první, 1 860 Kč na druhé a 2 320 Kč na třetí dítě. Kalkulačka daňového bonusu, podmínky a novinka školkovné.",
+     "name": "Sleva na dítě 2027: kalkulačka daňového bonusu | Úvěrko",
+     "@id": "https://uverko.cz/sleva-na-dite-2027/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/sleva-na-dite-2027/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/sleva-na-dite-2027/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Sleva na dítě 2027: daňové zvýhodnění a bonus",
+     "item": "https://uverko.cz/sleva-na-dite-2027/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Sleva na dítě 2027: kalkulačka daňového bonusu | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Sleva na dítě 2027: 1 267 Kč měsíčně na první, 1 860 Kč na druhé a 2 320 Kč na třetí dítě. Kalkulačka daňového bonusu, podmínky a novinka školkovné."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/sleva-na-dite-2027/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Sleva na dítě 2027: daňové zvýhodnění a bonus"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Sleva na dítě 2027: kalkulačka daňového bonusu | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Sleva na dítě 2027: 1 267 Kč měsíčně na první, 1 860 Kč na druhé a 2 320 Kč na třetí dítě. Kalkulačka daňového bonusu, podmínky a novinka školkovné."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Sleva na dítě 2027: daňové zvýhodnění a bonus",
+  "h1": "Sleva na dítě 2027: daňové zvýhodnění a bonus",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg 1024w, /wp-content/uploads/2026/12/sleva-na-dite-2027-768x512.jpg 768w, /wp-content/uploads/2026/12/sleva-na-dite-2027-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Rodina se dvěma dětmi v kuchyni"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti zákonu o daních z příjmů ve znění od 1. 1. 2027 (§ 35ba, § 35bc, § 35bd, § 35c a § 35d zákona č. 586/1992 Sb.).</div><p class=\"wp-block-paragraph\">Daňové zvýhodnění na vyživované dítě sníží daň z mzdy, a když daň nestačí, zaměstnavatel vám rozdíl vyplatí jako <strong>daňový bonus</strong>. Pro rok 2027 se částky nemění, ale vrací se sleva za umístění dítěte (školkovné). Kalkulačka spočítá, kolik vám zvýhodnění přidá k výplatě.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7b-deti\">Počet dětí</label><select id=\"k7b-deti\"><option value=\"1\">1 dítě</option><option value=\"2\">2 děti</option><option value=\"3\">3 děti</option><option value=\"4\">4 děti</option><option value=\"5\">5 dětí</option></select></div><div class=\"hyk-row\"><label for=\"k7b-hruba\">Vaše hrubá měsíční mzda (Kč)</label><input id=\"k7b-hruba\" inputmode=\"numeric\" value=\"35 000\"></div> <button id=\"k7b-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat slevu</button></div><div id=\"k7b-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Měsíčně navíc</span><strong id=\"k7b-val\"></strong><div id=\"k7b-grid\" class=\"hyk-grid\"></div><div id=\"k7b-hlas\" class=\"hyk-hlas\"></div><div id=\"k7b-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=5\"></script><h2 class=\"wp-block-heading\" id=\"kolik-je-sleva-na-dite-2027\">Kolik je sleva na dítě v roce 2027</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Dítě</th><th>Ročně</th><th>Měsíčně</th><th>Dítě se ZTP/P</th></tr></thead><tbody><tr><td>1. dítě</td><td>15 204 Kč</td><td>1 267 Kč</td><td>2 534 Kč měsíčně</td></tr><tr><td>2. dítě</td><td>22 320 Kč</td><td>1 860 Kč</td><td>3 720 Kč měsíčně</td></tr><tr><td>3. a další dítě</td><td>27 840 Kč</td><td>2 320 Kč</td><td>4 640 Kč měsíčně</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Pořadí dětí se počítá v rámci domácnosti. Na dítě s průkazem ZTP/P se zvýhodnění zvyšuje na dvojnásobek.</p><h2 class=\"wp-block-heading\" id=\"danovy-bonus\">Sleva na dani, nebo daňový bonus</h2><p class=\"wp-block-paragraph\">Zvýhodnění nejdřív sníží daň, která zbude po slevě na poplatníka (2 570 Kč měsíčně). Pokud je zvýhodnění vyšší než daň, rozdíl dostanete jako daňový bonus. Podmínky bonusu:</p><ul class=\"wp-block-list\"><li>měsíční příjem aspoň <strong>poloviny minimální mzdy</strong> — v roce 2027 12 450 Kč (při ročním zúčtování aspoň šestinásobek minimální mzdy, tedy 149 400 Kč),</li><li>bonus aspoň 100 Kč ročně (měsíčně aspoň 50 Kč).</li></ul><h3 class=\"wp-block-heading\">Příklad: tři děti a mzda 25 000 Kč</h3><p class=\"wp-block-paragraph\">Daň 3 750 Kč − sleva na poplatníka 2 570 Kč = 1 180 Kč. Zvýhodnění na tři děti je 5 447 Kč měsíčně: 1 180 Kč sníží daň na nulu a <strong>4 267 Kč</strong> vyplatí zaměstnavatel jako bonus. Čistá mzda tak vyjde vyšší než hrubá.</p><h2 class=\"wp-block-heading\" id=\"kdo-muze-slevu-uplatnit\">Kdo může slevu na dítě uplatnit</h2><ul class=\"wp-block-list\"><li>Dítě s vámi žije ve společně hospodařící domácnosti (v Česku nebo jiném státě EU či EHP).</li><li>Jde o vlastní dítě, osvojence, dítě v péči nahrazující péči rodičů, dítě manžela nebo vnouče, pokud jeho rodiče nemají dost příjmů.</li><li>Dítě je nezletilé, nebo zletilé do 26 let, pokud se soustavně připravuje na povolání (studuje) a nemá invalidní důchod 3. stupně.</li><li>V jedné domácnosti uplatní zvýhodnění na stejné dítě jen jeden z rodičů. Rodiče se mohou za rok i vystřídat.</li></ul><h2 class=\"wp-block-heading\" id=\"novinky-2027\">Novinky od roku 2027: školkovné a sleva na studenta</h2><ul class=\"wp-block-list\"><li><strong>Sleva za umístění dítěte</strong> (školkovné) se vrací: odečtete si skutečně zaplacené poplatky za školku nebo jiné předškolní zařízení, nejvýš do výše minimální mzdy — 24 900 Kč za dítě a rok. Uplatňuje se v ročním zúčtování nebo daňovém přiznání.</li><li><strong>Sleva na studenta</strong> 4 020 Kč ročně pro studenty do 26 let (doktorandi do 28 let) — pracující student si ji může uplatnit sám.</li></ul><p class=\"wp-block-paragraph\">Kolik čistého vám zůstane z celé mzdy, spočítá <a href=\"/vypocet-ciste-mzdy-mzdova-kalkulacka/\">mzdová kalkulačka</a>. Na děti do 4 let se můžete podívat i na <a href=\"/spocitejte-si-rodicovsky-prispevek/\">rodičovský příspěvek</a>.</p><p class=\"wp-block-paragraph\"><em>Kalkulačka počítá měsíční zálohu se slevou na poplatníka a zvýhodněním. Další slevy (na manžela, invaliditu) a školkovné nepočítá; ty se projeví v ročním zúčtování.</em></p><p class=\"wp-block-paragraph\"><em>Foto: Arina Krasnikova, <a href=\"https://www.pexels.com/photo/6338802/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96035,
+  "slug": "sleva-na-dite-2027",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Sleva na dítě 2027: daňové zvýhodnění a bonus",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg",
+   "alt": "Rodina se dvěma dětmi v kuchyni",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/sleva-na-dite-2027-768x512.jpg"
+   }
+  }
+ }
+}

@@ -11,6 +11,10 @@
   {
    "before": "<h2 class=\"wp-block-heading\" id=\"jak-zjistit-presnou-vysi\">",
    "html": "<h2 class=\"wp-block-heading\" id=\"predbezny-vypocet-duchodu-cssz\">Předběžný výpočet důchodu od ČSSZ</h2><p class=\"wp-block-paragraph\">Přesnější odhad než kalkulačka dá ČSSZ, která zná vaše skutečné výdělky a doby pojištění. Na <a href=\"https://www.cssz.gov.cz/web/cz/informativni-duchodova-aplikace-ida-\" rel=\"noopener\" target=\"_blank\">ePortálu ČSSZ</a> máte zdarma dvě služby:</p><ul class=\"wp-block-list\"><li><strong>Informativní důchodová aplikace (IDA)</strong> — ukáže, kolik let pojištění ČSSZ eviduje, a odhad výše důchodu, kdybyste o něj žádali v aktuálním roce.</li><li><strong>Informativní výpočet starobního důchodu</strong> — pro ty, kdo mají do důchodu nejvýš 5 let. Odhadne důchod až 5 let dopředu ve třech variantách (minimalistické, střední a optimistické).</li></ul><p class=\"wp-block-paragraph\">Přihlásíte se přes Identitu občana (bankovní identita, eObčanka) nebo datovou schránku. Závazně důchod spočítá ČSSZ až po podání žádosti o důchod.</p>"
+  },
+  {
+   "before": "</ul><p class=\"uverko-sub\">",
+   "html": "<li><a href=\"/prumerna-mzda-2027/\">Průměrná mzda 2027: kolik je a jak jste na tom vy</a></li>"
   }
  ],
  "replace": [

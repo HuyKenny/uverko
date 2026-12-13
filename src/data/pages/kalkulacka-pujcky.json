@@ -1,0 +1,310 @@
+{
+ "path": "/kalkulacka-pujcky/",
+ "kind": "post",
+ "title": "Kalkulačka půjčky: výše splátky a RPSN | Úvěrko",
+ "description": "Kalkulačka půjčky spočítá měsíční splátku, celkový přeplatek a RPSN podle výše půjčky, úroku, doby splácení a poplatku. S tabulkou splátek.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/kalkulacka-pujcky/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/kalkulacka-pujcky/#webpage",
+     "url": "https://uverko.cz/kalkulacka-pujcky/",
+     "name": "Kalkulačka půjčky: výše splátky a RPSN | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Kalkulačka půjčky: výše splátky a RPSN | Úvěrko",
+     "keywords": "Kalkulačka půjčky: splátka, přeplatek a RPSN",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Kalkulačka půjčky spočítá měsíční splátku, celkový přeplatek a RPSN podle výše půjčky, úroku, doby splácení a poplatku. S tabulkou splátek.",
+     "name": "Kalkulačka půjčky: výše splátky a RPSN | Úvěrko",
+     "@id": "https://uverko.cz/kalkulacka-pujcky/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/kalkulacka-pujcky/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/kalkulacka-pujcky/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Kalkulačka půjčky: splátka, přeplatek a RPSN",
+     "item": "https://uverko.cz/kalkulacka-pujcky/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Kalkulačka půjčky: výše splátky a RPSN | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Kalkulačka půjčky spočítá měsíční splátku, celkový přeplatek a RPSN podle výše půjčky, úroku, doby splácení a poplatku. S tabulkou splátek."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/kalkulacka-pujcky/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Kalkulačka půjčky: splátka, přeplatek a RPSN"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Kalkulačka půjčky: výše splátky a RPSN | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Kalkulačka půjčky spočítá měsíční splátku, celkový přeplatek a RPSN podle výše půjčky, úroku, doby splácení a poplatku. S tabulkou splátek."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Kalkulačka půjčky: splátka, přeplatek a RPSN",
+  "h1": "Kalkulačka půjčky: splátka, přeplatek a RPSN",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg 1024w, /wp-content/uploads/2026/12/kalkulacka-pujcky-768x512.jpg 768w, /wp-content/uploads/2026/12/kalkulacka-pujcky-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Kalkulačka, brýle a desky na kancelářském stole"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> — vzorec anuitní splátky a výpočet RPSN podle zákona o spotřebitelském úvěru (č. 257/2016 Sb.).</div><p class=\"wp-block-paragraph\">Kalkulačka půjčky spočítá, kolik budete měsíčně splácet, kolik celkem zaplatíte a jaká je RPSN — roční procentní sazba nákladů, která zahrnuje úrok i poplatky. Zadejte výši půjčky, úrok z nabídky, dobu splácení a případný poplatek za poskytnutí.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7p-castka\">Výše půjčky (Kč)</label><input id=\"k7p-castka\" inputmode=\"numeric\" value=\"100 000\"></div><div class=\"hyk-row\"><label for=\"k7p-urok\">Úroková sazba (% ročně)</label><input id=\"k7p-urok\" inputmode=\"numeric\" value=\"9,9\"></div><div class=\"hyk-row\"><label for=\"k7p-mesice\">Doba splácení (měsíce)</label><input id=\"k7p-mesice\" inputmode=\"numeric\" value=\"60\"></div><div class=\"hyk-row\"><label for=\"k7p-poplatek\">Poplatek za poskytnutí (Kč)<small>jinak nechte prázdné</small></label><input id=\"k7p-poplatek\" inputmode=\"numeric\" placeholder=\"0\"></div> <button id=\"k7p-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat splátku</button></div><div id=\"k7p-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Měsíční splátka</span><strong id=\"k7p-val\"></strong><div id=\"k7p-grid\" class=\"hyk-grid\"></div><div id=\"k7p-hlas\" class=\"hyk-hlas\"></div><div id=\"k7p-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=5\"></script><h2 class=\"wp-block-heading\" id=\"tabulka-splatek\">Tabulka splátek půjčky 100 000 Kč</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Úrok ročně</th><th>na 3 roky</th><th>na 5 let</th><th>na 7 let</th></tr></thead><tbody><tr><td>6,9 %</td><td>3 083 Kč</td><td>1 975 Kč</td><td>1 504 Kč</td></tr><tr><td>9,9 %</td><td>3 222 Kč</td><td>2 120 Kč</td><td>1 655 Kč</td></tr><tr><td>14,9 %</td><td>3 462 Kč</td><td>2 374 Kč</td><td>1 924 Kč</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Delší doba splácení snižuje splátku, ale zvyšuje přeplatek. Při úroku 9,9 % zaplatíte za 3 roky na úrocích 15 993 Kč, za 7 let už 39 016 Kč.</p><h2 class=\"wp-block-heading\" id=\"jak-se-splatka-pocita\">Jak se splátka půjčky počítá</h2><p class=\"wp-block-paragraph\">Většina půjček se splácí <strong>anuitně</strong> — stejnou splátkou po celou dobu. Na začátku tvoří velkou část splátky úrok, ke konci jistina. Splátka = výše půjčky × i / (1 − (1 + i)<sup>−n</sup>), kde i je měsíční úroková sazba (roční / 12) a n počet splátek.</p><h2 class=\"wp-block-heading\" id=\"rpsn-vs-urok\">RPSN, nebo úrok?</h2><p class=\"wp-block-paragraph\">Úroková sazba ukazuje jen cenu za půjčené peníze. <strong>RPSN</strong> započítává i poplatky (za poskytnutí, vedení úvěru, povinné pojištění), proto je pro srovnání nabídek přesnější. Půjčka s nižším úrokem a vysokým poplatkem může vyjít dráž než půjčka s vyšším úrokem bez poplatků. Podrobný výpočet najdete v <a href=\"/rpsn-kalkulacka/\">RPSN kalkulačce</a>.</p><h2 class=\"wp-block-heading\" id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2><ul class=\"wp-block-list\"><li>Splátky všech úvěrů by neměly přesáhnout zhruba 40 % čistého příjmu — <a href=\"/kolik-si-pujcit-podle-prijmu/\">kolik si půjčit podle příjmu</a>.</li><li>Od smlouvy o spotřebitelském úvěru můžete do 14 dnů odstoupit bez udání důvodu — postup v článku <a href=\"/odstoupeni-od-smlouvy-o-pujcce/\">odstoupení od smlouvy o půjčce</a>.</li><li>Půjčku můžete kdykoli splatit předčasně; banka smí požadovat jen omezenou náhradu nákladů — viz <a href=\"/predcasne-splaceni-pujcky/\">předčasné splacení půjčky</a>.</li><li>Máte víc úvěrů? Spočítejte si, jestli by se vyplatila <a href=\"/konsolidace-pujcek/\">konsolidace půjček</a>.</li></ul><p class=\"wp-block-paragraph\">Aktuální nabídky bank i nebankovních společností s RPSN porovnáte ve <a href=\"/srovnani-pujcek/\">srovnání půjček</a>.</p><p class=\"wp-block-paragraph\"><em>Kalkulačka počítá s anuitní splátkou, jednorázovým poplatkem placeným z půjčky a bez dalších poplatků. Skutečná splátka podle smlouvy se může lišit o zaokrouhlení.</em></p><p class=\"wp-block-paragraph\"><em>Foto: Jakub Zerdzicki, <a href=\"https://www.pexels.com/photo/17065743/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96036,
+  "slug": "kalkulacka-pujcky",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Kalkulačka půjčky: splátka, přeplatek a RPSN",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg",
+   "alt": "Kalkulačka, brýle a desky na kancelářském stole",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-pujcky-768x512.jpg"
+   }
+  }
+ }
+}

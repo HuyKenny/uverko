@@ -3588,5 +3588,65 @@
 "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "modified": "2026-12-13T09:00:00+01:00",
 "date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/minimalni-mzda-2027/",
+"file": "minimalni-mzda-2027.json",
+"kind": "post",
+"title": "Minimální mzda 2027: 24 900 Kč, hodinová 148,30 Kč | Úvěrko",
+"h1": "Minimální mzda 2027: 24 900 Kč a kolik je čistého",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/prumerna-mzda-2027/",
+"file": "prumerna-mzda-2027.json",
+"kind": "post",
+"title": "Průměrná mzda 2027: ČSÚ i pro důchody a OSVČ | Úvěrko",
+"h1": "Průměrná mzda 2027: kolik je a jak jste na tom vy",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/zalohy-osvc-2027/",
+"file": "zalohy-osvc-2027.json",
+"kind": "post",
+"title": "Zálohy OSVČ 2027: minimální zálohy a kalkulačka | Úvěrko",
+"h1": "Zálohy OSVČ 2027: kalkulačka sociálního a zdravotního",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/dan-z-nemovitosti-2027/",
+"file": "dan-z-nemovitosti-2027.json",
+"kind": "post",
+"title": "Daň z nemovitosti 2027: kalkulačka, sazby a termíny | Úvěrko",
+"h1": "Daň z nemovitosti 2027: kalkulačka pro byt, dům i pozemek",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/sleva-na-dite-2027/",
+"file": "sleva-na-dite-2027.json",
+"kind": "post",
+"title": "Sleva na dítě 2027: kalkulačka daňového bonusu | Úvěrko",
+"h1": "Sleva na dítě 2027: daňové zvýhodnění a bonus",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-pujcky/",
+"file": "kalkulacka-pujcky.json",
+"kind": "post",
+"title": "Kalkulačka půjčky: výše splátky a RPSN | Úvěrko",
+"h1": "Kalkulačka půjčky: splátka, přeplatek a RPSN",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
 }
 ]

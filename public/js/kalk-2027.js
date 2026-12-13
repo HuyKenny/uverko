@@ -529,6 +529,82 @@
 			'Náhradu mzdy platí zaměstnavatel za pracovní dny v prvních 14 dnech nemoci, od 15. dne platí nemocenskou ČSSZ. Zákonná náhrada mzdy je osvobozená od daně a neplatí se z ní pojistné, takže ji dostanete celou.');
 	};
 
+	// ══ kolo 4 (13. 12. 2026): minimální a průměrná mzda, zálohy OSVČ, daň z nemovitosti, sleva na dítě, půjčka ══
+	// minimální mzda (MPSV), průměrná mzda pro pojistné (§ 14 zák. 589/1992, § 3a zák. 592/1992), zvýhodnění § 35c ZDP
+	var MZ = { 2027: { mm: 24900, hod: 148.3, avg: 51663, d23: 154989 }, 2026: { mm: 22400, hod: 0, avg: 48967, d23: 146901 } };
+	var DITE = [15204, 22320, 27840];
+	function cista(hr, deti, rok) {
+		var p = MZ[rok], sp = up(hr * 0.071), zp = up(hr * 0.045), z = up(hr / 100) * 100;
+		var dan = z <= p.d23 ? z * 0.15 : p.d23 * 0.15 + (z - p.d23) * 0.23;
+		dan = Math.max(0, Math.round(dan) - 2570);
+		var zv = 0;
+		for (var i = 0; i < deti; i++) zv += Math.round(DITE[Math.min(i, 2)] / 12);
+		var sleva = Math.min(zv, dan), bonus = hr >= p.mm / 2 ? zv - sleva : 0;
+		return { sp: sp, zp: zp, dan: dan - sleva, bonus: bonus, zv: zv, sleva: sleva, net: hr - sp - zp - (dan - sleva) + bonus };
+	}
+	C.k7n = function (pre) {
+		var rok = val(pre + '-rok') || '2027', ty = num(pre + '-tyden'), deti = parseInt(val(pre + '-deti'), 10) || 0, p = MZ[rok];
+		if (!(ty > 0)) ty = 40;
+		if (ty > 40) return fail(pre, 'Týdenní pracovní doba může být nejvýš 40 hodin.');
+		var hr = Math.round(p.mm * ty / 40), c = cista(hr, deti, rok);
+		var g = [['Hrubá minimální mzda', kc(hr)], ['Sociální a zdravotní', kc(c.sp + c.zp)], ['Daň po slevách', kc(c.dan)]];
+		if (c.bonus > 0) g.push(['Daňový bonus', '+' + kc(c.bonus)]);
+		if (p.hod) g.push(['Hodinová minimální mzda', kc2(p.hod)]);
+		show(pre, kc(c.net), g, (ty < 40 ? 'Při kratším úvazku se minimální mzda snižuje úměrně odpracované době. Zdravotní pojištění se ale platí aspoň z celé minimální mzdy, pokud vás nekryje stát (student, důchodce) — rozdíl doplácí zaměstnanec. ' : '') +
+			'Výpočet počítá se slevou na poplatníka' + (deti ? ' a daňovým zvýhodněním na ' + deti + (deti === 1 ? ' dítě' : deti < 5 ? ' děti' : ' dětí') : '') + '. Zaměstnavatel smí dát víc, nikdy méně.');
+	};
+	C.k7g = function (pre) {
+		var hr = num(pre + '-hruba'), deti = parseInt(val(pre + '-deti'), 10) || 0, AVG = 50463;
+		if (!(hr > 0)) return fail(pre, 'Zadejte hrubou měsíční mzdu.');
+		var c = cista(hr, deti, '2027'), a = cista(AVG, 0, '2027'), r = hr / AVG * 100;
+		show(pre, String(Math.round(r)) + ' % průměru', [['Vaše čistá mzda (2027)', kc(c.net)], ['Průměrná hrubá mzda', kc(AVG)], ['Čistá z průměrné mzdy', kc(a.net)], ['Rozdíl hrubé mzdy', (hr >= AVG ? '+' : '−') + kc(Math.abs(hr - AVG))]],
+			'Srovnání s průměrnou hrubou mzdou za 3. čtvrtletí 2026 podle ČSÚ (50 463 Kč). Průměr zvedají vysoké příjmy — většina zaměstnanců bere méně než průměrnou mzdu.');
+	};
+	C.k7z = function (pre) {
+		var rok = val(pre + '-rok') || '2027', typ = val(pre + '-typ') || 'hlavni', zisk = num(pre + '-zisk'), avg = MZ[rok].avg;
+		var minS = typ === 'vedlejsi' ? up(up(avg * 0.11) * 0.292) : typ === 'zacinajici' ? up(up(avg * 0.25) * 0.292) : up(up(avg * 0.35) * 0.292);
+		var minZ = typ === 'vedlejsi' ? 0 : up(up(avg * 0.5) * 0.135), s = minS, z = minZ;
+		if (zisk > 0) { s = Math.max(minS, up(up(zisk * 0.55 / 12) * 0.292)); z = Math.max(minZ, up(up(zisk * 0.5 / 12) * 0.135)); }
+		show(pre, kc(s + z), [['Sociální pojištění', kc(s)], ['Zdravotní pojištění', kc(z)], ['Minimum sociální', kc(minS)], ['Minimum zdravotní', minZ ? kc(minZ) : 'neplatí se']],
+			(zisk > 0 ? 'Zálohy z vašeho zisku (55 % na sociální, 50 % na zdravotní pojištění, rozpočteno na 12 měsíců), nejméně však minimum. ' : 'Minimální měsíční zálohy. Vyšší zálohu platíte, pokud vám ji určí zisk z přehledu za minulý rok. ') +
+			(typ === 'vedlejsi' ? 'U vedlejší činnosti se sociální zálohy platí jen při účasti na pojištění (v roce 2027 při zisku nad 123 991 Kč) a zdravotní minimum neplatí.' : 'Sazby: sociální 29,2 %, zdravotní 13,5 % z vyměřovacího základu.'));
+	};
+	C.k7m = function (pre) {
+		var typ = val(pre + '-typ') || 'byt', m2 = num(pre + '-plocha'), pod = num(pre + '-podlazi') || 0, k = parseFloat(val(pre + '-obec')) || 1, mk = num(pre + '-mistni');
+		if (!(m2 > 0)) return fail(pre, 'Zadejte výměru v m².');
+		if (!(mk >= 0.5 && mk <= 5)) mk = 1;
+		var T = { byt: [3.5, 1, 1.22], byt2: [3.5, 1, 1.2], dum: [3.5, 1, 1], chata: [11, 0, 1], garaz: [14.5, 0, 1], pozemek: [3.5, 1, 1], zastaveny: [0.35, 0, 1] }[typ];
+		var stavba = typ === 'dum' || typ === 'chata' || typ === 'garaz';
+		var zakl = up(m2 * T[2]), sazba = (T[0] + (stavba ? 1.4 * Math.max(0, Math.round(pod)) : 0)) * (T[1] ? k : 1);
+		var vych = up(zakl * sazba), dan = up(vych * mk);
+		show(pre, kc(dan), [['Základ daně', zakl + ' m²'], ['Sazba za m²', kc2(Math.round(sazba * 100) / 100)], ['Místní koeficient', String(mk).replace('.', ',')], ['Splatnost', dan > 5000 ? 'dvě splátky do 31. 5. a 30. 11.' : 'najednou do 31. 5.']],
+			'Inflační koeficient je pro rok 2027 stále 1,0. Místní koeficient zjistíte v obecně závazné vyhlášce své obce nebo na webu finanční správy.' + (typ === 'byt' || typ === 'byt2' ? ' U bytu je základem podlahová plocha z katastru vynásobená koeficientem ' + String(T[2]).replace('.', ',') + '.' : ''));
+	};
+	C.k7b = function (pre) {
+		var deti = parseInt(val(pre + '-deti'), 10) || 1, hr = num(pre + '-hruba');
+		if (!(hr > 0)) return fail(pre, 'Zadejte hrubou měsíční mzdu.');
+		var c = cista(hr, deti, '2027'), rocne = 0;
+		for (var i = 0; i < deti; i++) rocne += DITE[Math.min(i, 2)];
+		show(pre, kc(c.sleva + c.bonus), [['Zvýhodnění za rok', kc(rocne)], ['Sleva na dani měsíčně', kc(c.sleva)], ['Daňový bonus měsíčně', kc(c.bonus)], ['Čistá mzda s dětmi', kc(c.net)]],
+			(c.bonus === 0 && c.zv > c.sleva ? 'Daňový bonus náleží jen při příjmu aspoň poloviny minimální mzdy (v roce 2027 12 450 Kč měsíčně). ' : '') +
+			'Zvýhodnění nejdřív sníží daň; co zbude, vyplatí zaměstnavatel jako daňový bonus. Počítá se slevou na poplatníka 2 570 Kč měsíčně.');
+	};
+	C.k7p = function (pre) {
+		var P = num(pre + '-castka'), r = num(pre + '-urok'), n = Math.round(num(pre + '-mesice')), fee = num(pre + '-poplatek') || 0;
+		if (!(P > 0)) return fail(pre, 'Zadejte výši půjčky.');
+		if (!(n > 0)) return fail(pre, 'Zadejte dobu splácení v měsících.');
+		if (!(r >= 0)) r = 0;
+		var i = r / 1200, spl = i ? P * i / (1 - Math.pow(1 + i, -n)) : P / n;
+		spl = Math.round(spl * 100) / 100;
+		var celk = spl * n + fee, f = function (x) { var v = -(P - fee); for (var k = 1; k <= n; k++) v += spl / Math.pow(1 + x, k); return v; };
+		var lo = 0, hi = 1;
+		if (P - fee <= 0) return fail(pre, 'Poplatek nemůže být vyšší než půjčka.');
+		for (var j = 0; j < 100; j++) { var mid = (lo + hi) / 2; if (f(mid) > 0) lo = mid; else hi = mid; }
+		var rpsn = (Math.pow(1 + lo, 12) - 1) * 100;
+		show(pre, kc2(spl) + ' měsíčně', [['Zaplatíte celkem', kc(celk)], ['Přeplatek', kc(celk - P)], ['RPSN', pct(Math.round(rpsn * 100) / 100)], ['Počet splátek', String(n)]],
+			'Splátka je anuitní — stejná po celou dobu. RPSN zahrnuje úrok i poplatek za poskytnutí, proto je vyšší než úroková sazba. Porovnávejte nabídky podle RPSN a celkové zaplacené částky.');
+	};
+
 	Object.keys(C).forEach(function (pre) {
 		var b = $(pre + '-go');
 		if (!b) return;
