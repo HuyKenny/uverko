@@ -27,7 +27,7 @@
   ],
   "partner": false,
   "konsolidace": true,
-  "overeno": "2026-10-18",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.csas.cz/cs/osobni-finance/pujcky/pujcka"
  },
  {
@@ -59,7 +59,7 @@
   ],
   "partner": true,
   "konsolidace": true,
-  "overeno": "2026-10-18",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.airbank.cz/produkty/pujcka/"
  },
  {
@@ -69,7 +69,7 @@
   "logo": "https://uverko.cz/wp-content/uploads/2024/12/rf.png",
   "url": "https://uverko.cz/raiffeisenbank-cz",
   "rating": 4.7,
-  "minA": 20000,
+  "minA": 5000,
   "maxA": 2000000,
   "minT": 6,
   "maxT": 120,
@@ -89,8 +89,26 @@
   ],
   "partner": true,
   "konsolidace": true,
-  "overeno": "2026-10-18",
-  "zdroj": "https://www.rb.cz/osobni/pujcky/minutova-pujcka"
+  "overeno": "2026-12-13",
+  "zdroj": "https://www.rb.cz/osobni/pujcky/minutova-pujcka",
+  "amount_fix": [
+   [
+    "20 000 Kč – 2 000 000",
+    "5 000 Kč – 2 000 000"
+   ],
+   [
+    "20 000 – 2 000 000",
+    "5 000 – 2 000 000"
+   ],
+   [
+    "20 000–2 000 000",
+    "5 000–2 000 000"
+   ]
+  ],
+  "amount_range": [
+   5000,
+   2000000
+  ]
  },
  {
   "id": 579,
@@ -103,7 +121,7 @@
   "maxA": 2500000,
   "minT": 3,
   "maxT": 96,
-  "rpsn": 5.13,
+  "rpsn": 5.34,
   "typ": "banka",
   "calc": true,
   "tag": "Až 2,5 mil. Kč",
@@ -120,8 +138,9 @@
   ],
   "partner": false,
   "konsolidace": true,
-  "overeno": "2026-09-14",
-  "zdroj": "https://www.kb.cz/cs/obcane/pujcky/osobni-uver"
+  "overeno": "2026-12-13",
+  "zdroj": "https://www.kb.cz/cs/obcane/pujcky/osobni-uver",
+  "rpsn_old": 5.13
  },
  {
   "id": 548,
@@ -131,10 +150,10 @@
   "url": "https://uverko.cz/mbank-cz",
   "rating": 4.5,
   "minA": 10000,
-  "maxA": 600000,
+  "maxA": 2000000,
   "minT": 12,
   "maxT": 96,
-  "rpsn": null,
+  "rpsn": 4.59,
   "typ": "banka",
   "calc": true,
   "tag": "Sazbu víte předem",
@@ -152,8 +171,18 @@
   ],
   "partner": true,
   "konsolidace": true,
-  "overeno": null,
-  "zdroj": ""
+  "overeno": "2026-12-13",
+  "zdroj": "https://www.mbank.cz/informace-k-produktum/info/uvery/mpujcka-priklad.html",
+  "amount_fix": [
+   [
+    "600 000",
+    "2 000 000"
+   ]
+  ],
+  "amount_range": [
+   10000,
+   2000000
+  ]
  },
  {
   "id": 575,
@@ -163,7 +192,7 @@
   "url": "https://uverko.cz/csob-cz",
   "rating": 4.7,
   "minA": 20000,
-  "maxA": 1500000,
+  "maxA": 2500000,
   "minT": 12,
   "maxT": 96,
   "rpsn": 8.95,
@@ -182,8 +211,18 @@
   ],
   "partner": true,
   "konsolidace": true,
-  "overeno": "2026-09-14",
-  "zdroj": "https://www.csob.cz/lide/pujcky/pujcka-na-cokoliv"
+  "overeno": "2026-12-13",
+  "zdroj": "https://www.csob.cz/lide/pujcky/pujcka-na-cokoliv",
+  "amount_fix": [
+   [
+    "1 500 000",
+    "2 500 000"
+   ]
+  ],
+  "amount_range": [
+   20000,
+   2500000
+  ]
  },
  {
   "id": 453,
@@ -216,7 +255,7 @@
   ],
   "partner": true,
   "konsolidace": true,
-  "overeno": "2026-09-28",
+  "overeno": "2026-12-13",
   "zdroj": "https://zonky.cz/pujcka",
   "rpsn_max": 26.94
  },
@@ -252,8 +291,9 @@
   "partner": true,
   "konsolidace": true,
   "konsolidace_link": "https://espolupracecz.go2cloud.org/aff_c?offer_id=288&aff_id=18313",
-  "overeno": "2026-09-14",
-  "zdroj": "https://www.homecredit.cz/pujcky"
+  "overeno": "2026-12-13",
+  "zdroj": "https://www.homecredit.cz/pujcky",
+  "poznamka": "RPSN = Flexibilní půjčka (reprezentativní příklad 17,1 %). Klasická půjčka 10 000–1 000 000 Kč má 7,1 % (homecredit.cz/klasicka-pujcka, 13. 12. 2026)."
  },
  {
   "id": 562,
@@ -292,7 +332,7 @@
    149
   ],
   "partner": true,
-  "overeno": "2026-10-18",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.provident.cz/"
  },
  {
@@ -391,7 +431,7 @@
   ],
   "partner": true,
   "konsolidace": true,
-  "overeno": "2026-09-14",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.acema.cz/"
  },
  {
@@ -421,7 +461,11 @@
   ],
   "partner": false,
   "overeno": "2026-09-14",
-  "zdroj": "https://www.creditea.cz/"
+  "zdroj": "https://www.creditea.cz/",
+  "aktivni": false,
+  "poznamka": "13. 12. 2026: Creditea už nové půjčky neposkytuje (creditea.cz odkazuje na Provident)",
+  "odebrano_z": [],
+  "odebrat_pocty": false
  },
  {
   "id": 518,
@@ -451,7 +495,7 @@
    150
   ],
   "partner": true,
-  "overeno": "2026-09-28",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.razdvapujcka.cz/",
   "rpsn_max": 36.28
  },
@@ -483,7 +527,7 @@
    78
   ],
   "partner": true,
-  "overeno": "2026-10-18",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.movinero.cz/"
  },
  {
@@ -514,7 +558,7 @@
   ],
   "partner": false,
   "rpsn_max": 143.18,
-  "overeno": "2026-09-14",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.proficredit.cz/"
  },
  {
@@ -528,7 +572,7 @@
   "maxA": 400000,
   "minT": 6,
   "maxT": 72,
-  "rpsn": null,
+  "rpsn": 29.1,
   "typ": "splatkova",
   "calc": true,
   "tag": "P2P, i bez registru",
@@ -544,8 +588,8 @@
   ],
   "partner": true,
   "konsolidace": true,
-  "overeno": null,
-  "zdroj": ""
+  "overeno": "2026-12-13",
+  "zdroj": "https://www.bankerat.cz/"
  },
  {
   "id": 482,
@@ -585,7 +629,7 @@
    148
   ],
   "partner": true,
-  "overeno": "2026-09-14",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.zaplo.cz/"
  },
  {
@@ -623,7 +667,7 @@
   ],
   "partner": true,
   "rpsn_max": 416607.0,
-  "overeno": "2026-10-18",
+  "overeno": "2026-12-13",
   "zdroj": "https://coolcredit.cz/"
  },
  {
@@ -665,7 +709,7 @@
    148
   ],
   "partner": true,
-  "overeno": "2026-09-14",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.ferratum.cz/"
  },
  {
@@ -692,7 +736,7 @@
    78
   ],
   "partner": true,
-  "overeno": "2026-09-14",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.pujckaplus.cz/"
  },
  {
@@ -728,7 +772,7 @@
    119
   ],
   "partner": true,
-  "overeno": "2026-10-18",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.soscredit.cz/"
  },
  {
@@ -795,7 +839,7 @@
    148
   ],
   "partner": true,
-  "overeno": "2026-10-18",
+  "overeno": "2026-12-13",
   "zdroj": "https://viasms.cz/"
  },
  {
@@ -837,7 +881,7 @@
   "url": "https://uverko.cz/avafin-cz",
   "rating": 1.8,
   "minA": 1000,
-  "maxA": 40000,
+  "maxA": 50000,
   "minT": 0,
   "maxT": 12,
   "rpsn": 44.0,
@@ -861,8 +905,18 @@
    78
   ],
   "partner": false,
-  "overeno": "2026-09-14",
-  "zdroj": "https://www.avafin.cz/"
+  "overeno": "2026-12-13",
+  "zdroj": "https://www.avafin.cz/",
+  "amount_fix": [
+   [
+    "40 000",
+    "50 000"
+   ]
+  ],
+  "amount_range": [
+   1000,
+   50000
+  ]
  },
  {
   "id": 522,
@@ -922,7 +976,7 @@
    148
   ],
   "partner": true,
-  "overeno": "2026-09-14",
+  "overeno": "2026-12-13",
   "zdroj": "https://www.creditgo.cz/"
  },
  {
