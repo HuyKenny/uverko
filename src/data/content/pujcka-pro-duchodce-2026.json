@@ -9,6 +9,10 @@
   {
    "before": "</ul><p class=\"uverko-sub\">",
    "html": "<li><a href=\"/vypocet-duchodu/\">Výpočet důchodu 2027: kalkulačka starobního důchodu</a></li>"
+  },
+  {
+   "before": "</ul><p class=\"uverko-sub\">",
+   "html": "<li><a href=\"/valorizace-duchodu-2027/\">Valorizace důchodů 2027: o kolik se zvýší váš důchod</a></li>"
   }
  ]
 }
