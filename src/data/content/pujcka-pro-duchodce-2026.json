@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "schopnost uzavřít pojištění schopnosti splácet",
+   "html": "schopnost uzavřít <a href=\"/pojisteni-schopnosti-splacet-uver/\">pojištění schopnosti splácet</a>"
+  }
+ ]
+}

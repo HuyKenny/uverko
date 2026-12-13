@@ -1,0 +1,12 @@
+{
+ "replace": [
+  {
+   "find": "Od spotřebitelského úvěru ji zase odlišuje",
+   "html": "Od <a href=\"/co-je-spotrebitelsky-uver-a-jak-funguje/\">spotřebitelského úvěru</a> ji zase odlišuje"
+  },
+  {
+   "find": "rekonstrukce bez doložení faktur",
+   "html": "<a href=\"/hypoteka-na-rekonstrukci/\">rekonstrukce</a> bez doložení faktur"
+  }
+ ]
+}

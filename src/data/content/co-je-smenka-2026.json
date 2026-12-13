@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "jestli jde o spotřebitelský úvěr",
+   "html": "jestli jde o <a href=\"/co-je-spotrebitelsky-uver-a-jak-funguje/\">spotřebitelský úvěr</a>"
+  }
+ ]
+}

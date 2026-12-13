@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "<span>Kalkulačka spočítá, kolik vás přirážka stojí vzhledem k příjmům a počtu plateb.</span>",
+   "html": "<span>EET kalkulačka spočítá, kolik vás přirážka EET OFF stojí vzhledem k příjmům a počtu plateb.</span>"
+  }
+ ]
+}

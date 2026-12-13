@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"refixace-krok-za-krokem\">Refixace krok za krokem</h2><ol><li><strong>Nabídka banky:</strong> nejpozději 3 měsíce před koncem fixace vám banka musí poslat novou sazbu (§ 102 zákona č. 257/2016 Sb.).</li><li><strong>Porovnání:</strong> nabídku srovnejte s ostatními bankami. Rozhoduje sazba, délka nové fixace a poplatky za převod.</li><li><strong>Vyjednání:</strong> s konkurenční nabídkou v ruce se vyplatí požádat stávající banku o lepší sazbu. Banky si klienty s dobrou historií splácení často chtějí udržet.</li><li><strong>Rozhodnutí:</strong> buď přijmete novou sazbu (refixace), nebo hypotéku ke konci fixace převedete jinam (<a href=\"/jak-probiha-refinancovani-hypoteky/\">refinancování hypotéky</a>).</li></ol><h2 id=\"refixace-nebo-refinancovani\">Refixace, nebo refinancování?</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th></th><th>Refixace</th><th>Refinancování</th></tr></thead><tbody><tr><td>Kde</td><td>u stávající banky</td><td>u jiné banky</td></tr><tr><td>Papírování</td><td>minimální, často jen souhlas s nabídkou</td><td>nová smlouva, odhad nemovitosti, změna zástavy v katastru</td></tr><tr><td>Náklady</td><td>obvykle žádné</td><td>odhad a poplatky za vklad do katastru, část banky hradí</td></tr><tr><td>Kdy se vyplatí</td><td>nabídka je srovnatelná s trhem</td><td>jiná banka nabízí výrazně nižší sazbu</td></tr></tbody></table></div><p>Ke dni konce fixace můžete hypotéku splatit nebo převést bez poplatku za předčasné splacení. Jak dlouhou novou fixaci zvolit, rozebírá heslo <a href=\"/slovnik/fixacni-obdobi-hypoteky/\">fixace hypotéky</a>.</p><h2 id=\"co-kdyz-na-nabidku-nereagujete\">Co když na nabídku nereagujete</h2><p>Pokud nabídku neodmítnete ani nepřevedete hypotéku jinam, pokračuje úvěr podle nabídky banky. Ta nemusí být nejvýhodnější, proto si konec fixace zapište do kalendáře s předstihem alespoň 3 až 6 měsíců.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kolik stojí refixace?",
+   "a": "U stávající banky obvykle nic. Náklady vznikají až při refinancování do jiné banky (odhad nemovitosti, vklad do katastru)."
+  },
+  {
+   "q": "Mohu při refixaci splatit část hypotéky?",
+   "a": "Ano. Ke dni konce fixace můžete hypotéku splatit zčásti i celou bez poplatku za předčasné splacení."
+  }
+ ]
+}

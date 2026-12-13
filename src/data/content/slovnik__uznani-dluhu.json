@@ -1,0 +1,33 @@
+{
+ "modified": "2026-12-13",
+ "replace": [
+  {
+   "find": "Může být písemné, ale i jiným způsobem, třeba částečnou splátkou s vyjádřením.",
+   "html": "Podle § 2053 občanského zákoníku jde o prohlášení učiněné v písemné formě. Pak platí, že dluh v uznaném rozsahu v době uznání trval. Za uznání se považuje i placení úroků (§ 2054)."
+  },
+  {
+   "find": "<p>Může ovlivnit běh promlčecí doby. Konkrétní dopad posuďte s právníkem podle okolností.</p>",
+   "html": "<p>Ano, prakticky běží nová lhůta: písemně uznaný dluh se promlčí za 10 let ode dne uznání (§ 639 občanského zákoníku). Konkrétní dopad posuďte s právníkem podle okolností.</p>"
+  },
+  {
+   "find": "\"text\": \"Může ovlivnit běh promlčecí doby. Konkrétní dopad posuďte s právníkem podle okolností.\"",
+   "html": "\"text\": \"Ano, prakticky běží nová lhůta: písemně uznaný dluh se promlčí za 10 let ode dne uznání (§ 639 občanského zákoníku). Konkrétní dopad posuďte s právníkem podle okolností.\""
+  }
+ ],
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"uznani-dluhu-a-promlceni\">Uznání dluhu a promlčení</h2><p>Běžná promlčecí lhůta je podle občanského zákoníku 3 roky (§ 629). Když dlužník dluh písemně uzná, promlčí se dluh za <strong>10 let ode dne uznání</strong> (§ 639). Podpisem uznání tak věřiteli výrazně prodloužíte dobu, kdy může dluh vymáhat soudně. Jak promlčení funguje a jak se námitka vznáší, rozebírá článek <a href=\"/co-je-promlceni-dluhu-2026/\">promlčení dluhu</a>.</p><h2 id=\"uznani-dluhu-placenim\">Uznání dluhu placením</h2><p>Za uznání dluhu se podle § 2054 považuje i placení úroků, a to v rozsahu částky, z níž se úroky platí. Částečná splátka jistiny je uznáním zbytku jen tehdy, když z okolností plyne, že dlužník uznává i zbytek. Tato pravidla neplatí, pokud je pohledávka už promlčená.</p><h2 id=\"uznani-dluhu-vzor\">Co má uznání dluhu obsahovat</h2><ul><li>kdo komu dluží (jména, data narození nebo IČO, adresy),</li><li>důvod dluhu, například „ze smlouvy o zápůjčce ze dne…“,</li><li>přesnou výši dluhu, případně i příslušenství (úroky),</li><li>datum a vlastnoruční podpis dlužníka.</li></ul><p>Příklad formulace: „Uznávám, že dlužím věřiteli Janu Novákovi částku 50 000 Kč z titulu smlouvy o zápůjčce ze dne 1. 3. 2026.“ Než takový text podepíšete, ověřte si výši dluhu a jestli už není promlčený.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jak dlouho platí uznaný dluh?",
+   "a": "Písemně uznaný dluh se promlčí za 10 let ode dne uznání (§ 639 občanského zákoníku). Běžná promlčecí lhůta jsou 3 roky."
+  },
+  {
+   "q": "Je zaplacení splátky uznáním dluhu?",
+   "a": "Placení úroků je uznáním dluhu v rozsahu částky, z níž se úroky platí. Částečná splátka jistiny je uznáním zbytku jen tehdy, když to plyne z okolností (§ 2054 občanského zákoníku)."
+  }
+ ]
+}

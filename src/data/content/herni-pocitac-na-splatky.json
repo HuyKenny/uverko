@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "Poskytovatel spotřebitelského úvěru musí ze zákona",
+   "html": "Poskytovatel <a href=\"/co-je-spotrebitelsky-uver-a-jak-funguje/\">spotřebitelského úvěru</a> musí ze zákona"
+  }
+ ]
+}

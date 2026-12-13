@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "Zvažte délku fixace",
+   "html": "Zvažte <a href=\"/slovnik/fixacni-obdobi-hypoteky/\">délku fixace</a>"
+  }
+ ]
+}

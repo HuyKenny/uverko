@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"pujcka-na-rekonstrukci-domu\">Půjčka na rekonstrukci domu</h2><p>Na menší opravy (koupelna, okna, kotel) většinou stačí <a href=\"/uvery/pujcka-na-bydleni/\">půjčka na bydlení</a> nebo neúčelová spotřebitelská půjčka. Nevyžaduje zástavu ani odhad nemovitosti a peníze máte rychle. Platíte za to vyšší sazbou a kratší splatností. U větších částek, typicky celkové rekonstrukce domu, už bývá levnější úvěr zajištěný nemovitostí.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th></th><th>Půjčka bez zástavy</th><th>Hypotéka na rekonstrukci</th></tr></thead><tbody><tr><td>Zajištění</td><td>bez zástavy</td><td>zástavní právo k nemovitosti</td></tr><tr><td>Typická částka</td><td>desítky až nízké stovky tisíc Kč</td><td>stovky tisíc až miliony Kč</td></tr><tr><td>Splatnost</td><td>obvykle do 8–10 let</td><td>až desítky let</td></tr><tr><td>Vyřízení</td><td>dny</td><td>týdny (odhad, rozpočet, katastr)</td></tr><tr><td>Dokládání použití</td><td>ne</td><td>ano, rozpočtem a fakturami</td></tr></tbody></table></div><h2 id=\"neucelova-hypoteka\">Neúčelová hypotéka</h2><p>Neúčelová (také <a href=\"/americka-hypoteka/\">americká</a>) hypotéka je úvěr zajištěný nemovitostí, u kterého bance nedokládáte, na co peníze použijete. Hodí se, když rekonstrukci děláte svépomocí a nemáte faktury, nebo když chcete část peněz použít jinak. Sazba bývá vyšší než u účelové hypotéky a banka obvykle půjčí menší podíl z hodnoty nemovitosti.</p><h2 id=\"jak-cerpat-na-rekonstrukci\">Jak se na rekonstrukci čerpá</h2><p>U účelové hypotéky banka uvolňuje peníze postupně podle rozpočtu a faktur. Počítejte s tím, že první část rekonstrukce možná zaplatíte z vlastního. Banka také ocení nemovitost, a to často podle hodnoty <em>po</em> rekonstrukci, což může zvýšit částku, kterou půjčí. Před podpisem porovnejte celkové náklady přes RPSN. Na úsporná opatření (zateplení, okna, tepelné čerpadlo) se dá kombinovat úvěr s dotací z programu Nová zelená úsporám. Aktuální podmínky ověřte přímo na webu programu.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Je lepší na rekonstrukci půjčka, nebo hypotéka?",
+   "a": "Na menší částky a rychlé opravy půjčka bez zástavy, na velké rekonstrukce obvykle hypotéka, protože má nižší sazbu a delší splatnost. Porovnejte celkové náklady přes RPSN."
+  },
+  {
+   "q": "Co je neúčelová hypotéka?",
+   "a": "Úvěr zajištěný nemovitostí, u kterého nedokládáte, na co peníze použijete. Bývá dražší než účelová hypotéka."
+  }
+ ]
+}

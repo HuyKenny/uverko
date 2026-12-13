@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "ne jen na konci fixace",
+   "html": "ne jen <a href=\"/slovnik/fixacni-obdobi-hypoteky/\">na konci fixace</a>"
+  }
+ ]
+}

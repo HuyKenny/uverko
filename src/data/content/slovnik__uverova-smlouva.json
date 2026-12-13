@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"uverova-smlouva-podle-zakona\">Úvěrová smlouva podle zákona</h2><p>Občanský zákoník (§ 2395) definuje smlouvu o úvěru tak, že se úvěrující zavazuje poskytnout úvěrovanému na jeho požádání peněžní prostředky do určité částky a úvěrovaný se zavazuje je vrátit a zaplatit úroky. Když úvěr bere spotřebitel, platí navíc zákon o spotřebitelském úvěru č. 257/2016 Sb. a ten dává klientovi práva, která smlouva nemůže vyloučit.</p><h2 id=\"pred-podpisem-uverove-smlouvy\">Před podpisem: formulář standardních informací</h2><p>Poskytovatel vám musí s dostatečným předstihem před uzavřením smlouvy předat předsmluvní informace (§ 95 a § 100 zákona). U běžné půjčky na formuláři pro standardní informace o spotřebitelském úvěru, u úvěru na bydlení na formuláři ESIS. Najdete v nich RPSN, celkovou částku k zaplacení, výši a počet splátek a všechny poplatky. Stejné údaje musí sedět i ve smlouvě.</p><h2 id=\"prava-z-uverove-smlouvy\">Práva, která máte i po podpisu</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Právo</th><th>Co znamená</th><th>Zákon</th></tr></thead><tbody><tr><td><a href=\"/odstoupeni-od-smlouvy-o-pujcce/\">Odstoupení</a></td><td>do 14 dnů od uzavření bez udání důvodu; do 30 dnů od odeslání odstoupení vrátíte jistinu a úrok za dobu čerpání</td><td>§ 118</td></tr><tr><td><a href=\"/predcasne-splaceni-pujcky/\">Předčasné splacení</a></td><td>kdykoli; náhrada věřiteli u běžného úvěru nejvýš 1 % splacené částky, 0,5 %, pokud do konce zbývá méně než rok</td><td>§ 117</td></tr><tr><td>Posouzení úvěruschopnosti</td><td>věřitel musí ověřit, že úvěr zvládnete splácet; když to poruší, je smlouva neplatná a vracíte jen jistinu v době přiměřené vašim možnostem</td><td>§ 86 a 87</td></tr></tbody></table></div><p>Smlouvu si před podpisem přečtěte celou, včetně obchodních podmínek a sazebníku. Pokud se údaje liší od předsmluvních informací, nepodepisujte a požadujte vysvětlení.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jaký je rozdíl mezi úvěrovou smlouvou a smlouvou o zápůjčce?",
+   "a": "U smlouvy o úvěru se věřitel zavazuje peníze poskytnout až na požádání, do sjednané částky (§ 2395 občanského zákoníku). U zápůjčky jsou peníze předány rovnou. Pro spotřebitele platí u obou zákon o spotřebitelském úvěru."
+  },
+  {
+   "q": "Co když poskytovatel neověřil, zda půjčku zvládnu splácet?",
+   "a": "Podle § 87 zákona o spotřebitelském úvěru je pak smlouva neplatná a vracíte jen jistinu, a to v době přiměřené vašim možnostem."
+  }
+ ]
+}

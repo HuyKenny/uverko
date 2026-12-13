@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"uverove-pojisteni-typy\">Úvěrové pojištění: co všechno se tak jmenuje</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Riziko</th><th>Co pojišťovna platí</th><th>Na co se ptát</th></tr></thead><tbody><tr><td>Smrt</td><td>doplatí zbývající dluh</td><td>zda pojistná částka klesá s dluhem</td></tr><tr><td>Invalidita</td><td>splátky nebo zbytek dluhu</td><td>od kterého stupně invalidity</td></tr><tr><td>Pracovní neschopnost</td><td>splátky po dobu nemoci</td><td>čekací doba a od kolikátého dne platí</td></tr><tr><td>Ztráta zaměstnání</td><td>splátky několik měsíců</td><td>výluky (výpověď dohodou, zkušební doba, OSVČ)</td></tr></tbody></table></div><p>Pojištění schopnosti splácet <a href=\"/hypoteky/\">hypotéku</a> funguje stejně jako u spotřebitelské půjčky, jen jde o vyšší částky a delší dobu. U hypotéky banka často chce i životní pojištění s vinkulací.</p><h2 id=\"pojisteni-a-rpsn\">Pojištění a RPSN</h2><p>Když je pojištění podmínkou úvěru, jeho cena se započítává do RPSN, takže úvěry s pojištěním a bez něj jde porovnat. Dobrovolné pojištění v RPSN být nemusí. Vždy si ho tedy spočítejte zvlášť: měsíční pojistné × počet splátek. Pokud úvěr splatíte z pojistného plnění, věřitel si podle § 117 zákona o spotřebitelském úvěru nesmí účtovat náhradu za předčasné splacení.</p><h2 id=\"kdy-se-uverove-pojisteni-vyplati\">Kdy se vyplatí</h2><ul><li>jste jediný živitel rodiny a nemáte rezervu na 3–6 měsíců splátek,</li><li>splácíte vysokou částku na dlouhou dobu,</li><li>nemáte jiné životní nebo invalidní pojištění, které by splátky pokrylo.</li></ul><p>Naopak se nevyplatí, když máte rezervu, už jste pojištění jinde, nebo když se na vás výluky vztahují (například OSVČ u pojištění ztráty zaměstnání).</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Započítává se pojištění do RPSN?",
+   "a": "Ano, pokud je pojištění podmínkou poskytnutí úvěru. Dobrovolné pojištění v RPSN být nemusí, spočítejte si ho zvlášť."
+  },
+  {
+   "q": "Kryje úvěrové pojištění OSVČ při ztrátě příjmu?",
+   "a": "Pojištění ztráty zaměstnání se na OSVČ obvykle nevztahuje. Pracovní neschopnost a invalidita kryté být mohou, záleží na podmínkách pojišťovny."
+  }
+ ]
+}

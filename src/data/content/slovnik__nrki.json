@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"kdo-nrki-provozuje\">Kdo NRKI provozuje</h2><p>Provozovatelem Nebankovního registru klientských informací je zájmové sdružení právnických osob CNCB – Czech Non-Banking Credit Bureau. Zapojují se do něj nebankovní poskytovatelé úvěrů a leasingové společnosti. Bankovní obdobou je registr <a href=\"/slovnik/brki/\">BRKI</a>.</p><h2 id=\"jak-dlouho-zaznam-v-nrki-zustava\">Jak dlouho záznam v NRKI zůstává</h2><p>Údaje se uchovávají po dobu smluvního vztahu a další <strong>4 roky po jeho ukončení</strong>. Žádosti o úvěr, které skončily zamítnutím nebo jste je stáhli, zůstávají v registru 6 měsíců (podle CNCB). Pravdivý záznam o prodlení tedy na požádání nezmizí, vyřadí se až po uplynutí lhůty. Opravit nebo vymazat jde jen chybný údaj.</p><h2 id=\"vypis-z-nrki\">Výpis z NRKI</h2><p>Výpis vyřizuje klientské centrum na webu kolikmam.cz (CRIF). Ověříte se přes BankID a výpis dostanete hned v PDF. Cena je <strong>200 Kč</strong> za výpis. Za stejnou cenu lze objednat i komplexní výpis, který obsahuje BRKI i NRKI najednou. Další registry a postup krok za krokem shrnuje článek <a href=\"/vypis-z-registru-dluzniku/\">výpis z registru dlužníků</a>.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kolik stojí výpis z NRKI?",
+   "a": "Na kolikmam.cz 200 Kč za výpis, s ověřením přes BankID a PDF ihned. Komplexní výpis z BRKI i NRKI stojí také 200 Kč."
+  },
+  {
+   "q": "Jak dlouho jsem v NRKI?",
+   "a": "Po dobu trvání smlouvy a 4 roky po jejím ukončení. Zamítnuté nebo stažené žádosti 6 měsíců."
+  }
+ ]
+}

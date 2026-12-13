@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"debetni-karta-co-to-je\">Debetní karta: co to je</h2><p>Debetní karta je platební karta vydaná k běžnému účtu. Každá platba nebo výběr se odečte přímo z peněz na účtu, takže utratíte jen to, co tam máte. Pokud máte k účtu sjednaný kontokorent, můžete jít do mínusu, ale to už je úvěr s vlastním úrokem. Debetní karty k účtům porovnává přehled <a href=\"/promo/debetni-karty/\">debetních karet</a>.</p><h2 id=\"kreditni-karta-co-to-je\">Kreditní karta: co to je</h2><p>Kreditní karta je úvěr s limitem. Platíte penězi banky a ta vám jednou měsíčně pošle výpis. Když celou dlužnou částku zaplatíte do konce bezúročného období, žádný úrok neplatíte. Když zaplatíte jen minimální splátku, úročí se zbytek, a sazby kreditních karet patří k nejvyšším na trhu. Výběr hotovosti z kreditní karty se obvykle úročí hned a bývá zpoplatněný. Kreditní karty srovnává přehled <a href=\"/promo/kreditni-karty/\">kreditních karet</a>.</p><h2 id=\"debetni-vs-kreditni-karta-srovnani\">Srovnání v tabulce</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th></th><th>Debetní karta</th><th>Kreditní karta</th></tr></thead><tbody><tr><td>Čí peníze utrácíte</td><td>své, z účtu</td><td>banky, do úvěrového limitu</td></tr><tr><td>Úrok</td><td>ne (kromě kontokorentu)</td><td>ano, když nesplatíte v bezúročném období</td></tr><tr><td>Potřebuje schválení úvěru</td><td>ne</td><td>ano, banka posuzuje příjem a registry</td></tr><tr><td>Výběr z bankomatu</td><td>běžná součást účtu</td><td>drahý, úročí se hned</td></tr><tr><td>Vliv na registry</td><td>žádný</td><td>limit i splácení se zapisují do registru</td></tr><tr><td>Hodí se pro</td><td>běžné platby a hlídání rozpočtu</td><td>disciplinované plátce, cashback, rezervu</td></tr></tbody></table></div><p>Kreditní karta je spotřebitelský úvěr, takže se na ni vztahuje zákon o spotřebitelském úvěru včetně posouzení úvěruschopnosti. Banka při žádosti nahlíží do registrů a i nevyčerpaný limit může snížit částku, kterou vám později půjčí jinde.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Je debetní karta to samé co platební karta?",
+   "a": "Debetní karta je druh platební karty, který bere peníze přímo z vašeho účtu. Platební karta je obecný pojem, patří sem i kreditní karta."
+  },
+  {
+   "q": "Ovlivní kreditní karta žádost o hypotéku?",
+   "a": "Může. Banka vidí v registru limit karty i když ho nečerpáte a počítá s ním jako s možným dluhem. Nepoužívanou kartu je lepší před žádostí zrušit."
+  }
+ ]
+}

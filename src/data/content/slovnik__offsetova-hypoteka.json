@@ -1,0 +1,15 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"offsetova-hypoteka-priklad\">Příklad: kolik offset ušetří</h2><p>Hypotéka 3 000 000 Kč s úrokem 5 % a úspory 300 000 Kč na propojeném účtu. Úrok se počítá jen z 2 700 000 Kč, takže ročně zaplatíte na úrocích zhruba o <strong>15 000 Kč</strong> méně (300 000 × 5 %). Kdyby stejné úspory ležely na spořicím účtu s úrokem 3 %, vynesly by po 15% dani asi 7 650 Kč. Offset se tedy vyplatí, když je sazba hypotéky vyšší než čistý výnos úspor. Čísla jsou ilustrativní.</p><h2 id=\"offset-vs-mimoradna-splatka\">Offset, mimořádná splátka, nebo spoření?</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th></th><th>Offset</th><th>Mimořádná splátka</th><th>Spořicí účet</th></tr></thead><tbody><tr><td>Úspora na úrocích</td><td>ano, dokud jsou peníze na účtu</td><td>ano, trvale</td><td>ne</td></tr><tr><td>Peníze k dispozici</td><td>kdykoli</td><td>ne, jsou splacené</td><td>kdykoli</td></tr><tr><td>Poplatek</td><td>podle banky</td><td>během fixace může být</td><td>ne</td></tr><tr><td>Dostupnost v ČR</td><td>výjimečně</td><td>u každé hypotéky</td><td>běžně</td></tr></tbody></table></div><p>Protože offsetové hypotéky jsou v Česku vzácné, nejčastější náhradou je <a href=\"/slovnik/mimoradna-splatka-hypoteky/\">mimořádná splátka hypotéky</a> na konci fixace nebo k výročí smlouvy, kdy lze bez poplatku splatit až 25 % jistiny ročně.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Vyplatí se offsetová hypotéka?",
+   "a": "Když máte vysoké úspory, které chcete mít k dispozici, a sazba hypotéky je vyšší než čistý výnos spořicího účtu. Jinak bývá jednodušší mimořádná splátka."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": ">Samotné nezávazné odeslání žádosti vám nic nekazí. K prověření v registrech (BRKI, NRKI, SOLUS)",
+   "html": ">Samotné nezávazné odeslání žádosti vám nic nekazí. K prověření v registrech (<a href=\"/slovnik/brki/\">BRKI</a>, <a href=\"/slovnik/nrki/\">NRKI</a>, SOLUS)"
+  }
+ ]
+}

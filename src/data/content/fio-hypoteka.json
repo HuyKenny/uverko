@@ -1,0 +1,12 @@
+{
+ "replace": [
+  {
+   "find": " sjednané pojištění schopnosti splácet",
+   "html": " sjednané <a href=\"/pojisteni-schopnosti-splacet-uver/\">pojištění schopnosti splácet</a>"
+  },
+  {
+   "find": "i po refixaci",
+   "html": "i po <a href=\"/slovnik/refixace-hypoteky/\">refixaci</a>"
+  }
+ ]
+}

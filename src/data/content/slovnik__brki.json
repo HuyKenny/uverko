@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"kdo-brki-provozuje\">Kdo BRKI provozuje</h2><p>BRKI provozuje společnost CBCB – Czech Banking Credit Bureau. Výpisy pro klienty vyřizuje CRIF na webu kolikmam.cz. Nebankovní obdobou je <a href=\"/slovnik/nrki/\">NRKI</a>.</p><h2 id=\"jak-dlouho-data-v-brki-zustavaji\">Jak dlouho data v BRKI zůstávají</h2><p>Údaje o úvěru se uchovávají po dobu trvání smlouvy a 4 roky po jejím ukončení. I splacený dluh, se kterým jste byli v prodlení, je tedy v registru vidět ještě několik let. Pozitivní historie (řádně splacené úvěry) vám naopak u další žádosti pomáhá.</p><h2 id=\"vypis-z-brki\">Jak získat výpis z BRKI</h2><p>Výpis objednáte na kolikmam.cz: registrace, ověření přes BankID, platba kartou a PDF ke stažení ihned. Výpis z jednoho registru i komplexní výpis (BRKI, NRKI a další evidence) stojí <strong>200 Kč</strong>. Pokud v něm najdete chybu, požádejte o opravu banku, která údaj do registru zapsala. Další registry (SOLUS, exekuce, insolvence) shrnuje přehled <a href=\"/co-je-solus-registry-dluzniku-2026/\">registrů dlužníků</a>.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jak dlouho jsou data v BRKI?",
+   "a": "Po dobu trvání smlouvy a 4 roky po jejím ukončení."
+  },
+  {
+   "q": "Kolik stojí výpis z BRKI?",
+   "a": "Na kolikmam.cz 200 Kč. Za stejnou cenu je i komplexní výpis z BRKI a NRKI."
+  }
+ ]
+}

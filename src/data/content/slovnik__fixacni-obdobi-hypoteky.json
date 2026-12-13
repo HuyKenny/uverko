@@ -1,0 +1,23 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"fixace-hypoteky-jak-dlouhou-zvolit\">Fixace hypotéky: jak dlouhou zvolit</h2><p>Fixace hypotéky je doba, po kterou se nemění úroková sazba, a tedy ani splátka. Délku si vybíráte při sjednání a banky obvykle nabízejí fixaci na 1, 3, 5, 7 nebo 10 let. Neexistuje „nejlepší“ délka. Rozhoduje, jak dlouho potřebujete jistou splátku a jestli během fixace plánujete hypotéku splatit, prodat nemovitost nebo přejít k jiné bance.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Délka fixace</th><th>Hodí se, když</th><th>Na co myslet</th></tr></thead><tbody><tr><td>1–2 roky</td><td>čekáte pokles sazeb nebo brzy prodáte či splatíte</td><td>splátka se může brzy zvednout</td></tr><tr><td>3 roky</td><td>chcete jistotu a zároveň brzkou možnost změny</td><td>za 3 roky řešíte novou sazbu znovu</td></tr><tr><td>5 let</td><td>chcete stabilní rozpočet na delší dobu</td><td>nejčastější kompromis mezi jistotou a pružností</td></tr><tr><td>7–10 let</td><td>potřebujete pevnou splátku co nejdéle</td><td>mimořádné splacení během fixace může stát poplatek</td></tr></tbody></table></div><h2 id=\"co-se-deje-na-konci-fixace\">Co se děje na konci fixace</h2><p>Zákon o spotřebitelském úvěru (č. 257/2016 Sb., § 102) ukládá bance poslat vám nabídku nové sazby nejpozději <strong>3 měsíce před koncem fixace</strong>. Konec fixace je zároveň chvíle, kdy můžete hypotéku splatit nebo převést do jiné banky bez poplatku za předčasné splacení. Postup krok za krokem popisuje heslo <a href=\"/slovnik/refixace-hypoteky/\">refixace hypotéky</a>.</p><h2 id=\"predcasne-splaceni-behem-fixace\">Předčasné splacení během fixace</h2><p>Během fixace si banka může za mimořádnou splátku nebo doplacení účtovat jen účelně vynaložené náklady. Zákon je u úvěru na bydlení omezuje na nejvýš 0,25 % splacené částky za každý započatý rok zbývající fixace, celkem nejvýš 1 %. Bez poplatku můžete jednou ročně splatit až 25 % jistiny (k výročí smlouvy) a doplatit úvěr při prodeji nemovitosti po 24 měsících od uzavření smlouvy nebo při úmrtí, dlouhodobé nemoci či invaliditě. Splátku pro různé sazby si porovnáte v <a href=\"/hypotecni-kalkulacka/\">hypoteční kalkulačce</a>.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jaká je nejčastější délka fixace hypotéky?",
+   "a": "Banky běžně nabízejí fixaci na 1, 3, 5, 7 a 10 let. Pětiletá fixace bývá kompromisem mezi jistotou splátky a možností změny."
+  },
+  {
+   "q": "Kdy mi banka musí poslat nabídku po konci fixace?",
+   "a": "Podle § 102 zákona o spotřebitelském úvěru nejpozději 3 měsíce před koncem fixace."
+  },
+  {
+   "q": "Kolik stojí mimořádná splátka během fixace?",
+   "a": "U úvěru na bydlení jen účelně vynaložené náklady banky, nejvýš 0,25 % splacené částky za každý započatý rok zbývající fixace a celkem nejvýš 1 %. Jednou ročně lze k výročí smlouvy splatit až 25 % jistiny bez poplatku."
+  }
+ ]
+}

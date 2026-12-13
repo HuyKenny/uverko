@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"jak-reverzni-hypoteka-funguje\">Jak reverzní hypotéka funguje</h2><ol><li>Majitel nemovitosti (obvykle senior) uzavře úvěr zajištěný zástavním právem k vlastnímu bytu nebo domu.</li><li>Peníze dostane jednorázově nebo jako pravidelnou měsíční částku.</li><li>Neplatí splátky, dluh i s úroky postupně roste.</li><li>Dluh se vyrovná z prodeje nemovitosti po smrti majitele nebo při jeho přestěhování, případně ho vyplatí dědicové.</li></ol><p>Říká se jí také <strong>zpětná</strong> nebo <strong>obrácená hypotéka</strong>. Rozdíl proti běžné <a href=\"/slovnik/hypotecni-uver/\">hypotéce</a> je v tom, že peníze plynou k majiteli a splácí se až na konci.</p><h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2><ul><li><strong>Licence:</strong> úvěr zajištěný nemovitostí smí spotřebiteli poskytnout jen banka nebo nebankovní poskytovatel s licencí ČNB. Ověřte si ho v seznamu ČNB.</li><li><strong>Rostoucí dluh:</strong> úroky se připisují k dluhu, takže po letech může dluh tvořit velkou část hodnoty nemovitosti.</li><li><strong>Dědicové:</strong> s rodinou to proberte předem, dědictví bude menší, nebo ho dědicové budou muset vyplatit.</li><li><strong>Nabídky „renty za byt“:</strong> převod vlastnictví výměnou za doživotní rentu není reverzní hypotéka. Vlastnictví ztrácíte hned, smlouvu si nechte zkontrolovat advokátem.</li></ul><h2 id=\"alternativy-k-reverzni-hypotece\">Alternativy</h2><p>Prodej a přestěhování do menšího bytu, pronájem části nemovitosti, menší <a href=\"/pujcka-pro-duchodce-2026/\">půjčka pro důchodce</a> bez zástavy nebo sociální dávky (příspěvek na bydlení, příspěvek na péči). Před podpisem jakékoli smlouvy zajištěné domovem je vhodná nezávislá právní a finanční konzultace.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Jaký je rozdíl mezi reverzní hypotékou a rentou za byt?",
+   "a": "U reverzní hypotéky zůstáváte vlastníkem a nemovitost je jen zastavená. U renty za byt převádíte vlastnictví hned a dostáváte za něj pravidelnou částku."
+  },
+  {
+   "q": "Kdo smí reverzní hypotéku poskytnout?",
+   "a": "Úvěr zajištěný nemovitostí smí spotřebiteli poskytnout jen banka nebo nebankovní poskytovatel s licencí ČNB."
+  }
+ ]
+}
