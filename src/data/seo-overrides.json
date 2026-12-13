@@ -69,12 +69,287 @@
 		"description": "Kde si půjčit 10 000 Kč: poskytovatelé podle ověřeného RPSN, splátky, kolik vrátíte celkem, půjčka bez doložení příjmů i nebankovní nabídky."
 	},
 	"/co-je-akontace-2026/": {
-		"title": "Akontace: co to je a co znamená u leasingu a auta | Úvěrko"
+		"title": "Akontace: co to je a co znamená u leasingu a auta | Úvěrko",
+		"description": "Akontace je první navýšená splátka u leasingu nebo úvěru na auto. Kolik bývá (10–20 %), jak ovlivní splátku a celkovou cenu a kdy se vyplatí."
 	},
 	"/pojistovna/klik-cz/": {
 		"title": "Klik.cz recenze 2026: zkušenosti i cestovní pojištění | Úvěrko"
 	},
 	"/eet/pokladna-a-terminal/": {
 		"title": "EET pokladny pro EET 2.0: MOJE eet zdarma, nebo systém?"
+	},
+	"/uver-pro-zacinajici-podnikatele-2026/": {
+		"title": "Úvěr pro začínající podnikatele 2026: kdo půjčí nové firmě | Úvěrko",
+		"description": "Úvěr pro začínající podnikatele a OSVČ bez historie: proč banky váhají, kdy půjčí a jaké jsou alternativy (programy NRB, leasing, osobní půjčka)."
+	},
+	"/co-je-spotrebitelsky-uver-a-jak-funguje/": {
+		"description": "Spotřebitelský úvěr: co to je, jaká práva vám dává zákon 257/2016 Sb. (odstoupení do 14 dnů, předčasné splacení) a srovnání úvěrů podle ověřeného RPSN."
+	},
+	"/co-je-roi-a-jak-se-pocita-navratnost-investice/": {
+		"description": "ROI (návratnost investice) jednoduše: vzorec, výpočet na příkladu a jak ROI číst u investice, podnikání i marketingu. Včetně častých chyb."
+	},
+	"/jak-si-vypocitat-cistou-hodinovou-mzdu/": {
+		"description": "Výpočet čisté hodinové mzdy krok za krokem: z hrubé mzdy odečtete pojištění a daň a vydělíte odpracovanými hodinami. Postup s příkladem."
+	},
+	"/pojistovna/erv-evropska-pojistovna/": {
+		"description": "ERV Evropská pojišťovna se specializuje na cestovní pojištění. Recenze 2026: varianty pojištění, limity, asistence a pro koho se ERV hodí."
+	},
+	"/kdo-plati-zdravotni-pojisteni-kdyz-jste-na-nemocenske/": {
+		"description": "Na nemocenské zdravotní pojištění neplatíte sami: za zaměstnance i OSVČ ho za dobu pracovní neschopnosti hradí stát. Kdy a za jakých podmínek."
+	},
+	"/pojisteni-schopnosti-splacet-uver/": {
+		"description": "Pojištění schopnosti splácet úvěr kryje splátky při nemoci, ztrátě práce nebo invaliditě. Co kryje, jaké má výluky a kdy se ho vyplatí sjednat."
+	},
+	"/penzijni-sporeni/": {
+		"description": "Penzijní spoření 2026: státní příspěvek až 340 Kč měsíčně a daňový odpočet až 48 000 Kč ročně. Rozdíl DPS a DIP a jak vybrat fond."
+	},
+	"/ucty-a-karty/kreditni-karta-style-s-cashbackem/": {
+		"description": "Kreditní karta Style s cashbackem: jak funguje vracení peněz z plateb, bezúročné období a poplatky. Pro koho se karta s cashbackem vyplatí."
+	},
+	"/slovnik/reverzni-hypoteka/": {
+		"description": "Reverzní hypotéka umožní seniorům získat peníze proti zástavě vlastní nemovitosti a dál v ní bydlet. Jak funguje, rizika a alternativy."
+	},
+	"/jak-spravne-napsat-zadost-o-obecni-byt-a-zvysit-sve-sance-na-uspech/": {
+		"description": "Jak napsat žádost o obecní byt: co do ní patří, jaké přílohy doložit a jak zvýšit šanci na přidělení bytu od obce. Praktický návod.",
+		"title": "Žádost o obecní byt: jak ji napsat a co přiložit | Úvěrko"
+	},
+	"/slovnik/zastavce/": {
+		"description": "Zástavce je ten, kdo dal svůj majetek do zástavy za dluh. Nemusí to být dlužník. Jaká má práva, rizika a co se stane, když dlužník nesplácí."
+	},
+	"/co-je-insolvence-2026/": {
+		"description": "Insolvence a oddlužení 2026: jak probíhá insolvenční řízení, jak dlouho trvá oddlužení po reformě z října 2024 a co se stane s majetkem."
+	},
+	"/o-nas/": {
+		"description": "Úvěrko je nezávislý srovnávač půjček, úvěrů a finančních produktů. Jak řadíme nabídky podle ověřeného RPSN, odkud bereme data a jak vyděláváme."
+	},
+	"/co-je-solus-registry-dluzniku-2026/": {
+		"description": "SOLUS a registry dlužníků: kdo do nich zapisuje, jak dlouho záznam zůstává, jak získat vlastní výpis a co záznam znamená pro žádost o půjčku."
+	},
+	"/pujcky/creditportal-pujcka/": {
+		"description": "CreditPortal recenze 2026: krátkodobá půjčka 500 až 30 000 Kč na 5–30 dní. Podmínky, kontakt, přihlášení a na co si dát před žádostí pozor."
+	},
+	"/kalkulacka-materske-dovolene/": {
+		"description": "Kalkulačka mateřské dovolené 2026: spočítejte si výši peněžité pomoci v mateřství, nárok a délku mateřské podle vašeho příjmu."
+	},
+	"/finance/": {
+		"description": "Finanční rozcestník Úvěrka: půjčky, hypotéky, účty, pojištění, dávky a kalkulačky na jednom místě, rozdělené podle toho, co právě řešíte."
+	},
+	"/ucty-a-karty/raiffeisenbank-cz-bezny-ucet/": {
+		"description": "Běžný účet Raiffeisenbank: varianty účtu, poplatky, podmínky vedení zdarma a karta k účtu. Pro koho se účet u Raiffeisenbank hodí."
+	},
+	"/co-delat-kdyz-zamestnavatel-neplati-zdravotni-pojisteni/": {
+		"description": "Zaměstnavatel neodvádí zdravotní pojištění? Jak to zjistit, co dělat, na koho se obrátit a jaké to má důsledky pro vás jako zaměstnance."
+	},
+	"/pujcka-pro-nezamestnane-2026/": {
+		"title": "Půjčka pro nezaměstnané 2026: co reálně funguje | Úvěrko",
+		"description": "Půjčka pro nezaměstnané: proč banky bez příjmu nepůjčí, jakou podporu v nezaměstnanosti můžete čerpat a jaké alternativy zvážit dřív."
+	},
+	"/pujcka-pro-duchodce-2026/": {
+		"title": "Půjčka pro důchodce 2026: kdo půjčí a na co pozor | Úvěrko",
+		"description": "Půjčka pro důchodce: kdy ji dostanete od banky i nebankovní firmy, jak se posuzuje výše důchodu a na co si dát pozor u nabídek pro seniory."
+	},
+	"/co-znamena-nezaopatrene-dite/": {
+		"description": "Kdo je nezaopatřené dítě: věková hranice, studium, nemoc. Proč na tom záleží u daňového zvýhodnění, přídavku na dítě a sociálních dávek."
+	},
+	"/co-je-smenka-2026/": {
+		"description": "Směnka je u spotřebitelských půjček zakázaná (§ 112 zákona o spotřebitelském úvěru). Proč byla riziková a co dělat, když ji po vás někdo chce."
+	},
+	"/jak-vypocitat-urok-z-pujcky-jednoduchy-pruvodce/": {
+		"description": "Jak vypočítat úrok z půjčky: jednoduchý a anuitní výpočet na příkladech, rozdíl mezi úrokem a RPSN a kolik zaplatíte navíc celkem."
+	},
+	"/jak-dlouho-trva-schvaleni-pujcky-co-ocekavat-u-ruznych-typu-uveru/": {
+		"description": "Jak dlouho trvá schválení půjčky: u nebankovní půjčky minuty, u banky hodiny až dny, u hypotéky týdny. Co schválení zrychlí a co zdrží.",
+		"title": "Jak dlouho trvá schválení půjčky a úvěru | Úvěrko"
+	},
+	"/co-je-exekuce-2026/": {
+		"description": "Exekuce 2026: kdo ji provádí, jak začíná, co může exekutor zabavit (mzda, účet, majetek), co vám musí zůstat a jak exekuci zastavit."
+	},
+	"/ucty-a-karty/podnikatelsky-ucet/": {
+		"description": "Podnikatelský účet pro OSVČ a firmy: poplatky, platby zdarma, karta a bonusy. Na co se dívat při výběru účtu pro podnikání."
+	},
+	"/dluh-nemusi-byt-spatny-kdy-je-lepsi-pujcit-si-nez-dlouhe-roky-setrit/": {
+		"description": "Kdy dává smysl půjčit si místo dlouhého šetření: bydlení, auto do práce, vzdělání. A kdy je půjčka naopak cesta do dluhů.",
+		"title": "Kdy je lepší půjčit si, než roky šetřit | Úvěrko"
+	},
+	"/pujcka-bez-dolozeni-prijmu-2026/": {
+		"title": "Půjčka bez doložení příjmu 2026: kdy je reálná a riziková | Úvěrko",
+		"description": "Půjčka bez doložení příjmu: jak poskytovatel ověří příjem jinak, kdy je nabídka reálná, kdy riziková a co si pohlídat před podpisem."
+	},
+	"/jak-zjistit-bonus-povinne-ruceni/": {
+		"description": "Jak zjistit bonus u povinného ručení: kde ho najdete, jak se počítá za bezeškodní průběh a jak ho přenést k jiné pojišťovně."
+	},
+	"/jak-sehnat-penize-bez-pujcky-prakticke-tipy-a-strategie/": {
+		"description": "Jak sehnat peníze bez půjčky: prodej věcí, přivýdělek, dávky, splátkový kalendář nebo pomoc rodiny. Praktické tipy a na co si dát pozor."
+	},
+	"/kompletni-pruvodce-povinnou-vybavou-motoroveho-vozidla-v-cr-pro-rok-2025/": {
+		"title": "Povinná výbava auta v ČR: kompletní seznam | Úvěrko",
+		"description": "Povinná výbava motorového vozidla v ČR: lékárnička, výstražný trojúhelník, reflexní vesta a další. Kompletní seznam a pokuty za chybějící výbavu."
+	},
+	"/co-se-stane-kdyz-neplatite-zdravotni-pojisteni/": {
+		"description": "Co hrozí, když neplatíte zdravotní pojištění: dlužné pojistné, penále, exekuce. Jak dluh u pojišťovny zjistit a jak ho řešit."
+	},
+	"/co-je-vinkulace/": {
+		"description": "Vinkulace pojistného plnění: banka u hypotéky chce, aby pojistka nemovitosti vyplatila peníze jí. Jak vinkulace funguje a jak ji zrušit."
+	},
+	"/kalkulacka-odchodu-do-duchodu/": {
+		"description": "Kalkulačka odchodu do důchodu 2026: zjistěte svůj důchodový věk podle data narození a počtu vychovaných dětí a kdy můžete jít do předčasného."
+	},
+	"/co-je-brutto-a-netto/": {
+		"description": "Brutto a netto: rozdíl u mzdy (hrubá a čistá), u ceny (s DPH a bez DPH) i u hmotnosti zboží. Vysvětlení s příklady."
+	},
+	"/jak-podat-vypoved-povinneho-ruceni-u-cpp-ceske-podnikatelske-pojistovny/": {
+		"description": "Výpověď povinného ručení u ČPP: kdy můžete vypovědět, jaké lhůty platí, jak výpověď podat a co přiložit. Postup krok za krokem.",
+		"title": "Výpověď povinného ručení ČPP: postup a lhůty | Úvěrko"
+	},
+	"/co-se-stane-kdyz-neplatite-socialni-pojisteni/": {
+		"description": "Co hrozí, když neplatíte sociální pojištění: penále, vymáhání ČSSZ a dopad na důchod. Jak dluh zjistit a jak ho splatit ve splátkách."
+	},
+	"/kolik-stoji-povinne-ruceni/": {
+		"description": "Kolik stojí povinné ručení: na čem závisí cena (motor, věk, bonus, bydliště), orientační ceny a jak na povinném ručení ušetřit."
+	},
+	"/zasady-ochrany-osobnich-udaju/": {
+		"description": "Zásady ochrany osobních údajů webu Úvěrko.cz: kdo je správcem, jaké údaje zpracováváme, proč, jak dlouho a jaká máte práva."
+	},
+	"/co-se-stane-kdyz-nezaplatim-povinne-ruceni/": {
+		"description": "Nezaplacené povinné ručení: pokuta, příspěvek do fondu ČKP a v nejhorším případě plná náhrada škody. Co dělat, když jste platbu zmeškali."
+	},
+	"/kalkulacka-vdovskeho-duchodu/": {
+		"description": "Kalkulačka vdovského důchodu 2026: kdo má nárok, jak se vdovský a vdovecký důchod počítá a na jak dlouho ho dostanete."
+	},
+	"/svycarska-dalnicni-znamka-2025-kompletni-pruvodce/": {
+		"description": "Švýcarská dálniční známka: cena, kde ji koupit (i elektronicky), platnost a pokuta za jízdu bez známky. Kompletní průvodce pro řidiče."
+	},
+	"/ucty-a-karty/mkonto/": {
+		"description": "mKonto od mBank: běžný účet bez poplatků za vedení, podmínky, karta, výběry z bankomatů a pro koho se mKonto hodí."
+	},
+	"/pojistovna/epojisteni/": {
+		"description": "ePojištění recenze 2026: jak funguje srovnávač pojištění, jaké pojistky porovná (povinné ručení, havarijní, majetek) a jak sjednat online."
+	},
+	"/pojistovna/pojisteni-cz/": {
+		"description": "Pojištění.cz recenze 2026: portál pro srovnání a sjednání pojištění online. Jaká pojištění porovná, jak funguje sjednání a na co si dát pozor."
+	},
+	"/rakouska-dalnicni-znamka-2026-kompletni-pruvodce-pro-ridice/": {
+		"description": "Rakouská dálniční známka 2026: ceny, digitální známka, platnost, kde ji koupit a pokuty. Vše, co potřebujete před cestou do Rakouska."
+	},
+	"/vseobecne-obchodni-podminky/": {
+		"description": "Všeobecné obchodní podmínky webu Úvěrko.cz: práva a povinnosti provozovatele a uživatelů, odpovědnost za informace a odkazy na partnery."
+	},
+	"/kalkulacka-slozeneho-uroceni/": {
+		"description": "Kalkulačka složeného úročení: spočítejte, kolik vám vydělají úspory nebo investice při pravidelném vkladu a úročení úroků. S vysvětlením."
+	},
+	"/jak-zrusit-povinne-ruceni-pri-prodeji-auta/": {
+		"description": "Prodej auta povinné ručení sám neukončí. Jak ho zrušit, jaké doklady pojišťovně poslat, kdy vám vrátí přeplatek a co s bonusem."
+	},
+	"/proc-si-lide-berou-pujcky-duvody-potreby-a-rizika/": {
+		"description": "Proč si lidé berou půjčky: bydlení, auto, nečekané výdaje i splácení jiných dluhů. Kdy má půjčka smysl a jaká rizika s sebou nese."
+	},
+	"/pojistovna/generali-ceska-pojistovna/": {
+		"description": "Generali Česká pojišťovna recenze 2026: pojištění auta, majetku i cestovní pojištění, hodnocení, výhody a nevýhody a jak sjednat online."
+	},
+	"/co-znamena-predschvalena-pujcka/": {
+		"description": "Předschválená půjčka není jistá půjčka. Co znamená předschválení od banky, kdy vás stejně mohou odmítnout a na co si dát pozor."
+	},
+	"/pojisteni-auta-online-jak-na-to-na-co-si-dat-pozor-a-jak-usetrit/": {
+		"description": "Pojištění auta online: jak porovnat a sjednat povinné ručení i havarijní pojištění přes internet, na co si dát pozor a jak ušetřit.",
+		"title": "Pojištění auta online: jak sjednat a ušetřit | Úvěrko"
+	},
+	"/pojistovna/top-pojisteni/": {
+		"description": "Top-Pojištění.cz recenze 2026: jak funguje srovnávač pojištění, co porovná, jak sjednat pojistku online a jestli se vyplatí."
+	},
+	"/kolik-stoji-ridicsky-prukaz-na-motorku-kompletni-prehled-nakladu-v-roce-2025/": {
+		"title": "Kolik stojí řidičák na motorku: přehled nákladů | Úvěrko",
+		"description": "Kolik stojí řidičský průkaz na motorku podle skupiny (AM, A1, A2, A): cena autoškoly, poplatky, lékař a vybavení. Kompletní přehled nákladů."
+	},
+	"/jak-funguje-studentska-pujcka-detailni-pruvodce-pro-studenty/": {
+		"description": "Jak funguje studentská půjčka: kdo ji nabízí, podmínky, splácení po studiu a alternativy jako stipendia nebo brigáda. Průvodce pro studenty.",
+		"title": "Studentská půjčka: jak funguje a kdo ji nabízí | Úvěrko"
+	},
+	"/spocitejte-si-rodicovsky-prispevek/": {
+		"description": "Kalkulačka rodičovského příspěvku 2026: jak čerpat 350 000 Kč, jak rychle ho vyčerpat podle vašeho příjmu a kolik dostanete měsíčně."
+	},
+	"/kdo-plati-zdravotni-pojisteni-kdyz-jste-na-rodicovske-dovolene/": {
+		"description": "Na rodičovské dovolené za vás zdravotní pojištění platí stát. Kdy to platí, co když při rodičovské podnikáte nebo pracujete a co ohlásit.",
+		"title": "Zdravotní pojištění na rodičovské: kdo ho platí | Úvěrko"
+	},
+	"/co-je-uver-kompletni-pruvodce-fungovanim-typy-a-riziky/": {
+		"description": "Úvěr vysvětlený srozumitelně: jak funguje, jaké jsou typy (spotřebitelský, hypoteční, podnikatelský), čím se liší od půjčky a jaká má rizika."
+	},
+	"/co-je-anuita-a-jak-funguje/": {
+		"description": "Anuita je stejná měsíční splátka složená z úroku a jistiny. Jak se anuitní splátka počítá, vzorec, příklad a proč na začátku splácíte hlavně úrok."
+	},
+	"/co-je-saldo-a-jak-se-pouziva/": {
+		"description": "Saldo je rozdíl mezi příjmy a výdaji, nebo mezi pohledávkami a závazky. Co znamená saldo na účtu, v účetnictví a v obchodní bilanci."
+	},
+	"/nejlepsi-pojisteni-auta-do-zahranici-jak-vybrat-a-na-co-si-dat-pozor/": {
+		"description": "Pojištění auta do zahraničí: co kryje povinné ručení a zelená karta, kdy se hodí havarijní pojištění a asistence a jak vybrat nejlepší.",
+		"title": "Pojištění auta do zahraničí: jak vybrat | Úvěrko"
+	},
+	"/pojistovna/csob-pojistovna/": {
+		"description": "ČSOB Pojišťovna recenze 2026: pojištění auta, majetku, životní i cestovní pojištění. Hodnocení, výhody, nevýhody a jak sjednat online."
+	},
+	"/jak-zdanit-uroky-z-pujcky-prehledny-navod/": {
+		"description": "Jak zdanit úroky z půjčky: kdy úroky danit jako věřitel, kdy je odečíst jako dlužník a jak je uvést v daňovém přiznání."
+	},
+	"/kalkulacka-porodneh-kdo-ma-narok-a-jak-o-davku-zadat/": {
+		"title": "Porodné 2026: kdo má nárok a jak o dávku žádat | Úvěrko",
+		"description": "Porodné je jednorázová dávka pro rodiny s nižšími příjmy. Kdo má nárok, kolik činí na první a druhé dítě a jak o porodné požádat."
+	},
+	"/kategorie-vozidel-kompletni-prehled-a-jejich-vyznam/": {
+		"description": "Kategorie vozidel L, M, N, O a další: co znamenají, kam patří osobní auto, dodávka nebo motorka a proč na kategorii záleží u řidičáku a pojištění."
+	},
+	"/pojistovna/axa-pojisteni/": {
+		"description": "AXA pojištění recenze 2026: cestovní pojištění AXA, varianty krytí, limity, asistence a sjednání online. Pro koho se AXA hodí."
+	},
+	"/telefonni-predvolby-do-zahranici-jak-funguji-a-na-co-si-dat-pozor/": {
+		"description": "Telefonní předvolby do zahraničí: jak volat do ciziny, předvolby nejčastějších zemí, co znamená 00 a + a jak nepřeplatit za hovory.",
+		"title": "Telefonní předvolby do zahraničí: jak volat | Úvěrko"
+	},
+	"/pojistovna/petexpert/": {
+		"description": "PetExpert recenze 2026: pojištění psů a koček, co kryje (veterinář, operace, odpovědnost), výluky a cena. Pro koho se pojištění mazlíčka vyplatí."
+	},
+	"/jak-zjistit-jestli-dostanete-pujcku/": {
+		"description": "Jak zjistit, jestli dostanete půjčku: co poskytovatel posuzuje (příjem, výdaje, registry), jak si to ověřit předem a jak zvýšit šanci na schválení."
+	},
+	"/kolik-stoji-zdravotni-pojisteni-v-cr-prehled-podle-platcu/": {
+		"description": "Kolik stojí zdravotní pojištění v ČR pro zaměstnance, OSVČ a osoby bez zdanitelných příjmů: sazba 13,5 %, minimální záloha a kdo platí za koho."
+	},
+	"/musim-platit-povinne-ruceni-kdyz-s-autem-nejezdim/": {
+		"description": "Povinné ručení musíte platit, dokud je auto v registru vozidel, i když s ním nejezdíte. Jak se povinnosti zbavit vyřazením auta z provozu."
+	},
+	"/kalkulacka-otcovske-dovolene/": {
+		"description": "Kalkulačka otcovské: spočítejte si dávku otcovské poporodní péče. Kdo má nárok, jak dlouho otcovská trvá a kolik dostanete."
+	},
+	"/konsolidace-nebankovnich-pujcek-2026/": {
+		"title": "Konsolidace nebankovních půjček 2026: kdy pomůže | Úvěrko"
+	},
+	"/nebankovni-pujcka-2026/": {
+		"title": "Nebankovní půjčka 2026: jak funguje a na co pozor | Úvěrko"
+	},
+	"/podnikatelsky-uver-bez-registru-2026/": {
+		"title": "Podnikatelský úvěr bez registru 2026: rizika | Úvěrko"
+	},
+	"/pujcka-na-auto-bez-registru-2026/": {
+		"title": "Půjčka na auto bez registru 2026: rizika a alternativy | Úvěrko"
+	},
+	"/pujcka-na-vyplaceni-dluhu-bez-zastavy-2026/": {
+		"title": "Půjčka na vyplacení dluhů bez zástavy 2026 | Úvěrko"
+	},
+	"/pujcka-pro-dluzniky-2026/": {
+		"title": "Půjčka pro dlužníky 2026: kdy má smysl a na co pozor | Úvěrko"
+	},
+	"/pujcka-v-exekuci-2026/": {
+		"title": "Půjčka v exekuci 2026: rizika a jaké máte možnosti | Úvěrko"
+	},
+	"/pujcka-v-insolvenci-2026/": {
+		"title": "Půjčka v insolvenci 2026: kdy je reálná a rizika | Úvěrko"
+	},
+	"/pujcky/fair-credit-pujcka/": {
+		"title": "Fair Credit už nepůjčuje: co teď a kam jinam (2026) | Úvěrko"
+	},
+	"/pujcky/simfina-fajnpujcka/": {
+		"title": "Simfina Fajnpůjčka recenze 2026: RPSN pod lupou | Úvěrko"
+	},
+	"/refinancovani-nebankovni-pujcky-2026/": {
+		"title": "Refinancování nebankovní půjčky 2026: kdy se vyplatí | Úvěrko"
 	}
 }
