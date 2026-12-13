@@ -31,7 +31,23 @@ const DIR = join(process.cwd(), 'src/data/wp');
 const CONTENT = join(process.cwd(), 'src/data/content');
 const read = (name: string) => JSON.parse(readFileSync(join(DIR, name), 'utf-8'));
 
-export const wpHeader: string = read('_header.json').html;
+// Year labels (src/data/year-labels.json, 2027 update): exact post titles/H1s whose year is only a label. Replaced
+// everywhere they occur — the post's own H1, related-article lists, the menu, and the \u-escaped JSON-LD copies — after
+// the content ops, so content "find" strings keep matching the snapshot.
+const LABELS: [string, string][] = existsSync(join(process.cwd(), 'src/data/year-labels.json'))
+	? JSON.parse(readFileSync(join(process.cwd(), 'src/data/year-labels.json'), 'utf-8'))
+	: [];
+const jsonEsc = (s: string) => s.replace(/[\u0080-\uffff]/g, (c) => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0')).replace(/\//g, '\\/');
+export const relabel = (s: string) => {
+	for (const [a, b] of LABELS) {
+		s = s.split(a).join(b);
+		const ea = jsonEsc(a);
+		if (ea !== a) s = s.split(ea).join(jsonEsc(b));
+	}
+	return s;
+};
+
+export const wpHeader: string = relabel(read('_header.json').html);
 
 const once = (hay: string, needle: string, where: string) => {
 	const i = hay.indexOf(needle);
@@ -83,5 +99,6 @@ export function wpShell(path: string): WpShell {
 		shell.main = applyContent(shell.main, c, name);
 		if (c.modified) shell.modified = c.modified;
 	}
+	shell.main = relabel(shell.main);
 	return shell;
 }
