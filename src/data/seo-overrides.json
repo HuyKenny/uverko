@@ -76,7 +76,8 @@
 		"title": "Klik.cz recenze 2026: zkušenosti i cestovní pojištění | Úvěrko"
 	},
 	"/eet/pokladna-a-terminal/": {
-		"title": "EET pokladny pro EET 2.0: MOJE eet zdarma, nebo systém?"
+		"title": "EET pokladna 2026: MOJE eet zdarma, nebo systém?",
+		"description": "EET pokladna pro EET 2.0: komu stačí bezplatná MOJE eet (2 provozovny, 4 zaměstnanci), kdy pokladní systém, pokladna pro restauraci a platby kartou."
 	},
 	"/uver-pro-zacinajici-podnikatele-2026/": {
 		"title": "Úvěr pro začínající podnikatele 2026: kdo půjčí nové firmě | Úvěrko",
@@ -86,10 +87,12 @@
 		"description": "Spotřebitelský úvěr: co to je, jaká práva vám dává zákon 257/2016 Sb. (odstoupení do 14 dnů, předčasné splacení) a srovnání úvěrů podle ověřeného RPSN."
 	},
 	"/co-je-roi-a-jak-se-pocita-navratnost-investice/": {
-		"description": "ROI (návratnost investice) jednoduše: vzorec, výpočet na příkladu a jak ROI číst u investice, podnikání i marketingu. Včetně častých chyb."
+		"description": "ROI (návratnost investice): vzorec, roční ROI, příklady pro akcie, byt k pronájmu i kampaň a rozdíl mezi ROI, ROE, ROA a ROAS.",
+		"title": "ROI: výpočet návratnosti investice a příklady | Úvěrko"
 	},
 	"/jak-si-vypocitat-cistou-hodinovou-mzdu/": {
-		"description": "Výpočet čisté hodinové mzdy krok za krokem: z hrubé mzdy odečtete pojištění a daň a vydělíte odpracovanými hodinami. Postup s příkladem."
+		"description": "Jak vypočítat čistou hodinovou mzdu v roce 2026: odvody 7,1 % a 4,5 %, daň 15 % po slevě a tabulka čisté mzdy za hodinu pro 30–60 tisíc hrubého.",
+		"title": "Čistá hodinová mzda 2026: výpočet a tabulka | Úvěrko"
 	},
 	"/pojistovna/erv-evropska-pojistovna/": {
 		"description": "ERV Evropská pojišťovna se specializuje na cestovní pojištění. Recenze 2026: varianty pojištění, limity, asistence a pro koho se ERV hodí."
@@ -351,5 +354,12 @@
 	},
 	"/refinancovani-nebankovni-pujcky-2026/": {
 		"title": "Refinancování nebankovní půjčky 2026: kdy se vyplatí | Úvěrko"
+	},
+	"/co-je-promlceni-dluhu-2026/": {
+		"title": "Promlčení dluhu a exekuce: lhůty a námitka | Úvěrko",
+		"description": "Promlčení dluhu: obecně 3 roky, uznaný dluh a rozsudek 10 let. Kdy lhůta neběží (exekuce, soud), jak vznést námitku a proč nepodepisovat uznání."
+	},
+	"/hypoteka-na-druzstevni-byt/": {
+		"description": "Hypotéka a půjčka na družstevní byt: byt vlastní družstvo, proto jsou tři cesty financování. Srovnání splátek, postup a na co se zeptat družstva."
 	}
 }

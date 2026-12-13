@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<div class=\"uverko-section\"><h2 id=\"caste-dotazy\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"komu-staci-moje-eet\">Komu stačí MOJE eet</h2><p>Bezplatná aplikace Finanční správy MOJE eet je dostupná od 1. 12. 2026 a běží v prohlížeči na mobilu, tabletu nebo počítači bez instalace. Podle Finanční správy je určená nejmenším podnikatelům, kteří mají <strong>nejvýše dvě evidenční jednotky a nejvýše čtyři zaměstnance</strong>; s aplikací tak mohou pracovat až čtyři zaměstnanci nebo jiné osoby. Umí vystavit doklad v PDF nebo QR kód s platebními údaji pro bezhotovostní platbu, stornovat tržbu a exportovat a archivovat účtenky. Sklad ani přehledy pro účetní neřeší.</p><h2 id=\"eet-pokladna-podle-provozu\">EET pokladna podle provozu</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Provoz</th><th>Co obvykle stačí</th><th>Na co myslet</th></tr></thead><tbody><tr><td>Řemeslník, lektor, služby v terénu</td><td>MOJE eet v mobilu</td><td>internet v místě platby, jinak odeslat dodatečně do 48 hodin</td></tr><tr><td>Malý obchod nebo stánek</td><td>MOJE eet nebo jednoduchá pokladní aplikace</td><td>víc než dvě provozovny nebo čtyři zaměstnanci = jiné řešení</td></tr><tr><td>Restaurace, kavárna, bar</td><td>pokladní systém</td><td>víc obsluh, rozdělení účtu, kuchyňské objednávky, terminál</td></tr><tr><td>Obchod se skladem</td><td>pokladní systém se skladem</td><td>napojení na účetnictví a terminál</td></tr></tbody></table></div><p>Ať zvolíte cokoli, zařízení potřebuje pokladní certifikát z portálu CA EET (zdarma) a evidenční jednotku založenou v DIS+, viz <a href=\"/eet/registrace/\">registrace k EET 2.0</a>.</p></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kdo může používat MOJE eet?",
+   "a": "Podle Finanční správy nejmenší podnikatelé s nejvýše dvěma evidenčními jednotkami a nejvýše čtyřmi zaměstnanci. Aplikace je zdarma a běží v prohlížeči."
+  },
+  {
+   "q": "Jakou pokladnu pro EET potřebuje restaurace?",
+   "a": "Restaurace s více obsluhami obvykle potřebuje pokladní systém (rozdělení účtu, objednávky do kuchyně, napojení na terminál). MOJE eet je určená pro nejmenší provozy."
+  }
+ ]
+}

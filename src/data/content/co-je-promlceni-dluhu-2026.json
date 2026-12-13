@@ -1,8 +1,27 @@
 {
+ "modified": "2026-12-13",
  "replace": [
   {
-   "find": "písemné uznání dluhu nastartuje",
-   "html": "písemné <a href=\"/slovnik/uznani-dluhu/\">uznání dluhu</a> nastartuje"
+   "find": "Obecná promlčecí lhůta podle občanského zákoníku je 3 roky. U majetkových práv, mezi které patří i dluh přiznaný soudním rozhodnutím nebo jiným exekučním titulem, platí delší lhůta 10 let. Strany si mohou sjednat i vlastní promlčecí lhůtu, ale v rozmezí minimálně 1 rok a maximálně 15 let.",
+   "html": "Obecná promlčecí lhůta podle občanského zákoníku je 3 roky (§ 629). Majetkové právo se navíc promlčí nejpozději za 10 let ode dne, kdy dospělo, i kdyby se věřitel o dluhu dozvěděl později. Dluh přiznaný soudem nebo jiným orgánem veřejné moci se promlčí za 10 let ode dne, kdy se mělo podle rozhodnutí plnit (§ 640). Strany si mohou sjednat i vlastní promlčecí lhůtu v rozmezí 1 až 15 let (§ 630), ale ujednání v neprospěch slabší strany, typicky spotřebitele, se nepoužije."
+  },
+  {
+   "find": "Pokud dlužník dluh písemně uzná, nebo ho třeba jen částečně zaplatí, běží od tohoto okamžiku nová, desetiletá promlčecí lhůta.",
+   "html": "Pokud dlužník dluh uzná, promlčí se za 10 let ode dne uznání (§ 639). Za uznání se považuje písemné prohlášení dlužníka (§ 2053) a placení úroků; částečná splátka jen tehdy, když z okolností plyne, že dlužník uznává i zbytek (§ 2054)."
+  },
+  {
+   "find": "<td>Po částečném zaplacení nebo písemném uznání dluhu</td>",
+   "html": "<td>Po uznání dluhu (písemně nebo placením úroků)</td>"
+  },
+  {
+   "find": "Částečné zaplacení se považuje za uznání dluhu a nastartuje novou, desetiletou promlčecí lhůtu — i kdyby původní lhůta byla už skoro u konce.",
+   "html": "Za uznání dluhu se částečná splátka považuje jen tehdy, když z okolností plyne, že uznáváte i zbytek (§ 2054 občanského zákoníku). Placení úroků je uznáním vždy. Uznaný dluh se promlčí za 10 let ode dne uznání."
+  }
+ ],
+ "insert": [
+  {
+   "before": "<h2 class=\"wp-block-heading\" id=\"faq-caste-otazky\">",
+   "html": "<div class=\"uverko-section uverko-copy\"><h2 id=\"promlceni-exekuce\">Promlčení u exekuce a soudního rozhodnutí</h2><p>Když věřitel dluh u soudu včas uplatní a řízení řádně pokračuje, promlčecí lhůta po dobu řízení neběží (§ 648). Totéž platí, když u vykonatelného rozhodnutí podá návrh na exekuci. Samotné právo přiznané rozsudkem se promlčí za 10 let ode dne, kdy se mělo podle rozhodnutí plnit. Pokud exekuce dlouho stojí a exekutor nic nevymáhá, je na místě poradit se o zastavení exekuce. Co exekuce obnáší, vysvětluje článek <a href=\"/co-je-exekuce-2026/\">co je exekuce</a>.</p><h2 id=\"co-kdyz-promlceny-dluh-zaplatite\">Co když promlčený dluh zaplatíte</h2><p>Promlčením dluh nezaniká, jen ho nemusíte plnit (§ 609). Když ho po uplynutí lhůty přesto zaplatíte, peníze zpátky požadovat nemůžete. Proto opatrně s „dobrovolnými“ splátkami starých dluhů, o které vás inkasní agentura žádá.</p><h2 id=\"uznani-promlceneho-dluhu\">Pozor na uznání už promlčeného dluhu</h2><p>Pokud dlužník uzná dluh, který už je promlčený, nárok se obnoví (§ 653) a věřitel ho může znovu vymáhat dalších 10 let. Vymahači proto někdy posílají „splátkový kalendář“ nebo „uznání dluhu“ k podpisu. Předem se námitky promlčení vzdát nejde, takové ujednání se nepoužije (§ 610). Než cokoli podepíšete, ověřte si data splatnosti a uznání a případně se poraďte v dluhové poradně. Podrobnosti v hesle <a href=\"/slovnik/uznani-dluhu/\">uznání dluhu</a>.</p></div>"
   }
  ]
 }

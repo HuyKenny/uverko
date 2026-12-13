@@ -1,0 +1,13 @@
+{
+ "modified": "2026-12-13",
+ "insert": [
+  {
+   "before": "<h2 id=\"na-co-se-zeptat-druzstva-jeste-pred-koupi\">",
+   "html": "<h2 id=\"pujcka-na-koupi-druzstevniho-bytu\">Půjčka na koupi družstevního bytu: kolik budete splácet</h2><p>Ilustrativní srovnání pro podíl za 2 000 000 Kč. Sazby jsou orientační, skutečné vám spočítá banka podle bonity:</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Varianta</th><th>Sazba (ilustrativně)</th><th>Splatnost</th><th>Měsíčně</th><th>Úroky celkem</th></tr></thead><tbody><tr><td>Hypotéka se zástavou jiné nemovitosti</td><td>5 %</td><td>30 let</td><td>10 736 Kč</td><td>1 865 116 Kč</td></tr><tr><td>Předhypoteční úvěr (jen úroky)</td><td>5,5 %</td><td>do převodu</td><td>9 167 Kč</td><td>jistina se nesnižuje</td></tr><tr><td>Úvěr bez zajištění nemovitostí</td><td>7 %</td><td>20 let</td><td>15 506 Kč</td><td>1 721 435 Kč</td></tr></tbody></table></div><p>Úvěr bez zástavy má vyšší sazbu a kratší splatnost, takže splátka je výrazně vyšší, i když úroků zaplatíte celkem podobně. Předhypoteční úvěr vychází měsíčně nejlevněji, ale dokud se byt nepřevede, dluh neklesá. Vlastní čísla si spočítáte v <a href=\"/hypotecni-kalkulacka/\">hypoteční kalkulačce</a>; u menších částek na dovybavení nebo opravy srovnejte i <a href=\"/uvery/pujcka-na-bydleni/\">půjčku na bydlení</a>.</p><h2 id=\"financovani-druzstevniho-bytu-postup\">Financování družstevního bytu krok za krokem</h2><ol><li>Od družstva si vyžádejte stanovy, informaci o anuitě a o plánovaném převodu do osobního vlastnictví.</li><li>Podle toho vyberte cestu: zástava jiné nemovitosti, předhypoteční úvěr, nebo úvěr bez zajištění.</li><li>Nechte si od dvou až tří bank spočítat nabídku a porovnejte RPSN, ne jen úrok.</li><li>Smlouvu o převodu podílu podepište až se schváleným úvěrem; peníze banka obvykle pošle prodávajícímu po doložení převodu podílu.</li></ol>"
+  },
+  {
+   "before": "<p><em>Zdroje: produktové",
+   "html": "<h3>Kolik mi banka půjčí na družstevní byt?</h3><p>U hypotéky se zástavou jiné nemovitosti se částka řídí hodnotou zastavené nemovitosti a vaší bonitou. U úvěru bez zajištění jen bonitou a limity banky, proto bývá nižší.</p>"
+  }
+ ]
+}
