@@ -4,5 +4,11 @@
    "find": "schopnost uzavřít pojištění schopnosti splácet",
    "html": "schopnost uzavřít <a href=\"/pojisteni-schopnosti-splacet-uver/\">pojištění schopnosti splácet</a>"
   }
+ ],
+ "insert": [
+  {
+   "before": "</ul><p class=\"uverko-sub\">",
+   "html": "<li><a href=\"/vypocet-duchodu/\">Výpočet důchodu 2027: kalkulačka starobního důchodu</a></li>"
+  }
  ]
 }

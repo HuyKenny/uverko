@@ -1,0 +1,19 @@
+{
+ "modified": "2026-12-13",
+ "replace": [
+  {
+   "find": "<div class=\"v5-pas-perex\"><p>Životní minimum pro jednotlivce je 4 860 Kč, existenční minimum 3 130 Kč.",
+   "html": "<div class=\"v5-pas-perex\"><p>Životní minimum pro jednotlivce je 5 500 Kč, existenční minimum 3 130 Kč."
+  },
+  {
+   "find": "<h2 id=\"na-srazky-ze-mzdy-to-letos-jeste-nema-vliv\">Na srážky ze mzdy to letos ještě nemá vliv</h2><p>Tohle je nejčastější omyl, na který narážíme. Zvýšení životního minima se <strong>do nezabavitelné částky v roce 2026 nepromítne</strong>. Pro výpočet srážek ze mzdy se po celý kalendářní rok používají hodnoty platné <strong>k 1. lednu</strong> toho roku — a k 1. lednu 2026 bylo životní minimum jednotlivce 4 860 Kč.</p><p>Říjnové zvýšení se tedy do srážek propíše nejdřív <strong>od 1. ledna 2027</strong>. Pro rok 2026 zůstává <a href=\"/nezabavitelna-castka/\">nezabavitelná částka</a> na 14 102 Kč pro dlužníka a 3 526 Kč za každou vyživovanou osobu.</p>",
+   "html": "<h2 id=\"na-srazky-ze-mzdy-to-letos-jeste-nema-vliv\">Na srážky ze mzdy se zvýšení promítne od 1. ledna 2027</h2><p>Pro výpočet srážek ze mzdy se po celý kalendářní rok používají hodnoty platné <strong>k 1. lednu</strong> toho roku. Říjnové zvýšení životního minima se proto do nezabavitelné částky nepromítlo v roce 2026 (tehdy 14 102 Kč pro dlužníka a 3 526 Kč za každou vyživovanou osobu), ale <strong>od 1. ledna 2027</strong> ano.</p><p>Nezabavitelná částka pro rok 2027 vychází orientačně na 14 646 Kč pro dlužníka a 3 662 Kč za každou vyživovanou osobu. Je to odhad: kromě životního minima do ní vstupuje normativní nájemné, které ministerstvo na rok 2027 zatím nevyhlásilo. Spočítat si ji můžete v kalkulačce <a href=\"/nezabavitelna-castka/\">nezabavitelné částky</a>.</p>"
+  }
+ ],
+ "insert": [
+  {
+   "before": "<h2 id=\"kolik-je-zivotni-minimum\">",
+   "html": "<h2 id=\"kalkulacka-zivotniho-minima\">Kalkulačka životního minima domácnosti</h2><p>Zadejte, kdo s vámi v domácnosti žije. Kalkulačka sečte částky platné od 1. 10. 2026 a ukáže životní minimum celé domácnosti.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7g-dosp\">Počet dospělých<small>včetně nezaopatřených dětí nad 26 let a zaopatřených dětí</small></label><input id=\"k7g-dosp\" inputmode=\"numeric\" value=\"1\"></div><div class=\"hyk-row\"><label for=\"k7g-d0\">Děti do 6 let<small>nezaopatřené</small></label><input id=\"k7g-d0\" inputmode=\"numeric\" placeholder=\"0\"></div><div class=\"hyk-row\"><label for=\"k7g-d6\">Děti 6–15 let<small>nezaopatřené</small></label><input id=\"k7g-d6\" inputmode=\"numeric\" placeholder=\"0\"></div><div class=\"hyk-row\"><label for=\"k7g-d15\">Děti 15–26 let<small>nezaopatřené (studující)</small></label><input id=\"k7g-d15\" inputmode=\"numeric\" placeholder=\"0\"></div> <button id=\"k7g-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat životní minimum</button></div><div id=\"k7g-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Životní minimum domácnosti</span><strong id=\"k7g-val\"></strong><div id=\"k7g-grid\" class=\"hyk-grid\"></div><div id=\"k7g-hlas\" class=\"hyk-hlas\"></div><div id=\"k7g-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=2\"></script>"
+  }
+ ]
+}
