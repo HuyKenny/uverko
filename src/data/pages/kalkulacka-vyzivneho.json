@@ -1,0 +1,310 @@
+{
+ "path": "/kalkulacka-vyzivneho/",
+ "kind": "post",
+ "title": "Kalkulačka výživného 2027: výpočet výživného na dítě | Úvěrko",
+ "description": "Kalkulačka výživného podle doporučující tabulky Ministerstva spravedlnosti: podíl z čistého příjmu podle věku a počtu dětí, péče a kontrolní částka.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/kalkulacka-vyzivneho/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/kalkulacka-vyzivneho/#webpage",
+     "url": "https://uverko.cz/kalkulacka-vyzivneho/",
+     "name": "Kalkulačka výživného 2027: výpočet výživného na dítě | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Kalkulačka výživného 2027: výpočet výživného na dítě | Úvěrko",
+     "keywords": "Kalkulačka výživného: kolik platit na dítě podle tabulky",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Kalkulačka výživného podle doporučující tabulky Ministerstva spravedlnosti: podíl z čistého příjmu podle věku a počtu dětí, péče a kontrolní částka.",
+     "name": "Kalkulačka výživného 2027: výpočet výživného na dítě | Úvěrko",
+     "@id": "https://uverko.cz/kalkulacka-vyzivneho/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/kalkulacka-vyzivneho/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/kalkulacka-vyzivneho/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Kalkulačka výživného: kolik platit na dítě podle tabulky",
+     "item": "https://uverko.cz/kalkulacka-vyzivneho/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Kalkulačka výživného 2027: výpočet výživného na dítě | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Kalkulačka výživného podle doporučující tabulky Ministerstva spravedlnosti: podíl z čistého příjmu podle věku a počtu dětí, péče a kontrolní částka."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/kalkulacka-vyzivneho/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Kalkulačka výživného: kolik platit na dítě podle tabulky"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Kalkulačka výživného 2027: výpočet výživného na dítě | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Kalkulačka výživného podle doporučující tabulky Ministerstva spravedlnosti: podíl z čistého příjmu podle věku a počtu dětí, péče a kontrolní částka."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Kalkulačka výživného: kolik platit na dítě podle tabulky",
+  "h1": "Kalkulačka výživného: kolik platit na dítě podle tabulky",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg 1024w, /wp-content/uploads/2026/12/kalkulacka-vyzivneho-768x512.jpg 768w, /wp-content/uploads/2026/12/kalkulacka-vyzivneho-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Otec s malou dcerou na procházce v parku"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti doporučující tabulce Ministerstva spravedlnosti a manuálu k ní (revize 2025). Kontrolní částka počítá s nezabavitelnou částkou pro rok 2027.</div><p class=\"wp-block-paragraph\">Kalkulačka spočítá orientační výživné na dítě podle doporučující tabulky Ministerstva spravedlnosti, kterou používají soudy i rodiče při dohodě. Zadejte čistý příjem rodiče, který bude výživné platit, věk dětí a kolik dní v měsíci s ním děti tráví.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7y-net\">Čistý měsíční příjem povinného rodiče (Kč)<small>průměr za posledních 12 až 18 měsíců</small></label><input id=\"k7y-net\" inputmode=\"numeric\" value=\"35 000\"></div><div class=\"hyk-row\"><label for=\"k7y-d1\">1. dítě</label><select id=\"k7y-d1\"><option value=\"2\">6–10 let (1. stupeň ZŠ)</option><option value=\"1\">0–5 let (předškolní věk)</option><option value=\"3\">11–15 let (2. stupeň ZŠ)</option><option value=\"4\">16 let a víc (SŠ, studium)</option></select></div><div class=\"hyk-row\"><label for=\"k7y-d2\">2. dítě</label><select id=\"k7y-d2\"><option value=\"0\">není</option><option value=\"1\">0–5 let</option><option value=\"2\">6–10 let</option><option value=\"3\">11–15 let</option><option value=\"4\">16 let a víc</option></select></div><div class=\"hyk-row\"><label for=\"k7y-d3\">3. dítě</label><select id=\"k7y-d3\"><option value=\"0\">není</option><option value=\"1\">0–5 let</option><option value=\"2\">6–10 let</option><option value=\"3\">11–15 let</option><option value=\"4\">16 let a víc</option></select></div><div class=\"hyk-row\"><label for=\"k7y-d4\">4. dítě</label><select id=\"k7y-d4\"><option value=\"0\">není</option><option value=\"1\">0–5 let</option><option value=\"2\">6–10 let</option><option value=\"3\">11–15 let</option><option value=\"4\">16 let a víc</option></select></div><div class=\"hyk-row\"><label for=\"k7y-dny\">Dní v měsíci u povinného rodiče<small>celé dny i s nocí, kdy rodič hradí běžné potřeby; jinak nechte prázdné</small></label><input id=\"k7y-dny\" inputmode=\"numeric\" placeholder=\"0\"></div> <button id=\"k7y-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat výživné</button></div><div id=\"k7y-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Výživné celkem</span><strong id=\"k7y-val\"></strong><div id=\"k7y-grid\" class=\"hyk-grid\"></div><div id=\"k7y-hlas\" class=\"hyk-hlas\"></div><div id=\"k7y-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=2\"></script><p class=\"wp-block-paragraph\">Do počtu dětí zadejte všechny děti, ke kterým má rodič vyživovací povinnost — i ty, které s ním žijí. Tabulka je určená nejvýš pro 4 děti.</p><h2 class=\"wp-block-heading\" id=\"doporucujici-tabulka-vyzivneho\">Doporučující tabulka výživného</h2><p class=\"wp-block-paragraph\">Ministerstvo spravedlnosti vydalo novou doporučující tabulku po analýze soudní praxe. Oproti tabulce z roku 2010 má čtyři životní etapy místo pěti, nižší podíly a počítá s počtem vyživovaných dětí. Podíl se počítá z <strong>průměrného čistého měsíčního příjmu</strong> povinného rodiče.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Věk dítěte (zpravidla)</th><th>1 dítě</th><th>2 děti</th><th>3 děti</th><th>4 děti</th></tr></thead><tbody><tr><td>0–5 let (předškolní věk)</td><td>14 %</td><td>12 %</td><td>10 %</td><td>8 %</td></tr><tr><td>6–10 let (1. stupeň ZŠ)</td><td>16 %</td><td>14 %</td><td>12 %</td><td>10 %</td></tr><tr><td>11–15 let (2. stupeň ZŠ)</td><td>18 %</td><td>16 %</td><td>14 %</td><td>12 %</td></tr><tr><td>16 let a víc (SŠ a další studium)</td><td>20 %</td><td>18 %</td><td>16 %</td><td>14 %</td></tr><tr><td>Kontrolní částka (má rodiči zůstat)</td><td>pevná spodní hranice</td><td>66 % příjmu</td><td>55 % příjmu</td><td>50 % příjmu</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Životní etapu určuje hlavně stupeň vzdělávání, věk je orientační — dítě s odkladem školní docházky zůstává v první etapě. Pokud od posledního určení výživného uplynuly víc než 3 roky a dítě je pořád ve stejné etapě, doporučuje manuál zvýšit podíl o 1 procentní bod.</p><h2 class=\"wp-block-heading\" id=\"postup-vypoctu\">Postup výpočtu v 6 krocích</h2><ol class=\"wp-block-list\"><li>Určete průměrný čistý příjem povinného rodiče — u zaměstnance čistou mzdu včetně prémií a příplatků, k tomu další příjmy (pronájem, dávky nemocenského pojištění, důchody).</li><li>Zařaďte dítě do životní etapy.</li><li>Najděte podíl v tabulce podle počtu dětí a vynásobte jím čistý příjem.</li><li>Zohledněte péči: podíl péče = počet dní v měsíci, které dítě tráví s povinným rodičem (nejvýš 30,4), děleno 30,4. Výživné se vynásobí (1 − podíl péče).</li><li>Spočítejte kontrolní částku — kolik má rodiči zůstat.</li><li>Pokud by výživné kontrolní částku překročilo, sníží se v poměru podílů mezi všechny děti.</li></ol><h3 class=\"wp-block-heading\">Příklad</h3><p class=\"wp-block-paragraph\">Otec s čistým příjmem 35 000 Kč má jedno dítě ve věku 8 let, které u něj netráví celé dny. Podíl podle tabulky je 16 %, výživné tedy <strong>5 600 Kč měsíčně</strong>. Kdyby u něj dítě trávilo 6 celých dní v měsíci a hradil při tom jeho běžné potřeby, výživné by kleslo na 5 600 × (1 − 6 / 30,4) = 4 495 Kč.</p><h2 class=\"wp-block-heading\" id=\"kontrolni-castka\">Kontrolní částka</h2><p class=\"wp-block-paragraph\">Kontrolní částka chrání rodiče s nízkým příjmem nebo s více dětmi. U jednoho dítěte je to <strong>pevná spodní hranice</strong>: částka, která by rodiči zůstala po srážkách ze mzdy v oddlužení bez dalších vyživovaných osob. Ta se odvíjí od <a href=\"/nezabavitelna-castka/\">nezabavitelné částky</a> a v roce 2027 je orientační, protože ministerstvo zatím nevyhlásilo normativní nájemné na rok 2027. U 2, 3 a 4 dětí se použije vyšší z pevné hranice a 66, 55, nebo 50 % příjmu.</p><h2 class=\"wp-block-heading\" id=\"dohoda-nebo-soud\">Dohoda, soud a náhradní výživné</h2><p class=\"wp-block-paragraph\">Tabulka je jen vodítko. Rodiče se na výživném mohou dohodnout sami a dohodu nechat schválit soudem. Soud přihlíží i k majetku, potřebám dítěte a dalším okolnostem, které tabulka nezná, například k vysokým zdravotním nákladům. Pokud povinný rodič výživné neplatí, může stát za určitých podmínek vyplácet náhradní výživné přes Úřad práce. Na dlužné výživné se počítá i <a href=\"/kalkulacka-uroku-z-prodleni/\">úrok z prodlení</a>.</p><p class=\"wp-block-paragraph\"><em>Výpočet je orientační a nenahrazuje rozhodnutí soudu ani právní poradenství.</em></p><p class=\"wp-block-paragraph\"><em>Foto: Josh Willink, <a href=\"https://www.pexels.com/photo/853408/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96007,
+  "slug": "kalkulacka-vyzivneho",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Kalkulačka výživného: kolik platit na dítě podle tabulky",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg",
+   "alt": "Otec s malou dcerou na procházce v parku",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-vyzivneho-768x512.jpg"
+   }
+  }
+ }
+}

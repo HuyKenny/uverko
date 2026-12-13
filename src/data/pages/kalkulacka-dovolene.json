@@ -1,0 +1,310 @@
+{
+ "path": "/kalkulacka-dovolene/",
+ "kind": "post",
+ "title": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách | Úvěrko",
+ "description": "Kalkulačka dovolené 2027: spočítejte nárok na dovolenou v hodinách i dnech, poměrnou část při nástupu nebo odchodu během roku a krácení dovolené.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/kalkulacka-dovolene/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/kalkulacka-dovolene/#webpage",
+     "url": "https://uverko.cz/kalkulacka-dovolene/",
+     "name": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách | Úvěrko",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách | Úvěrko",
+     "keywords": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách",
+     "datePublished": "2026-12-13T09:00:00+01:00",
+     "dateModified": "2026-12-13T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Kalkulačka dovolené 2027: spočítejte nárok na dovolenou v hodinách i dnech, poměrnou část při nástupu nebo odchodu během roku a krácení dovolené.",
+     "name": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách | Úvěrko",
+     "@id": "https://uverko.cz/kalkulacka-dovolene/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/kalkulacka-dovolene/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/kalkulacka-dovolene/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách",
+     "item": "https://uverko.cz/kalkulacka-dovolene/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-13T09:00:00+01:00",
+ "modified_time": "2026-12-13T09:00:00+01:00",
+ "updated_time": "2026-12-13T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Kalkulačka dovolené 2027: spočítejte nárok na dovolenou v hodinách i dnech, poměrnou část při nástupu nebo odchodu během roku a krácení dovolené."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/kalkulacka-dovolene/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-13T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Kalkulačka dovolené 2027: spočítejte nárok na dovolenou v hodinách i dnech, poměrnou část při nástupu nebo odchodu během roku a krácení dovolené."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách",
+  "h1": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-13T09:00:00+01:00\">13. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>3 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg 1024w, /wp-content/uploads/2026/12/kalkulacka-dovolene-768x512.jpg 768w, /wp-content/uploads/2026/12/kalkulacka-dovolene-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Ruka zapisuje do nástěnného kalendáře"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 13. 12. 2026</strong> proti zákoníku práce (§ 211–223 zákona č. 262/2006 Sb.).</div><p class=\"wp-block-paragraph\">Od roku 2021 se dovolená počítá v hodinách. Kalkulačka spočítá, kolik hodin dovolené vám za rok vznikne podle týdenní pracovní doby, výměry dovolené a odpracovaných týdnů, a převede je na pracovní dny.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k7l-tyden\">Týdenní pracovní doba (hodiny)<small>plný úvazek obvykle 40 h, při kratším úvazku méně</small></label><input id=\"k7l-tyden\" inputmode=\"numeric\" value=\"40\"></div><div class=\"hyk-row\"><label for=\"k7l-vymera\">Výměra dovolené</label><select id=\"k7l-vymera\"><option value=\"4\">4 týdny — zákonné minimum</option><option value=\"5\">5 týdnů — stát, kraje, obce, nebo podle smlouvy</option><option value=\"6\">6 týdnů — podle smlouvy</option><option value=\"8\">8 týdnů — pedagogové a akademici</option></select></div><div class=\"hyk-row\"><label for=\"k7l-tydny\">Odpracované týdny v roce<small>celý rok = 52</small></label><input id=\"k7l-tydny\" inputmode=\"numeric\" value=\"52\"></div><div class=\"hyk-row\"><label for=\"k7l-neoml\">Neomluvená absence (hodiny)<small>jinak nechte prázdné</small></label><input id=\"k7l-neoml\" inputmode=\"numeric\" placeholder=\"0\"></div> <button id=\"k7l-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat dovolenou</button></div><div id=\"k7l-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Nárok na dovolenou</span><strong id=\"k7l-val\"></strong><div id=\"k7l-grid\" class=\"hyk-grid\"></div><div id=\"k7l-hlas\" class=\"hyk-hlas\"></div><div id=\"k7l-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=2\"></script><h2 class=\"wp-block-heading\" id=\"kolik-dovolene-vam-patri\">Kolik dovolené vám patří</h2><p class=\"wp-block-paragraph\">Za celý rok vám patří dovolená v délce <strong>týdenní pracovní doby vynásobené výměrou dovolené</strong>. Při plném úvazku 40 hodin a 4 týdnech je to 160 hodin, tedy 20 osmihodinových dní.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Výměra</th><th>40 h týdně</th><th>37,5 h týdně</th><th>20 h týdně</th></tr></thead><tbody><tr><td>4 týdny</td><td>160 h (20 dní)</td><td>150 h (20 dní)</td><td>80 h</td></tr><tr><td>5 týdnů</td><td>200 h (25 dní)</td><td>187,5 → 188 h</td><td>100 h</td></tr><tr><td>8 týdnů</td><td>320 h (40 dní)</td><td>300 h (40 dní)</td><td>160 h</td></tr></tbody></table></div><ul class=\"wp-block-list\"><li><strong>4 týdny</strong> je zákonné minimum u soukromých zaměstnavatelů.</li><li><strong>5 týdnů</strong> mají zaměstnanci státu, krajů, obcí a dalších zaměstnavatelů podle § 109 odst. 3 zákoníku práce. Soukromý zaměstnavatel může dát víc dobrovolně nebo podle kolektivní smlouvy.</li><li><strong>8 týdnů</strong> mají pedagogičtí pracovníci a akademičtí pracovníci vysokých škol.</li></ul><h2 class=\"wp-block-heading\" id=\"pomerna-cast-dovolene\">Poměrná část dovolené</h2><p class=\"wp-block-paragraph\">Když nastoupíte nebo odejdete během roku, vzniká vám <strong>poměrná část dovolené</strong>: za každý odpracovaný týden jedna dvaapadesátina ročního nároku. Podmínkou je odpracovat u zaměstnavatele v daném roce aspoň 4 týdny. Výsledek se zaokrouhluje na celé hodiny nahoru.</p><h3 class=\"wp-block-heading\">Příklad: nástup v červenci</h3><p class=\"wp-block-paragraph\">Zaměstnanec s úvazkem 40 hodin a výměrou 5 týdnů odpracuje do konce roku 26 týdnů. Nárok: 40 × 5 × 26 / 52 = <strong>100 hodin</strong>, tedy 12,5 dne.</p><h2 class=\"wp-block-heading\" id=\"co-se-pocita-jako-odpracovano\">Co se počítá jako odpracovaná doba</h2><p class=\"wp-block-paragraph\">Jako výkon práce se pro dovolenou počítají například čerpaná dovolená, mateřská dovolená, nebo neschopnost po pracovním úrazu. Nemoc, karanténa a rodičovská dovolená se započítávají jen do výše dvacetinásobku týdenní pracovní doby a jen tehdy, když jste mimo ně v roce odpracovali aspoň dvanáctinásobek týdenní pracovní doby.</p><h2 class=\"wp-block-heading\" id=\"kraceni-dovolene\">Krácení dovolené</h2><p class=\"wp-block-paragraph\">Zaměstnavatel smí dovolenou krátit <strong>jen za neomluveně zameškanou směnu</strong>, a to o počet zameškaných hodin. Kratší neomluvená zameškání se sčítají. Zaměstnanci, který u zaměstnavatele pracoval celý rok, musí po krácení zůstat aspoň 2 týdny dovolené.</p><h2 class=\"wp-block-heading\" id=\"nevycerpana-dovolena\">Nevyčerpaná dovolená a proplacení</h2><p class=\"wp-block-paragraph\">Dovolenou máte vyčerpat v kalendářním roce, ve kterém vznikla. Co nevyčerpáte, převede se do dalšího roku. Proplatit dovolenou smí zaměstnavatel jen při skončení pracovního poměru — tehdy vám náleží náhrada mzdy za nevyčerpané hodiny. Kolik to dělá čistého, spočítáte v <a href=\"/vypocet-ciste-mzdy-mzdova-kalkulacka/\">mzdové kalkulačce</a>.</p><p class=\"wp-block-paragraph\"><em>Kalkulačka počítá se stejnou týdenní pracovní dobou po celý rok a nepočítá dodatkovou dovolenou za práci ve ztížených podmínkách.</em></p><p class=\"wp-block-paragraph\"><em>Foto: RDNE Stock project, <a href=\"https://www.pexels.com/photo/7580934/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96005,
+  "slug": "kalkulacka-dovolene",
+  "date": "2026-12-13T09:00:00",
+  "modified": "2026-12-13T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg",
+   "alt": "Ruka zapisuje do nástěnného kalendáře",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/kalkulacka-dovolene-768x512.jpg"
+   }
+  }
+ }
+}

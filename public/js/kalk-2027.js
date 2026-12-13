@@ -259,6 +259,136 @@
 			p.nzNote || 'Hodnoty platné pro rok 2026.');
 	};
 
+	// ══ nové kalkulačky (13. 12. 2026) ══
+	function kc2(x) { return x.toLocaleString('cs-CZ', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' Kč'; }
+	function pct(x) { return String(Math.round(x * 1000) / 1000).replace('.', ',') + ' %'; }
+
+	// ── DPH ── § 47 zákona 235/2004 Sb.: 21 % a 12 % (beze změny i v roce 2027)
+	C.k7h = function (pre) {
+		var c = num(pre + '-castka'), smer = val(pre + '-smer'), s = +val(pre + '-sazba') || 21;
+		if (!(c > 0)) return fail(pre, 'Zadejte částku.');
+		var bez, dph, s_;
+		if (smer === 's') { s_ = c; dph = Math.round(c * s / (100 + s) * 100) / 100; bez = Math.round((c - dph) * 100) / 100; }
+		else { bez = c; dph = Math.round(c * s / 100 * 100) / 100; s_ = Math.round((c + dph) * 100) / 100; }
+		show(pre, smer === 's' ? kc2(bez) + ' bez DPH' : kc2(s_) + ' s DPH', [['Cena bez DPH', kc2(bez)], ['DPH ' + s + ' %', kc2(dph)], ['Cena s DPH', kc2(s_)]],
+			smer === 's' ? 'Daň z ceny s DPH = cena × ' + s + ' / ' + (100 + s) + ' (od roku 2019 se už nepoužívá zaokrouhlený koeficient).' : 'DPH = cena bez daně × ' + s + ' %.');
+	};
+
+	// ── starobní důchod ── § 15, § 33, § 34, § 34a zákona 155/1995 Sb.
+	var STAR = {
+		2026: { zakl: 4900, h1: 21546, h2: 195868, k1: 0.99, sazba: 0.01495 },
+		2027: { zakl: 5170, h1: 22732, h2: 206652, k1: 0.98, sazba: 0.0149 }
+	};
+	C.k7u = function (pre) {
+		var y = val(pre + '-rok') === '2026' ? 2026 : 2027, d = STAR[y];
+		var ovz = num(pre + '-ovz'), roky = num(pre + '-roky'), deti = num(pre + '-deti');
+		if (!(ovz > 0)) return fail(pre, 'Zadejte průměrný hrubý měsíční příjem.');
+		if (!(roky > 0)) return fail(pre, 'Zadejte počet let pojištění.');
+		if (!(deti >= 0)) deti = 0;
+		roky = Math.floor(roky); deti = Math.min(Math.floor(deti), 10);
+		var vz = up(Math.min(ovz, d.h1) * d.k1 + Math.max(0, Math.min(ovz, d.h2) - d.h1) * 0.26);
+		var proc = up(roky * d.sazba * vz), vych = deti * 500, pv = proc + vych, dorovnano = pv < d.zakl;
+		if (dorovnano) pv = d.zakl;
+		var t = (dorovnano ? 'Procentní výměra je pod zákonným minimem, dorovná se na ' + kc(d.zakl) + '. ' : '') +
+			'Za každý celý rok pojištění ' + pct(d.sazba * 100) + ' výpočtového základu (přiznání v roce ' + y + ').';
+		if (roky < 35) t += ' Pozor: na řádný starobní důchod je obvykle potřeba 35 let pojištění včetně náhradních dob.';
+		show(pre, kc(d.zakl + pv) + ' měsíčně', [['Základní výměra', kc(d.zakl)], ['Procentní výměra', kc(dorovnano ? d.zakl - vych : proc)], ['Výchovné', kc(vych)], ['Výpočtový základ', kc(vz)]], t + ' Výsledek je orientační — ČSSZ přepočítává výdělky každého roku koeficientem nárůstu mezd.');
+	};
+
+	// ── ošetřovné ── § 21 odst. 1 písm. a), § 40, § 41, § 41a zákona 187/2006 Sb.
+	C.k7e = function (pre) {
+		var y = rok(pre), p = P[y], hruba = num(pre + '-hruba'), dny = num(pre + '-dny'), typ = val(pre + '-typ');
+		if (!(hruba > 0)) return fail(pre, 'Zadejte průměrnou hrubou měsíční mzdu.');
+		var max = typ === 'd' ? 90 : typ === 's' ? 16 : 9;
+		if (!(dny > 0)) dny = max;
+		dny = Math.min(Math.round(dny), max);
+		var d = dvz(hruba), r = redukce(d, p.hranice, 0.9), den = up(r * 0.6);
+		show(pre, kc(den * dny), [['Za den', kc(den)], ['Počet dní', String(dny)], ['Redukovaný denní základ', kc(r)], ['Nejvýš dní', String(max)]],
+			(typ === 'd' ? 'Dlouhodobé ošetřovné: 60 % redukovaného základu nejdéle 90 dní. ' : 'Ošetřovné se platí od prvního dne, 60 % redukovaného základu. ') +
+			'Redukční hranice ' + y + ': ' + p.hranice.map(function (h) { return h.toLocaleString('cs-CZ'); }).join(' / ') + ' Kč.');
+	};
+
+	// ── odstupné ── § 67 zákoníku práce
+	C.k7t = function (pre) {
+		var v = num(pre + '-vydelek'), delka = +val(pre + '-delka') || 3, duvod = val(pre + '-duvod'), navic = num(pre + '-navic');
+		if (!(v > 0)) return fail(pre, 'Zadejte průměrný měsíční výdělek.');
+		if (!(navic > 0)) navic = 0;
+		var nas = duvod === 'e' ? 12 : duvod === 'konto' ? delka + 3 : delka;
+		nas += navic;
+		var hrube = Math.round(v * nas), strop = 3 * P[2027].prumer, zaklad = up(hrube / 100) * 100;
+		var dan = up(zaklad <= strop ? zaklad * 0.15 : strop * 0.15 + (zaklad - strop) * 0.23);
+		show(pre, kc(hrube), [['Násobek výdělku', nas + '×'], ['Záloha na daň', kc(dan)], ['Na účet přibližně', kc(hrube - dan)], ['Sociální a zdravotní', '0 Kč']],
+			'Odstupné nepodléhá sociálnímu ani zdravotnímu pojištění, daní se jako mzda. Odhad počítá s 15% zálohou a s tím, že slevu na poplatníka už máte uplatněnou ze mzdy. Zákon určuje minimum — zaměstnavatel může dát víc.');
+	};
+
+	// ── dovolená ── § 212, § 213, § 216 odst. 5, § 223 zákoníku práce
+	C.k7l = function (pre) {
+		var tyden = num(pre + '-tyden'), vym = +val(pre + '-vymera') || 4, tydny = num(pre + '-tydny'), neoml = num(pre + '-neoml');
+		if (!(tyden > 0)) tyden = 40;
+		if (!(tydny >= 0)) return fail(pre, 'Zadejte počet odpracovaných týdnů.');
+		if (!(neoml > 0)) neoml = 0;
+		tydny = Math.min(Math.floor(tydny), 52);
+		if (tydny < 4) return show(pre, '0 hodin', [], 'Na poměrnou část dovolené je potřeba odpracovat u zaměstnavatele v daném roce aspoň 4 týdny.', false);
+		var plna = tyden * vym, h = tydny >= 52 ? plna : up(plna * tydny / 52), t = '';
+		if (neoml > 0) {
+			var po = Math.max(0, h - Math.ceil(neoml));
+			if (tydny >= 52) po = Math.max(po, tyden * 2);
+			t = 'Za neomluvenou absenci zaměstnavatel může krátit dovolenou o zameškané hodiny' + (tydny >= 52 ? ', ale nejméně 2 týdny vám musí zůstat. ' : '. ');
+			h = po;
+		}
+		var den = tyden / 5;
+		show(pre, h + ' hodin', [['To je pracovních dní', (Math.round(h / den * 10) / 10).toLocaleString('cs-CZ')], ['Plný nárok za rok', plna + ' h'], ['Odpracováno týdnů', tydny + ' z 52']],
+			t + 'Dovolená se počítá v hodinách a zaokrouhluje na celé hodiny nahoru. Dny přepočítáváme při rozvržení do 5 dní v týdnu.');
+	};
+
+	// ── zákonný úrok z prodlení ── NV 351/2013 Sb.: repo sazba ČNB k 1. dni pololetí, v němž prodlení vzniklo, + 8 p. b.
+	var REPO = { '2020-1': 2, '2020-2': 0.25, '2021-1': 0.25, '2021-2': 0.5, '2022-1': 3.75, '2022-2': 7, '2023-1': 7, '2023-2': 7, '2024-1': 6.75,
+		'2024-2': 4.75, '2025-1': 4, '2025-2': 3.5, '2026-1': 3.5, '2026-2': 3.75, '2027-1': 4 };
+	function datum(id) { var v = val(id), m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v); return m ? new Date(Date.UTC(+m[1], m[2] - 1, +m[3])) : null; }
+	C.k7q = function (pre) {
+		var j = num(pre + '-jistina'), spl = datum(pre + '-splatnost'), zapl = datum(pre + '-zaplaceno');
+		if (!(j > 0)) return fail(pre, 'Zadejte dlužnou částku.');
+		if (!spl || !zapl) return fail(pre, 'Zadejte datum splatnosti i datum zaplacení.');
+		var dny = Math.round((zapl - spl) / 864e5);
+		if (dny <= 0) return fail(pre, 'Datum zaplacení musí být po dni splatnosti.');
+		var prvni = new Date(spl.getTime() + 864e5), key = prvni.getUTCFullYear() + '-' + (prvni.getUTCMonth() < 6 ? 1 : 2);
+		if (!(key in REPO)) return fail(pre, 'Kalkulačka zná sazby od 1. 1. 2020 do 30. 6. 2027.');
+		var sazba = REPO[key] + 8, urok = j * sazba / 100 * dny / 365;
+		var t = 'Sazba ' + pct(sazba) + ' ročně = repo sazba ČNB ' + pct(REPO[key]) + ' k prvnímu dni pololetí, ve kterém prodlení začalo, + 8 procentních bodů. Platí po celou dobu prodlení.';
+		if (key === '2027-1') t += ' Sazba pro 1. pololetí 2027 vychází z repo sazby platné od 6. 11. 2026; kdyby ji ČNB do konce roku změnila, upravíme ji.';
+		show(pre, kc2(Math.round(urok * 100) / 100), [['Roční sazba', pct(sazba)], ['Dní prodlení', String(dny)], ['Za den', kc2(Math.round(j * sazba / 36500 * 100) / 100)], ['Dluh s úrokem', kc2(Math.round((j + urok) * 100) / 100)]], t);
+	};
+
+	// ── výživné ── Doporučující tabulka Ministerstva spravedlnosti (2022, manuál rev. 2025)
+	var VYZ = { 1: [14, 12, 10, 8], 2: [16, 14, 12, 10], 3: [18, 16, 14, 12], 4: [20, 18, 16, 14] }, KONTROLA = [0, 66, 55, 50];
+	C.k7y = function (pre) {
+		var net = num(pre + '-net'), dny = num(pre + '-dny'), et = [];
+		for (var i = 1; i <= 4; i++) { var e = +val(pre + '-d' + i); if (e) et.push(e); }
+		if (!(net > 0)) return fail(pre, 'Zadejte průměrný čistý měsíční příjem povinného rodiče.');
+		if (!et.length) return fail(pre, 'Vyberte věk aspoň jednoho dítěte.');
+		if (!(dny > 0)) dny = 0;
+		var n = et.length, pece = 1 - Math.min(dny, 30.4) / 30.4;
+		var castky = et.map(function (e) { return net * VYZ[e][n - 1] / 100 * pece; }), sum = castky.reduce(function (a, b) { return a + b; }, 0);
+		var pevna = net - srazka(P[2027], net, 0, 2).s, kontrolni = n === 1 ? pevna : Math.max(pevna, net * KONTROLA[n - 1] / 100), maxV = Math.max(0, net - kontrolni);
+		var kor = sum > maxV, t = '';
+		if (kor) { castky = castky.map(function (c) { return c / sum * maxV; }); t = 'Výživné jsme snížili tak, aby vám zůstala kontrolní částka ' + kc(kontrolni) + '. '; }
+		var grid = castky.map(function (c, k) { return ['Dítě ' + (k + 1) + ' (' + VYZ[et[k]][n - 1] + ' %)', kc(Math.round(c))]; });
+		grid.push(['Rodiči zůstane', kc(net - castky.reduce(function (a, b) { return a + b; }, 0))]);
+		show(pre, kc(Math.round(castky.reduce(function (a, b) { return a + b; }, 0))) + ' měsíčně', grid,
+			t + 'Orientační výpočet podle doporučující tabulky Ministerstva spravedlnosti. Výši výživného určí dohoda rodičů, nebo soud podle všech okolností.');
+	};
+
+	// ── životní minimum ── zákon 110/2006 Sb. ve znění od 1. 10. 2026
+	C.k7g = function (pre) {
+		var dosp = num(pre + '-dosp'), d0 = num(pre + '-d0'), d6 = num(pre + '-d6'), d15 = num(pre + '-d15');
+		dosp = dosp > 0 ? Math.floor(dosp) : 0; d0 = d0 > 0 ? Math.floor(d0) : 0; d6 = d6 > 0 ? Math.floor(d6) : 0; d15 = d15 > 0 ? Math.floor(d15) : 0;
+		if (!dosp && !(d0 + d6 + d15)) return fail(pre, 'Zadejte, kdo v domácnosti žije.');
+		var deti = d0 * ZM.d0 + d6 * ZM.d6 + d15 * ZM.d15, sam = dosp === 1 && !(d0 + d6 + d15);
+		var dospeli = sam ? 5500 : dosp ? ZM.prvni + (dosp - 1) * ZM.dalsi : 0, zm = dospeli + deti;
+		show(pre, kc(zm) + ' měsíčně', [['Dospělí', kc(dospeli)], ['Děti', kc(deti)], ['Existenční minimum dospělého', kc(3130)]],
+			sam ? 'Jednotlivec, který žije sám, má vyšší částku (5 500 Kč) než první dospělý ve vícečlenné domácnosti (5 000 Kč).' : 'Životní minimum domácnosti je součet částek všech společně posuzovaných osob.');
+	};
+
 	Object.keys(C).forEach(function (pre) {
 		var b = $(pre + '-go');
 		if (!b) return;

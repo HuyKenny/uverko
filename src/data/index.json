@@ -3448,5 +3448,75 @@
 "robots": "follow, noindex",
 "modified": null,
 "date": null
+},
+{
+"path": "/kalkulacka-dph/",
+"file": "kalkulacka-dph.json",
+"kind": "post",
+"title": "Kalkulačka DPH 2027: cena s DPH a bez DPH (21 % a 12 %) | Úvěrko",
+"h1": "Kalkulačka DPH 2027: cena s DPH a bez DPH",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/vypocet-duchodu/",
+"file": "vypocet-duchodu.json",
+"kind": "post",
+"title": "Výpočet důchodu 2027: kalkulačka starobního důchodu | Úvěrko",
+"h1": "Výpočet důchodu 2027: kalkulačka starobního důchodu",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-osetrovneho/",
+"file": "kalkulacka-osetrovneho.json",
+"kind": "post",
+"title": "Kalkulačka ošetřovného 2027: výše a délka ošetřovného | Úvěrko",
+"h1": "Kalkulačka ošetřovného 2027: kolik dostanete a na kolik dní",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-odstupneho/",
+"file": "kalkulacka-odstupneho.json",
+"kind": "post",
+"title": "Kalkulačka odstupného 2027: výše odstupného a daň | Úvěrko",
+"h1": "Kalkulačka odstupného 2027: kolik vám zaměstnavatel musí dát",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-dovolene/",
+"file": "kalkulacka-dovolene.json",
+"kind": "post",
+"title": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách | Úvěrko",
+"h1": "Kalkulačka dovolené 2027: nárok na dovolenou v hodinách",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-uroku-z-prodleni/",
+"file": "kalkulacka-uroku-z-prodleni.json",
+"kind": "post",
+"title": "Úrok z prodlení 2027: kalkulačka zákonného úroku | Úvěrko",
+"h1": "Úrok z prodlení 2027: kalkulačka zákonného úroku",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/kalkulacka-vyzivneho/",
+"file": "kalkulacka-vyzivneho.json",
+"kind": "post",
+"title": "Kalkulačka výživného 2027: výpočet výživného na dítě | Úvěrko",
+"h1": "Kalkulačka výživného: kolik platit na dítě podle tabulky",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-13T09:00:00+01:00",
+"date": "2026-12-13T09:00:00+01:00"
 }
 ]
