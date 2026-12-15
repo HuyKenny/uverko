@@ -1,0 +1,8 @@
+{
+  "replace": [
+    {
+      "find": "Plán a rozpočet svatby tu rozebírat nebudeme, zůstaneme u financování bydlení.",
+      "html": "Plán a rozpočet svatby tu rozebírat nebudeme. Z čeho se skládá a <a href=\"https://pranicky.cz/rady/kolik-stoji-svatba\">kolik stojí svatba</a> položku po položce, rozebírá průvodce na Přáničkách, kde si můžete zdarma založit i svatební seznam darů. My zůstaneme u financování bydlení."
+    }
+  ]
+}
