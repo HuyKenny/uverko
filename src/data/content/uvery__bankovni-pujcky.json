@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "nákupu nemovitosti nebo její rekonstrukce.</p>",
+   "html": "nákupu nemovitosti nebo její rekonstrukce. Jak fungují a čím se liší od běžné půjčky, vysvětluje heslo <a href=\"/slovnik/hypotecni-uver/\">co je hypoteční úvěr</a>.</p>"
+  }
+ ]
+}

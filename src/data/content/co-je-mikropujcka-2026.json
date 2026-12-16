@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "Mikropůjčka je krátkodobý spotřebitelský úvěr na malou částku",
+   "html": "Mikropůjčka je krátkodobý <a href=\"/co-je-spotrebitelsky-uver-a-jak-funguje/\">spotřebitelský úvěr</a> na malou částku"
+  }
+ ]
+}

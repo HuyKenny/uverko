@@ -9,5 +9,11 @@
    "before": "<p><em>Zdroje: produktové",
    "html": "<h3>Kolik mi banka půjčí na družstevní byt?</h3><p>U hypotéky se zástavou jiné nemovitosti se částka řídí hodnotou zastavené nemovitosti a vaší bonitou. U úvěru bez zajištění jen bonitou a limity banky, proto bývá nižší.</p>"
   }
+ ],
+ "replace": [
+  {
+   "find": "Zástavní právo k nemovitosti proto vzniknout nemůže",
+   "html": "<a href=\"/slovnik/zastavni-pravo-k-nemovitosti/\">Zástavní právo k nemovitosti</a> proto vzniknout nemůže"
+  }
  ]
 }

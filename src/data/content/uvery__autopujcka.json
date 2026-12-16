@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "Často se vyžaduje akontace, tedy vlastní vklad",
+   "html": "Často se vyžaduje <a href=\"/co-je-akontace-2026/\">akontace</a>, tedy vlastní vklad"
+  }
+ ]
+}

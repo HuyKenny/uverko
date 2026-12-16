@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "podívejte se na naše <a href=\"/promo/kreditni-karty/\">srovnání kreditních karet</a>.</p>",
+   "html": "podívejte se na naše <a href=\"/promo/kreditni-karty/\">srovnání kreditních karet</a>. Podrobné porovnání obou typů včetně poplatků a rizik najdete v článku <a href=\"/debetni-vs-kreditni-karta/\">debetní vs. kreditní karta</a>.</p>"
+  }
+ ]
+}

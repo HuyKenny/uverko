@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "převede se zástavní právo v katastru",
+   "html": "převede se <a href=\"/slovnik/zastavni-pravo-k-nemovitosti/\">zástava nemovitosti</a> v katastru"
+  }
+ ]
+}

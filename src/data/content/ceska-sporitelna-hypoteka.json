@@ -3,6 +3,10 @@
   {
    "find": "Zvažte délku fixace",
    "html": "Zvažte <a href=\"/slovnik/fixacni-obdobi-hypoteky/\">délku fixace</a>"
+  },
+  {
+   "find": "má banka překlenovací variantu:",
+   "html": "má banka překlenovací variantu (<a href=\"/slovnik/preklenovaci-uver/\">jak funguje překlenovací úvěr</a>):"
   }
  ]
 }

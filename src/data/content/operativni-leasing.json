@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "<li><strong>Akontace (první zvýšená splátka).</strong>",
+   "html": "<li><strong><a href=\"/co-je-akontace-2026/\">Akontace</a> (první zvýšená splátka).</strong>"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "Zajištěním má být <strong>zástavní právo</strong>,",
+   "html": "Zajištěním má být <strong><a href=\"/slovnik/zastavni-pravo-k-nemovitosti/\">zástavní právo</a></strong>,"
+  }
+ ]
+}

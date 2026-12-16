@@ -15,5 +15,11 @@
    "q": "Co je neúčelová hypotéka?",
    "a": "Úvěr zajištěný nemovitostí, u kterého nedokládáte, na co peníze použijete. Bývá dražší než účelová hypotéka."
   }
+ ],
+ "replace": [
+  {
+   "find": "<li><strong>Americká hypotéka:</strong> neúčelová, zajištěná nemovitostí,</li><li><strong>Spotřebitelský úvěr:</strong>",
+   "html": "<li><strong><a href=\"/americka-hypoteka/\">Americká hypotéka</a>:</strong> neúčelová, zajištěná nemovitostí,</li><li><strong><a href=\"/co-je-spotrebitelsky-uver-a-jak-funguje/\">Spotřebitelský úvěr</a>:</strong>"
+  }
  ]
 }

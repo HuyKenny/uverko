@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "dostanete debetní platební kartu,",
+   "html": "dostanete debetní platební kartu (<a href=\"/debetni-vs-kreditni-karta/\">čím se liší od kreditní</a>),"
+  }
+ ]
+}

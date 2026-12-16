@@ -4,5 +4,11 @@
    "before": "</ul><p class=\"uverko-sub\">",
    "html": "<li><a href=\"/dpp-2027/\">DPP 2027: limit 12 500 Kč a kalkulačka čisté odměny</a></li>"
   }
+ ],
+ "replace": [
+  {
+   "find": "měsíční minimální mzda zůstává stejná a hodinová se úměrně zvyšuje.</li>",
+   "html": "měsíční minimální mzda zůstává stejná a hodinová se úměrně zvyšuje. Svou vlastní hodinovku spočítáte podle návodu <a href=\"/jak-si-vypocitat-cistou-hodinovou-mzdu/\">jak si vypočítat čistou hodinovou mzdu</a>.</li>"
+  }
  ]
 }

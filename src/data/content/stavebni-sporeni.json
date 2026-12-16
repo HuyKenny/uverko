@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "<strong>překlenovací úvěr (meziúvěr)</strong>",
+   "html": "<strong><a href=\"/slovnik/preklenovaci-uver/\">překlenovací úvěr</a> (meziúvěr)</strong>"
+  }
+ ]
+}

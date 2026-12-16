@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "<p>Hypoteční úvěr je zajištěný zástavou nemovitosti,",
+   "html": "<p><a href=\"/slovnik/hypotecni-uver/\">Hypoteční úvěr</a> je zajištěný zástavou nemovitosti,"
+  }
+ ]
+}

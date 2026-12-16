@@ -1,0 +1,12 @@
+{
+ "replace": [
+  {
+   "find": "úvěrem zatížených družstevních bytů.",
+   "html": "úvěrem zatížených družstevních bytů (jak financovat jejich koupi, popisuje článek <a href=\"/hypoteka-na-druzstevni-byt/\">hypotéka na družstevní byt</a>)."
+  },
+  {
+   "find": "U spotřebitelských půjček je anuita",
+   "html": "U <a href=\"/co-je-spotrebitelsky-uver-a-jak-funguje/\">spotřebitelských úvěrů</a> je anuita"
+  }
+ ]
+}

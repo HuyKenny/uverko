@@ -3,6 +3,10 @@
   {
    "find": "pojištění schopnosti splácet nebo pravidelný",
    "html": "<a href=\"/pojisteni-schopnosti-splacet-uver/\">pojištění schopnosti splácet</a> nebo pravidelný"
+  },
+  {
+   "find": "<p>Hypotéka je dlouhodobý úvěr na pořízení nebo rekonstrukci nemovitosti, zajištěný zástavním právem k této nemovitosti.",
+   "html": "<p>Hypotéka je dlouhodobý úvěr na pořízení nebo <a href=\"/hypoteka-na-rekonstrukci/\">rekonstrukci nemovitosti</a>, zajištěný zástavním právem k této nemovitosti. U družstevního bytu zástavu zřídit nejde, řešení shrnuje <a href=\"/hypoteka-na-druzstevni-byt/\">hypotéka na družstevní byt</a>."
   }
  ]
 }

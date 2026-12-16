@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "<a href=\"https://kuponmat.cz/vanocni-darky-2026/\" target=\"_blank\" rel=\"noopener\">",
+   "html": "<a href=\"https://kuponmat.cz/vanocni-darky-2026/\" target=\"_blank\" rel=\"noopener nofollow\">"
+  }
+ ]
+}
