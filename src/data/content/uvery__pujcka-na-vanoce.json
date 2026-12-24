@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "kde bývá při splacení v termínu zdarma.</p>",
+   "html": "kde bývá při splacení v termínu zdarma.</p><p>Proti impulzivním nákupům pomáhá jednoduché pravidlo: vybrané věci nechat pár dní v košíku a teprve pak rozhodnout. Kdo potřebuje hlavně radost z vybírání, může si ji odbýt bez placení: na KoupímNic.cz si <a href=\"https://koupimnic.cz/elektronika/\">elektroniku nakoupíte nanečisto</a> i s košíkem a pokladnou a z účtu nic neodejde.</p>"
+  }
+ ]
+}

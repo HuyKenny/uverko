@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "zohledněte věk a plemeno zvířete.",
+   "html": "zohledněte věk a plemeno zvířete. Velikost, typickou váhu a sklony jednotlivých plemen shrnuje <a href=\"https://zviratkum.cz/plemena/\">přehled plemen psů a koček</a> na Zvířátkům.cz. U velkých psů počítejte s dražšími léky i narkózou, protože se dávkují podle hmotnosti."
+  }
+ ]
+}
