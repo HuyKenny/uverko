@@ -3688,5 +3688,25 @@
 "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "modified": "2026-12-13T09:00:00+01:00",
 "date": "2026-12-13T09:00:00+01:00"
+},
+{
+"path": "/superdavka-2027/",
+"file": "superdavka-2027.json",
+"kind": "post",
+"title": "Superdávka 2027: podmínky, částky a výpočet | Úvěrko",
+"h1": "Superdávka 2027: podmínky, částky a výpočet na bydlení",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-25T09:00:00+01:00",
+"date": "2026-12-25T09:00:00+01:00"
+},
+{
+"path": "/vypoved-z-pracovniho-pomeru/",
+"file": "vypoved-z-pracovniho-pomeru.json",
+"kind": "post",
+"title": "Výpověď z pracovního poměru: vzor pro rok 2027 | Úvěrko",
+"h1": "Výpověď z pracovního poměru: vzor a výpovědní doba",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-25T09:00:00+01:00",
+"date": "2026-12-25T09:00:00+01:00"
 }
 ]

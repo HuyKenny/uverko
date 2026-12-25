@@ -1,0 +1,310 @@
+{
+ "path": "/vypoved-z-pracovniho-pomeru/",
+ "kind": "post",
+ "title": "Výpověď z pracovního poměru: vzor pro rok 2027 | Úvěrko",
+ "description": "Výpověď z pracovního poměru ze strany zaměstnance: vzor k okopírování, výpovědní doba od doručení s příklady dat, dohoda, zkušební doba a dovolená.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/vypoved-z-pracovniho-pomeru/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/vypoved-z-pracovniho-pomeru/#webpage",
+     "url": "https://uverko.cz/vypoved-z-pracovniho-pomeru/",
+     "name": "Výpověď z pracovního poměru: vzor pro rok 2027 | Úvěrko",
+     "datePublished": "2026-12-25T09:00:00+01:00",
+     "dateModified": "2026-12-25T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Výpověď z pracovního poměru: vzor pro rok 2027 | Úvěrko",
+     "keywords": "Výpověď z pracovního poměru: vzor a výpovědní doba",
+     "datePublished": "2026-12-25T09:00:00+01:00",
+     "dateModified": "2026-12-25T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Výpověď z pracovního poměru ze strany zaměstnance: vzor k okopírování, výpovědní doba od doručení s příklady dat, dohoda, zkušební doba a dovolená.",
+     "name": "Výpověď z pracovního poměru: vzor pro rok 2027 | Úvěrko",
+     "@id": "https://uverko.cz/vypoved-z-pracovniho-pomeru/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/vypoved-z-pracovniho-pomeru/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/vypoved-z-pracovniho-pomeru/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Výpověď z pracovního poměru: vzor a výpovědní doba",
+     "item": "https://uverko.cz/vypoved-z-pracovniho-pomeru/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-25T09:00:00+01:00",
+ "modified_time": "2026-12-25T09:00:00+01:00",
+ "updated_time": "2026-12-25T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Výpověď z pracovního poměru: vzor pro rok 2027 | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Výpověď z pracovního poměru ze strany zaměstnance: vzor k okopírování, výpovědní doba od doručení s příklady dat, dohoda, zkušební doba a dovolená."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/vypoved-z-pracovniho-pomeru/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-25T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Výpověď z pracovního poměru: vzor a výpovědní doba"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-25T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-25T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Výpověď z pracovního poměru: vzor pro rok 2027 | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Výpověď z pracovního poměru ze strany zaměstnance: vzor k okopírování, výpovědní doba od doručení s příklady dat, dohoda, zkušební doba a dovolená."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Výpověď z pracovního poměru: vzor a výpovědní doba",
+  "h1": "Výpověď z pracovního poměru: vzor a výpovědní doba",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-25T09:00:00+01:00\">25. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>5 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg 1024w, /wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-768x512.jpg 768w, /wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Ruka s perem podepisuje dokument na stole"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 25. 12. 2026</strong> proti zákoníku práce (§ 35, § 49 až § 51, § 56, § 66 a § 67 zákona č. 262/2006 Sb.) a příručce Ministerstva práce a sociálních věcí pro personální agendu.</div><p class=\"wp-block-paragraph\"><strong>Zaměstnanec může dát výpověď kdykoli a bez udání důvodu.</strong> Musí být písemná a zaměstnavatel ji musí dostat. Výpovědní doba jsou nejméně dva měsíce a od června 2025 začíná běžet hned dnem doručení, ne až od prvního dne dalšího měsíce. Níže je vzor, který si můžete zkopírovat, a tabulka, podle které poznáte svůj poslední den v práci.</p><h2 class=\"wp-block-heading\" id=\"vzor-vypovedi\">Vzor výpovědi z pracovního poměru</h2><div style=\"border:1px solid #d5dbe5;border-radius:8px;padding:18px 20px;margin:0 0 18px;background:#fff\"><p class=\"wp-block-paragraph\">Jméno a příjmení zaměstnance<br>Datum narození, adresa</p><p class=\"wp-block-paragraph\">Název zaměstnavatele<br>Adresa sídla, IČO</p><p class=\"wp-block-paragraph\"><strong>Výpověď z pracovního poměru</strong></p><p class=\"wp-block-paragraph\">Dávám tímto výpověď z pracovního poměru, který byl založen pracovní smlouvou ze dne ………… a ve kterém pracuji jako …………</p><p class=\"wp-block-paragraph\">Výpovědní doba činí dva měsíce a začíná dnem doručení této výpovědi. Pracovní poměr skončí dne …………</p><p class=\"wp-block-paragraph\">Žádám o vydání potvrzení o zaměstnání (zápočtového listu) ke dni skončení pracovního poměru.</p><p class=\"wp-block-paragraph\">V ………… dne …………<br>podpis zaměstnance</p><p class=\"wp-block-paragraph\">Výpověď převzal/a dne …………, podpis za zaměstnavatele</p></div><p class=\"wp-block-paragraph\">Víc v ní být nemusí. Důvod psát nemusíte a většinou je lepší ho vynechat. Vytiskněte dva stejné kusy, jeden si nechte potvrdit s datem převzetí.</p><h2 class=\"wp-block-heading\" id=\"kdy-skonci-vypovedni-doba\">Kdy skončí výpovědní doba</h2><p class=\"wp-block-paragraph\">Doba končí dnem, který má stejné číslo jako den doručení. Když takový den v posledním měsíci není, končí posledním dnem měsíce.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Výpověď doručena</th><th>Pracovní poměr skončí</th><th>Poznámka</th></tr></thead><tbody><tr><td>4. ledna 2027</td><td>4. března 2027</td><td>stejné číslo dne o dva měsíce později</td></tr><tr><td>15. ledna 2027</td><td>15. března 2027</td><td>na začátku měsíce už se nečeká</td></tr><tr><td>31. ledna 2027</td><td>31. března 2027</td><td></td></tr><tr><td>30. prosince 2026</td><td>28. února 2027</td><td>únor 30. den nemá, platí poslední den měsíce</td></tr><tr><td>1. února 2027</td><td>1. dubna 2027</td><td></td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Rozhoduje den, kdy výpověď zaměstnavatel dostal, ne datum, které je na papíru. Delší doba platí jen tehdy, když jste si ji se zaměstnavatelem písemně dohodli, a musí být pro obě strany stejná. Kratší než dva měsíce si ve výpovědi sami určit nemůžete, o dřívějším konci se musíte dohodnout.</p><h2 class=\"wp-block-heading\" id=\"jak-vypoved-dorucit\">Jak výpověď doručit, aby platila</h2><ol class=\"wp-block-list\"><li><strong>Osobně.</strong> Předejte ji personálnímu oddělení nebo nadřízenému a na druhý výtisk si nechte napsat datum převzetí a podpis.</li><li><strong>Poštou.</strong> Pošlete ji doporučeně s dodejkou. Počítejte s tím, že doba začne běžet až doručením.</li><li><strong>Datovou schránkou nebo e-mailem.</strong> U e-mailu si předem ověřte pravidla ve firmě. Obyčejná zpráva bez elektronického podpisu může vyvolat spor, jestli platí.</li></ol><p class=\"wp-block-paragraph\">Výpověď po telefonu, v SMS nebo jen řečená na poradě neplatí. Zákon k ní vůbec nepřihlíží.</p><p class=\"wp-block-paragraph\">Rozmysleli jste si to? Výpověď jde vzít zpět jen písemně a jen tehdy, když s tím druhá strana písemně souhlasí.</p><h2 class=\"wp-block-heading\" id=\"jine-zpusoby\">Výpověď, dohoda, nebo zkušební doba</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Způsob</th><th>Kdy skončíte</th><th>Kdy se hodí</th></tr></thead><tbody><tr><td>Výpověď</td><td>po dvou měsících</td><td>zaměstnavatel vás nechce pustit dřív</td></tr><tr><td>Dohoda</td><td>v den, na kterém se domluvíte</td><td>máte novou práci a chcete nastoupit brzy</td></tr><tr><td>Zrušení ve zkušební době</td><td>dnem doručení, nebo později</td><td>jste v práci nejvýš 4 měsíce, vedoucí 8 měsíců</td></tr><tr><td>Okamžité zrušení</td><td>hned po doručení</td><td>nedostali jste mzdu ani 15 dnů po splatnosti, nebo práce podle posudku vážně ohrožuje vaše zdraví</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Dohoda bývá pro obě strany nejrychlejší, musí s ní ale souhlasit i zaměstnavatel. Ve zkušební době stačí písemné oznámení bez důvodu. Okamžité zrušení je krajní řešení. Kdo k němu měl důvod kvůli nevyplacené mzdě, má nárok i na náhradu ve výši průměrného výdělku za dobu odpovídající výpovědní době.</p><h2 class=\"wp-block-heading\" id=\"dovolena-odstupne-podpora\">Dovolená, odstupné a podpora po výpovědi</h2><ul class=\"wp-block-list\"><li><strong>Dovolená.</strong> O zbylé dny nepřijdete. Buď je vyčerpáte během výpovědní doby, nebo vám je zaměstnavatel proplatí. Kolik jich je, spočítá <a href=\"/kalkulacka-dovolene/\">kalkulačka dovolené</a>.</li><li><strong>Odstupné.</strong> Když dáte výpověď sami, nenáleží vám. Vzniká, jen když pracovní poměr končí z organizačních důvodů na straně firmy. Podrobnosti má <a href=\"/kalkulacka-odstupneho/\">kalkulačka odstupného</a>.</li><li><strong>Podpora v nezaměstnanosti.</strong> Než podáte výpověď, zkontrolujte si, <a href=\"/kalkulacka-podpory-v-nezamestnanosti/\">jak vysoká by byla</a> a jestli máte odpracovanou potřebnou dobu.</li><li><strong>Pojištění.</strong> Mezi dvěma zaměstnáními za vás nikdo automaticky neplatí zdravotní pojištění. Přihlaste se na úřad práce, nebo si ho plaťte sami.</li></ul><p class=\"wp-block-paragraph\">Zápočtový list vám zaměstnavatel musí vydat při skončení zaměstnání. Budete ho potřebovat v nové práci i na úřadu práce.</p><h2 class=\"wp-block-heading\" id=\"pred-podanim\">Na co myslet, než výpověď podáte</h2><ul class=\"wp-block-list\"><li>Mějte novou smlouvu podepsanou, ne jen slíbenou.</li><li>Spočítejte si rezervu aspoň na tři měsíce výdajů.</li><li>Máte hypotéku nebo půjčku v jednání? Vyřiďte ji dřív. Žadateli ve výpovědní nebo zkušební době banka obvykle nevyhoví.</li><li>Podívejte se do smlouvy na konkurenční doložku a na závazky ze školení, které firma zaplatila.</li></ul><p class=\"wp-block-paragraph\"><em>Článek popisuje obecná pravidla. Ve složitějším případě, například při sporu o doručení, se obraťte na inspekci práce, odbory nebo advokáta.</em> Výklad ministerstva najdete v <a href=\"https://ppropo.mpsv.cz/vi21obecnepodminkyplatnostivypov\" rel=\"nofollow noopener\" target=\"_blank\">příručce pro personální agendu</a>.</p><h2 class=\"wp-block-heading\" id=\"caste-otazky\">Časté otázky</h2><h3 class=\"wp-block-heading\">Jak dlouhá je výpovědní doba v roce 2027?</h3><p class=\"wp-block-paragraph\">Nejméně dva měsíce. Začíná dnem doručení výpovědi a končí dnem se stejným číslem o dva měsíce později.</p><h3 class=\"wp-block-heading\">Musím ve výpovědi uvést důvod?</h3><p class=\"wp-block-paragraph\">Zaměstnanec nemusí. Důvod musí uvést jen zaměstnavatel, a to jeden z těch, které vyjmenovává zákoník práce.</p><h3 class=\"wp-block-heading\">Může zaměstnavatel výpověď odmítnout?</h3><p class=\"wp-block-paragraph\">Nemůže. Výpověď je jednostranná a souhlas k ní nepotřebujete. Důležité je umět doložit, kdy byla doručena.</p><h3 class=\"wp-block-heading\">Můžu dát výpověď během nemocenské?</h3><p class=\"wp-block-paragraph\">Ano. Zákaz výpovědi v ochranné době omezuje zaměstnavatele, ne zaměstnance.</p><h3 class=\"wp-block-heading\">Kdy skončím, když výpověď podám 31. prosince?</h3><p class=\"wp-block-paragraph\">Posledního února 2027, tedy 28. 2. Únor 31. den nemá, a proto platí poslední den měsíce.</p><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Jak dlouhá je výpovědní doba v roce 2027?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nejméně dva měsíce. Začíná dnem doručení výpovědi a končí dnem se stejným číslem o dva měsíce později.\"}}, {\"@type\": \"Question\", \"name\": \"Musím ve výpovědi uvést důvod?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Zaměstnanec nemusí. Důvod musí uvést jen zaměstnavatel, a to jeden z těch, které vyjmenovává zákoník práce.\"}}, {\"@type\": \"Question\", \"name\": \"Může zaměstnavatel výpověď odmítnout?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nemůže. Výpověď je jednostranná a souhlas k ní nepotřebujete. Důležité je umět doložit, kdy byla doručena.\"}}, {\"@type\": \"Question\", \"name\": \"Můžu dát výpověď během nemocenské?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ano. Zákaz výpovědi v ochranné době omezuje zaměstnavatele, ne zaměstnance.\"}}, {\"@type\": \"Question\", \"name\": \"Kdy skončím, když výpověď podám 31. prosince?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Posledního února 2027, tedy 28. 2. Únor 31. den nemá, a proto platí poslední den měsíce.\"}}]}</script><p class=\"wp-block-paragraph\"><em>Foto: Joao  Nascimento, <a href=\"https://www.pexels.com/photo/close-up-shot-a-person-writing-down-notes-10496440/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p><p class=\"wp-block-paragraph\"><strong>Souvisí s penězi:</strong> Ve výpovědní době banky půjčku většinou neschválí. Jaké máte možnosti bez práce, popisuje článek <a href=\"/pujcka-pro-nezamestnane-2026/\">půjčka pro nezaměstnané</a>.</p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96046,
+  "slug": "vypoved-z-pracovniho-pomeru",
+  "date": "2026-12-25T09:00:00",
+  "modified": "2026-12-25T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Výpověď z pracovního poměru: vzor a výpovědní doba",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg",
+   "alt": "Ruka s perem podepisuje dokument na stole",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/vypoved-z-pracovniho-pomeru-768x512.jpg"
+   }
+  }
+ }
+}

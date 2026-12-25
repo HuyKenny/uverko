@@ -1,0 +1,310 @@
+{
+ "path": "/superdavka-2027/",
+ "kind": "post",
+ "title": "Superdávka 2027: podmínky, částky a výpočet | Úvěrko",
+ "description": "Superdávka 2027: kdo má nárok, kolik stát uzná na nájem podle okresů, limity úspor a tři spočítané příklady složky na bydlení. Jak požádat krok za krokem.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/superdavka-2027/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/superdavka-2027/#webpage",
+     "url": "https://uverko.cz/superdavka-2027/",
+     "name": "Superdávka 2027: podmínky, částky a výpočet | Úvěrko",
+     "datePublished": "2026-12-25T09:00:00+01:00",
+     "dateModified": "2026-12-25T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Superdávka 2027: podmínky, částky a výpočet | Úvěrko",
+     "keywords": "Superdávka 2027: podmínky, částky a výpočet na bydlení",
+     "datePublished": "2026-12-25T09:00:00+01:00",
+     "dateModified": "2026-12-25T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Superdávka 2027: kdo má nárok, kolik stát uzná na nájem podle okresů, limity úspor a tři spočítané příklady složky na bydlení. Jak požádat krok za krokem.",
+     "name": "Superdávka 2027: podmínky, částky a výpočet | Úvěrko",
+     "@id": "https://uverko.cz/superdavka-2027/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/superdavka-2027/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/superdavka-2027/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Superdávka 2027: podmínky, částky a výpočet na bydlení",
+     "item": "https://uverko.cz/superdavka-2027/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-25T09:00:00+01:00",
+ "modified_time": "2026-12-25T09:00:00+01:00",
+ "updated_time": "2026-12-25T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Superdávka 2027: podmínky, částky a výpočet | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Superdávka 2027: kdo má nárok, kolik stát uzná na nájem podle okresů, limity úspor a tři spočítané příklady složky na bydlení. Jak požádat krok za krokem."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/superdavka-2027/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-25T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Superdávka 2027: podmínky, částky a výpočet na bydlení"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-25T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-25T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Superdávka 2027: podmínky, částky a výpočet | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Superdávka 2027: kdo má nárok, kolik stát uzná na nájem podle okresů, limity úspor a tři spočítané příklady složky na bydlení. Jak požádat krok za krokem."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Superdávka 2027: podmínky, částky a výpočet na bydlení",
+  "h1": "Superdávka 2027: podmínky, částky a výpočet na bydlení",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-25T09:00:00+01:00\">25. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>5 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg 1024w, /wp-content/uploads/2026/12/superdavka-2027-768x512.jpg 768w, /wp-content/uploads/2026/12/superdavka-2027-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Dvojice u kuchyňského stolu počítá domácí rozpočet nad účty"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 25. 12. 2026</strong> proti stránkám Ministerstva práce a sociálních věcí k dávce státní sociální pomoci (zákon č. 151/2025 Sb.) a normativům na rok 2027 (nařízení vlády č. 284/2026 Sb.). Životní minimum platné od 1. 10. 2026.</div><p class=\"wp-block-paragraph\"><strong>Superdávka je lidový název pro dávku státní sociální pomoci.</strong> Od října 2025 nahradila čtyři dávky najednou: příspěvek na bydlení, přídavek na dítě, příspěvek na živobytí a doplatek na bydlení. Od ledna 2027 se nemění pravidla, ale zvyšují se částky nájemného, které stát uzná. Jednotlivci v Praze uzná až 13 809 Kč, v Ostravě 9 240 Kč.</p><p class=\"wp-block-paragraph\">Níže najdete podmínky, částky podle okresů a tři spočítané příklady, na kterých uvidíte, jak se k výsledku dojde.</p><h2 class=\"wp-block-heading\" id=\"co-superdavka-nahradila\">Co superdávka nahradila a z čeho se skládá</h2><p class=\"wp-block-paragraph\">Žádá se jen jednou a za celou domácnost. Úřad práce pak posoudí čtyři složky a vyplatí jejich součet:</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Složka</th><th>Co nahrazuje</th><th>Kdo na ni dosáhne</th></tr></thead><tbody><tr><td>Na živobytí</td><td>příspěvek na živobytí</td><td>domácnost s příjmem do 1,43násobku životního minima</td></tr><tr><td>Na bydlení</td><td>příspěvek a doplatek na bydlení</td><td>ten, komu na uznané náklady nestačí 30 % příjmu</td></tr><tr><td>Bonus na dítě</td><td>přídavek na dítě</td><td>rodina s příjmem do čtyřnásobku životního minima; 500 až 1 000 Kč na dítě, u vyšších příjmů klesá</td></tr><tr><td>Pracovní bonus</td><td>nová složka</td><td>domácnost s příjmem z práce, která má nárok aspoň na jednu další složku</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Kdo pobíral původní dávky, přešel do nového systému nejpozději 1. července 2026. O samostatný příspěvek na bydlení už dnes požádat nejde, bydlení se řeší právě v superdávce.</p><h2 class=\"wp-block-heading\" id=\"kolik-uzna-stat-na-najem-2027\">Kolik stát uzná na nájem v roce 2027</h2><p class=\"wp-block-paragraph\">Nájem včetně služeb se počítá jen do výše takzvaného normativu. Ten záleží na okrese a na počtu lidí v domácnosti. Od ledna 2027 platí tyto měsíční částky (výběr okresů):</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Okres</th><th>1 člen</th><th>2 členové</th><th>3 členové</th><th>4 členové</th><th>5 a více</th></tr></thead><tbody><tr><td>Praha</td><td>13 809 Kč</td><td>16 240 Kč</td><td>18 800 Kč</td><td>19 942 Kč</td><td>19 964 Kč</td></tr><tr><td>Brno-město</td><td>11 630 Kč</td><td>13 904 Kč</td><td>15 600 Kč</td><td>15 710 Kč</td><td>15 710 Kč</td></tr><tr><td>Ostrava-město</td><td>9 240 Kč</td><td>11 156 Kč</td><td>12 050 Kč</td><td>12 502 Kč</td><td>12 950 Kč</td></tr><tr><td>Plzeň-město</td><td>10 380 Kč</td><td>12 240 Kč</td><td>14 100 Kč</td><td>14 732 Kč</td><td>14 732 Kč</td></tr><tr><td>Olomouc</td><td>9 880 Kč</td><td>12 240 Kč</td><td>13 600 Kč</td><td>13 710 Kč</td><td>13 820 Kč</td></tr><tr><td>Liberec</td><td>9 580 Kč</td><td>11 656 Kč</td><td>12 860 Kč</td><td>13 210 Kč</td><td>13 546 Kč</td></tr><tr><td>České Budějovice</td><td>10 880 Kč</td><td>12 422 Kč</td><td>13 731 Kč</td><td>14 055 Kč</td><td>14 320 Kč</td></tr><tr><td>Hradec Králové</td><td>10 880 Kč</td><td>13 240 Kč</td><td>14 416 Kč</td><td>14 710 Kč</td><td>14 710 Kč</td></tr><tr><td>Pardubice</td><td>10 274 Kč</td><td>12 666 Kč</td><td>13 900 Kč</td><td>14 710 Kč</td><td>16 173 Kč</td></tr><tr><td>Ústí nad Labem</td><td>8 353 Kč</td><td>9 946 Kč</td><td>10 696 Kč</td><td>11 434 Kč</td><td>11 820 Kč</td></tr><tr><td>Karlovy Vary</td><td>8 380 Kč</td><td>10 240 Kč</td><td>11 600 Kč</td><td>12 430 Kč</td><td>12 430 Kč</td></tr><tr><td>Jihlava</td><td>9 380 Kč</td><td>11 240 Kč</td><td>13 180 Kč</td><td>14 443 Kč</td><td>14 774 Kč</td></tr><tr><td>Kladno</td><td>10 183 Kč</td><td>12 220 Kč</td><td>13 452 Kč</td><td>14 210 Kč</td><td>15 005 Kč</td></tr><tr><td>Most</td><td>7 437 Kč</td><td>9 183 Kč</td><td>10 000 Kč</td><td>10 790 Kč</td><td>11 120 Kč</td></tr><tr><td>Bruntál</td><td>5 880 Kč</td><td>7 840 Kč</td><td>9 100 Kč</td><td>9 100 Kč</td><td>10 855 Kč</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">K nájmu se přičítá paušál na energie, od 2 300 Kč pro jednoho do 4 300 Kč pro pět a více lidí. Domácnosti složené jen ze zranitelných osob, tedy například ze seniorů nebo lidí s invaliditou druhého či třetího stupně, mají vyšší normativ nájemného a paušál na energie vynásobený 1,4. Jednotlivec v Praze má v takovém případě strop 17 210 Kč. Úplnou tabulku všech okresů otiskl <a href=\"https://www.finance.cz/aktuality/superdavka-stat-zverejnil-nove-normativy-na-bydleni-pro-rok-2027/\" rel=\"nofollow noopener\" target=\"_blank\">Finance.cz</a>.</p><h2 class=\"wp-block-heading\" id=\"jak-se-pocita-bydleni\">Jak se počítá složka na bydlení: tři příklady</h2><p class=\"wp-block-paragraph\">Vzorec je krátký. Od uznaných nákladů na bydlení se odečte 30 % čistého příjmu domácnosti. Pokud příjem přesahuje dvojnásobek životního minima, odečte se navíc 10 % z částky nad ním.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th></th><th>Jednotlivec, Praha</th><th>Pár se 2 dětmi, Olomouc</th><th>Důchodce sám, 70 let</th></tr></thead><tbody><tr><td>Čistý příjem</td><td>22 000 Kč</td><td>42 000 Kč</td><td>17 000 Kč</td></tr><tr><td>Nájem se službami</td><td>14 000 Kč</td><td>15 000 Kč</td><td>9 500 Kč</td></tr><tr><td>Uznaný nájem</td><td>13 809 Kč (strop)</td><td>13 710 Kč (strop)</td><td>9 500 Kč</td></tr><tr><td>Paušál na energie</td><td>2 300 Kč</td><td>3 800 Kč</td><td>3 220 Kč</td></tr><tr><td>Odečte se 30 % příjmu</td><td>6 600 Kč</td><td>12 600 Kč</td><td>5 100 Kč</td></tr><tr><td>Odečte se 10 % nad dvojnásobek ŽM</td><td>1 100 Kč</td><td>1 230 Kč</td><td>600 Kč</td></tr><tr><td><strong>Složka na bydlení</strong></td><td><strong>8 409 Kč</strong></td><td><strong>3 680 Kč</strong></td><td><strong>7 020 Kč</strong></td></tr></tbody></table></div><p class=\"wp-block-paragraph\">V příkladu s dětmi počítáme s dvěma školáky od 6 do 15 let, životní minimum takové rodiny je 14 850 Kč. U důchodce předpokládáme okres, kde je strop nájemného aspoň 9 500 Kč. Jde o hrubý výpočet jen jedné složky, úřad k ní může přidat další. Částky, ze kterých se vychází, najdete v článku o <a href=\"/zivotni-minimum/\">životním minimu</a>.</p><h2 class=\"wp-block-heading\" id=\"podminky-majetek-prace\">Podmínky: příjem, majetek a práce</h2><ul class=\"wp-block-list\"><li><strong>Příjem</strong> je průměr čistých příjmů všech členů domácnosti za poslední tři měsíce. Patří sem mzda, důchod, podpora v nezaměstnanosti i rodičovský příspěvek.</li><li><strong>Úspory</strong> nesmějí přesáhnout 200 000 Kč u prvního člena a 50 000 Kč u každého dalšího, nejvýš 400 000 Kč na domácnost. Penzijní a stavební spoření se státní podporou se nepočítá.</li><li><strong>Auto</strong> může mít každý dospělý nejvýš jedno.</li><li><strong>Další byt nebo dům</strong> k bydlení mít nesmíte. Jednu takovou nemovitost úřad toleruje nejdéle tři roky.</li><li><strong>Práce.</strong> Dospělí mají pracovat aspoň 30 hodin měsíčně, podnikat nebo být v evidenci úřadu práce. Netýká se to například důchodců, invalidů druhého a třetího stupně, rodičů dětí do 4 let nebo lidí, kteří o někoho pečují.</li></ul><h2 class=\"wp-block-heading\" id=\"jak-o-superdavku-pozadat\">Jak o superdávku požádat</h2><ol class=\"wp-block-list\"><li>Připravte si nájemní smlouvu, doklady o příjmech za poslední tři měsíce a přehled o úsporách.</li><li>Žádost podejte přes Klientskou zónu Jenda na internetu, nebo na pobočce úřadu práce. Podává ji jeden člověk za celou domácnost.</li><li>Úřad má na rozhodnutí 30 dnů, ve složitých případech 60. Dávka se vyplácí v následujícím měsíci.</li><li>Příjmy pak dokládáte každé tři měsíce. Změny, třeba novou práci nebo stěhování, hlaste do 8 dnů.</li></ol><p class=\"wp-block-paragraph\"><strong>S žádostí neotálejte.</strong> Dávka se nevyplácí zpětně. Kdo o ni požádá až v březnu, o leden a únor přijde.</p><p class=\"wp-block-paragraph\">Vyplacenou dávku nemůže exekutor zabavit. Jak je to s penězi z výplaty, vysvětluje článek o <a href=\"/nezabavitelna-castka/\">nezabavitelné částce</a>.</p><h2 class=\"wp-block-heading\" id=\"kdyz-nevyjde\">Když dávka nevyjde nebo nestačí</h2><ul class=\"wp-block-list\"><li>Zkontrolujte rozhodnutí. Proti němu se dá odvolat, lhůta je uvedená v poučení na konci.</li><li>Chodíte do práce a na dávku těsně nedosáhnete? Zkontrolujte, jestli uplatňujete <a href=\"/sleva-na-dite-2027/\">slevu na dítě</a>. Peníze navíc můžete dostávat každý měsíc ve výplatě.</li><li>Přišli jste o práci? Podívejte se, <a href=\"/kalkulacka-podpory-v-nezamestnanosti/\">kolik dostanete na podpoře</a>.</li><li>Nájem je dlouhodobě nad vaše možnosti? Zkuste <a href=\"/jak-spravne-napsat-zadost-o-obecni-byt-a-zvysit-sve-sance-na-uspech/\">žádost o obecní byt</a>.</li></ul><p class=\"wp-block-paragraph\"><strong>Nájem si nepůjčujte.</strong> Půjčka na běžné výdaje problém jen o měsíc posune a zdraží. Bezplatně poradí Občanská poradna nebo Člověk v tísni.</p><p class=\"wp-block-paragraph\">Podrobný popis dávky je na <a href=\"https://www.mpsv.cz/davka-statni-socialni-pomoci\" rel=\"nofollow noopener\" target=\"_blank\">webu ministerstva</a>. Orientační výsledek za všechny čtyři složky spočítá <a href=\"https://www.fakturaonline.cz/podnikateluv-pruvodce/finance-a-ucetnictvi/statni-podpora/kalkulacka-superdavky-mate-narok-a-kolik-dostanete\" rel=\"nofollow noopener\" target=\"_blank\">kalkulačka superdávky</a>.</p><h2 class=\"wp-block-heading\" id=\"caste-otazky\">Časté otázky</h2><h3 class=\"wp-block-heading\">Co je superdávka?</h3><p class=\"wp-block-paragraph\">Hovorový název dávky státní sociální pomoci. Nahradila příspěvek na bydlení, přídavek na dítě, příspěvek na živobytí a doplatek na bydlení.</p><h3 class=\"wp-block-heading\">Mění se superdávka od ledna 2027?</h3><p class=\"wp-block-paragraph\">Pravidla výpočtu zůstávají. Zvyšují se částky nájemného, které stát uzná, například pro jednotlivce v Praze na 13 809 Kč měsíčně.</p><h3 class=\"wp-block-heading\">Dá se ještě požádat o příspěvek na bydlení?</h3><p class=\"wp-block-paragraph\">Samostatně už ne. Bydlení je jednou ze složek superdávky a žádá se o ni společně s ostatními.</p><h3 class=\"wp-block-heading\">Kolik můžu mít úspor?</h3><p class=\"wp-block-paragraph\">Jednotlivec 200 000 Kč, za každého dalšího člena domácnosti se přidává 50 000 Kč. Strop je 400 000 Kč. Penzijní a stavební spoření se státní podporou se nezapočítává.</p><h3 class=\"wp-block-heading\">Vyplácí se superdávka zpětně?</h3><p class=\"wp-block-paragraph\">Nevyplácí. Nárok se posuzuje až od podání žádosti.</p><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Co je superdávka?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Hovorový název dávky státní sociální pomoci. Nahradila příspěvek na bydlení, přídavek na dítě, příspěvek na živobytí a doplatek na bydlení.\"}}, {\"@type\": \"Question\", \"name\": \"Mění se superdávka od ledna 2027?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Pravidla výpočtu zůstávají. Zvyšují se částky nájemného, které stát uzná, například pro jednotlivce v Praze na 13 809 Kč měsíčně.\"}}, {\"@type\": \"Question\", \"name\": \"Dá se ještě požádat o příspěvek na bydlení?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Samostatně už ne. Bydlení je jednou ze složek superdávky a žádá se o ni společně s ostatními.\"}}, {\"@type\": \"Question\", \"name\": \"Kolik můžu mít úspor?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Jednotlivec 200 000 Kč, za každého dalšího člena domácnosti se přidává 50 000 Kč. Strop je 400 000 Kč. Penzijní a stavební spoření se státní podporou se nezapočítává.\"}}, {\"@type\": \"Question\", \"name\": \"Vyplácí se superdávka zpětně?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nevyplácí. Nárok se posuzuje až od podání žádosti.\"}}]}</script><p class=\"wp-block-paragraph\"><em>Foto: Mikhail Nilov, <a href=\"https://www.pexels.com/photo/a-couple-looking-at-a-paper-on-a-desk-with-a-calculator-6963888/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p><p class=\"wp-block-paragraph\"><strong>Souvisí s penězi:</strong> Superdávka se bance jako příjem k půjčce obvykle nepočítá. Než si cokoli půjčíte, spočítejte si, <a href=\"/kolik-si-pujcit-podle-prijmu/\">kolik si půjčit podle příjmu</a>.</p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96045,
+  "slug": "superdavka-2027",
+  "date": "2026-12-25T09:00:00",
+  "modified": "2026-12-25T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Superdávka 2027: podmínky, částky a výpočet na bydlení",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg",
+   "alt": "Dvojice u kuchyňského stolu počítá domácí rozpočet nad účty",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/superdavka-2027-768x512.jpg"
+   }
+  }
+ }
+}
