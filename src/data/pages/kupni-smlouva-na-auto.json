@@ -1,0 +1,310 @@
+{
+ "path": "/kupni-smlouva-na-auto/",
+ "kind": "post",
+ "title": "Kupní smlouva na auto: vzor pro rok 2027 | Úvěrko",
+ "description": "Kupní smlouva na auto: vzor k okopírování, co opravdu znamená prodej bez záruky, jak ověřit auto a prodávajícího, jak bezpečně zaplatit a do kdy přepsat.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/kupni-smlouva-na-auto/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/kupni-smlouva-na-auto/#webpage",
+     "url": "https://uverko.cz/kupni-smlouva-na-auto/",
+     "name": "Kupní smlouva na auto: vzor pro rok 2027 | Úvěrko",
+     "datePublished": "2026-12-28T09:00:00+01:00",
+     "dateModified": "2026-12-28T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Kupní smlouva na auto: vzor pro rok 2027 | Úvěrko",
+     "keywords": "Kupní smlouva na auto: vzor a na co si dát pozor",
+     "datePublished": "2026-12-28T09:00:00+01:00",
+     "dateModified": "2026-12-28T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Kupní smlouva na auto: vzor k okopírování, co opravdu znamená prodej bez záruky, jak ověřit auto a prodávajícího, jak bezpečně zaplatit a do kdy přepsat.",
+     "name": "Kupní smlouva na auto: vzor pro rok 2027 | Úvěrko",
+     "@id": "https://uverko.cz/kupni-smlouva-na-auto/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/kupni-smlouva-na-auto/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/kupni-smlouva-na-auto/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Kupní smlouva na auto: vzor a na co si dát pozor",
+     "item": "https://uverko.cz/kupni-smlouva-na-auto/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2026-12-28T09:00:00+01:00",
+ "modified_time": "2026-12-28T09:00:00+01:00",
+ "updated_time": "2026-12-28T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Kupní smlouva na auto: vzor pro rok 2027 | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Kupní smlouva na auto: vzor k okopírování, co opravdu znamená prodej bez záruky, jak ověřit auto a prodávajícího, jak bezpečně zaplatit a do kdy přepsat."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/kupni-smlouva-na-auto/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2026-12-28T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Kupní smlouva na auto: vzor a na co si dát pozor"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2026-12-28T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2026-12-28T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Kupní smlouva na auto: vzor pro rok 2027 | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Kupní smlouva na auto: vzor k okopírování, co opravdu znamená prodej bez záruky, jak ověřit auto a prodávajícího, jak bezpečně zaplatit a do kdy přepsat."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Kupní smlouva na auto: vzor a na co si dát pozor",
+  "h1": "Kupní smlouva na auto: vzor a na co si dát pozor",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2026-12-28T09:00:00+01:00\">28. 12. 2026</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>6 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg 1024w, /wp-content/uploads/2026/12/kupni-smlouva-na-auto-768x512.jpg 768w, /wp-content/uploads/2026/12/kupni-smlouva-na-auto-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Prodávající předává kupujícímu klíče od auta a podávají si ruce"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"v4-sekce v5-telo\"><article class=\"v4-obal v4-uzky v4-obsah\"><div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 28. 12. 2026</strong> proti občanskému zákoníku (zákon č. 89/2012 Sb.) a zákonu č. 56/2001 Sb. Vzor je určený pro prodej mezi dvěma soukromými osobami.</div><p class=\"wp-block-paragraph\">Kupní smlouva na auto má mít <strong>přesné údaje obou stran, VIN, stav tachometru, cenu, popis známých vad a datum s hodinou předání</strong>. Sepište ji ve dvou výtiscích, i když ji zákon mezi soukromými osobami v písemné podobě nevyžaduje. Bez papíru se po půl roce těžko dokazuje, co kdo komu slíbil.</p><h2 class=\"wp-block-heading\" id=\"vzor-kupni-smlouvy\">Kupní smlouva na auto: vzor</h2><div style=\"border:1px solid #D5E0DB;border-radius:14px;padding:18px 20px;margin:0 0 20px;background:#fff\"><p class=\"wp-block-paragraph\"><strong>Kupní smlouva o prodeji motorového vozidla</strong></p><p class=\"wp-block-paragraph\"><strong>Prodávající:</strong> jméno, datum narození, adresa, číslo občanského průkazu, telefon<br><strong>Kupující:</strong> jméno, datum narození, adresa, číslo občanského průkazu, telefon</p><p class=\"wp-block-paragraph\"><strong>1. Vozidlo.</strong> Tovární značka a typ, VIN, registrační značka, datum první registrace, barva, palivo. Stav tachometru při předání: … km.</p><p class=\"wp-block-paragraph\"><strong>2. Cena.</strong> Kupní cena je … Kč (slovy …). Kupující ji zaplatí převodem na účet č. … nejpozději při předání vozidla. / Kupující ji zaplatil v hotovosti při podpisu, prodávající podpisem potvrzuje převzetí.</p><p class=\"wp-block-paragraph\"><strong>3. Prohlášení prodávajícího.</strong> Prodávající je výlučným vlastníkem vozidla. Na vozidle nevázne zástavní právo, leasing, úvěr ani exekuce. Stav tachometru podle vědomí prodávajícího odpovídá / neodpovídá skutečně najetým kilometrům.</p><p class=\"wp-block-paragraph\"><strong>4. Stav vozidla.</strong> Prodávající upozornil kupujícího na tyto vady: … Vozidlo bylo / nebylo havarované: … Kupující si vozidlo prohlédl a vyzkoušel při jízdě.</p><p class=\"wp-block-paragraph\"><strong>5. Předání.</strong> Vozidlo bylo předáno dne … v … hodin. Kupující převzal: … ks klíčů, osvědčení o registraci, technický průkaz, servisní knihu, sadu kol. Tímto okamžikem přechází na kupujícího vlastnické právo i nebezpečí škody.</p><p class=\"wp-block-paragraph\"><strong>6. Přepis.</strong> Smluvní strany podají žádost o zápis změny vlastníka společně dne … na úřadě v … Správní poplatek zaplatí …</p><p class=\"wp-block-paragraph\">V … dne …</p><p class=\"wp-block-paragraph\">Podpis prodávajícího: … Podpis kupujícího: …</p></div><p class=\"wp-block-paragraph\">Dopište hodinu předání. Podle ní se pozná, čí je pokuta za rychlost nebo škoda z toho dne.</p><h2 class=\"wp-block-heading\" id=\"jak-overit-auto\">Co si kupující ověří před podpisem</h2><ul class=\"wp-block-list\"><li><strong>VIN</strong> na karoserii se shoduje s doklady. Když je štítek poškozený nebo přelepený, od koupě odejděte.</li><li><strong>Prodávající</strong> je v dokladech zapsaný jako vlastník. Pokud ne, chtějte plnou moc od vlastníka.</li><li><strong>Najeté kilometry</strong> z technických prohlídek zjistíte podle VIN v státní kontrole tachometru. Rozdíl proti budíkům ihned řešte.</li><li><strong>Zástava a leasing.</strong> Zástavní právo k autu bývá v Rejstříku zástav u Notářské komory. Leasingované auto patří leasingové společnosti, ne člověku, který s ním jezdí.</li><li><strong>Exekuce a insolvence</strong> prodávajícího. Insolvenční rejstřík je zdarma, exekuce popisuje článek o <a href=\"/exekucni-rejstrik/\">rejstříku exekucí</a>.</li></ul><h2 class=\"wp-block-heading\" id=\"bez-zaruky\">Bez záruky a „jak stojí a leží“: co opravdu platí</h2><p class=\"wp-block-paragraph\">Větou „prodáno bez záruky“ se prodávající své odpovědnosti nezbaví. Zákon říká, že k ujednání, kterým prodávající předem omezí své povinnosti z vadného plnění, se nepřihlíží. Kupující se svých práv může předem vzdát sám, a to jen písemně.</p><p class=\"wp-block-paragraph\">Formulace „jak stojí a leží“ má v zákoně vlastní pravidlo: vady jdou k tíži kupujícího. Neplatí to, když auto nemá vlastnost, o které prodávající prohlásil, že ji má. Jestli jde tahle věta použít i na jedno konkrétní auto, bývá sporné, protože zákon ji spojuje s prodejem úhrnkem. Nespoléhejte na ni.</p><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Situace</th><th>Jak to většinou dopadne</th></tr></thead><tbody><tr><td>Vada je vypsaná ve smlouvě</td><td>kupující ji reklamovat nemůže, věděl o ní</td></tr><tr><td>Vada byla vidět na první pohled</td><td>jde k tíži kupujícího, pokud ho prodávající neujistil, že auto je bez vad</td></tr><tr><td>Prodávající vadu znal a zamlčel</td><td>odpovídá za ni, ať je ve smlouvě napsané cokoli</td></tr><tr><td>Skrytá vada, o které nevěděl ani prodávající</td><td>kupující ji musí oznámit bez zbytečného odkladu, nejpozději do dvou let od převzetí</td></tr><tr><td>Auto se opotřebilo běžným ježděním po koupi</td><td>není to vada, platí kupující</td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Pro prodávajícího z toho plyne jednoduchá rada: vypište všechno, co víte. Seznam vad ve smlouvě vás chrání líp než jakákoli doložka.</p><h2 class=\"wp-block-heading\" id=\"bazar-nebo-soukromnik\">Koupě od firmy je jiná</h2><p class=\"wp-block-paragraph\">Když kupujete jako spotřebitel od autobazaru nebo jiné firmy, můžete vytknout vadu, která se projeví do dvou let. U ojetého auta se dá tahle doba smlouvou zkrátit, nejméně však na jeden rok. Pozor na bazary, které auto jen zprostředkují. Ve smlouvě je pak prodávajícím soukromá osoba a výhodnější pravidla neplatí.</p><h2 class=\"wp-block-heading\" id=\"jak-zaplatit\">Jak bezpečně zaplatit</h2><ol class=\"wp-block-list\"><li>Nejjistější je převod v bance nebo okamžitá platba při předání. Prodávající vidí peníze na účtu a teprve potom dá klíče.</li><li>Hotovost jde použít jen do 270 000 Kč za den. Dražší auto musíte zaplatit převodem.</li><li>Zálohu dávejte jen proti potvrzení s datem, částkou, VIN a podmínkou, kdy se vrací.</li><li>Neplaťte předem za auto, které jste neviděli. Podvodníci rádi posílají odkaz na falešného dopravce.</li></ol><p class=\"wp-block-paragraph\">Pokud si na auto půjčujete, mějte úvěr schválený dřív, než podepíšete smlouvu. Porovnat můžete <a href=\"/uvery/autopujcka/\">půjčky na auto</a> nebo si spočítat, <a href=\"/kolik-si-pujcit-podle-prijmu/\">kolik si půjčit podle příjmu</a>. U operativního leasingu auto nekupujete vůbec, rozdíl vysvětluje článek <a href=\"/operativni-leasing-vs-uver-na-auto-2026/\">operativní leasing, nebo úvěr</a>.</p><h2 class=\"wp-block-heading\" id=\"po-podpisu\">Co udělat po podpisu</h2><ul class=\"wp-block-list\"><li><strong>Přepis v registru</strong> do 10 pracovních dnů. Poplatek za osobní auto je 800 Kč, za zmeškání hrozí pokuta až 50 000 Kč.</li><li>Kdo nemůže přijít, pošle <a href=\"/plna-moc-k-prepisu-vozidla/\">plnou moc k přepisu vozidla</a> s ověřeným podpisem.</li><li><strong>Prodávající</strong> <a href=\"/jak-zrusit-povinne-ruceni-pri-prodeji-auta/\">zruší povinné ručení</a> a pojišťovně pošle kopii smlouvy.</li><li><strong>Kupující</strong> si sjedná vlastní povinné ručení ještě před první jízdou.</li><li>Oba si smlouvu schovají. Prodávající ji bude potřebovat, kdyby kupující auto nepřepsal.</li></ul><p class=\"wp-block-paragraph\">Prodáváte auto na náhradní díly? Napište do smlouvy, že vozidlo není určené k provozu, a přepište ho také. Dokud jste v registru jako vlastník vy, chodí obsílky vám.</p><p class=\"wp-block-paragraph\"><em>Zdroje: <a href=\"https://www.zakonyprolidi.cz/cs/2012-89\" rel=\"nofollow noopener\" target=\"_blank\">občanský zákoník</a>, § 1916 až 1918, § 2103, § 2112, § 2165 a § 2168, <a href=\"https://www.zakonyprolidi.cz/cs/2001-56\" rel=\"nofollow noopener\" target=\"_blank\">zákon č. 56/2001 Sb.</a>, § 8 a § 83, a <a href=\"https://www.zakonyprolidi.cz/cs/2004-254\" rel=\"nofollow noopener\" target=\"_blank\">zákon o omezení plateb v hotovosti</a>. Stav k 28. 12. 2026. Článek nenahrazuje právní radu.</em></p><h2 class=\"wp-block-heading\" id=\"caste-otazky\">Časté otázky</h2><h3 class=\"wp-block-heading\">Musí být podpisy na kupní smlouvě na auto ověřené?</h3><p class=\"wp-block-paragraph\">Ne. Ověřený podpis zákon vyžaduje na plné moci k přepisu, ne na kupní smlouvě. Dobrovolné ověření ale může pomoct, kdyby se někdo později hádal o datum nebo pravost podpisu.</p><h3 class=\"wp-block-heading\">Platí kupní smlouva na auto psaná rukou?</h3><p class=\"wp-block-paragraph\">Ano. Důležité je, aby byla čitelná, měla údaje obou stran, VIN, cenu a podpisy.</p><h3 class=\"wp-block-heading\">Stačí jednoduchá kupní smlouva na jednu stránku?</h3><p class=\"wp-block-paragraph\">Ano, pokud obsahuje strany, vozidlo s VIN, cenu, tachometr, známé vady a čas předání. Délka smlouvy nikoho nechrání, chrání konkrétní údaje.</p><h3 class=\"wp-block-heading\">Můžu auto vrátit do 14 dnů?</h3><p class=\"wp-block-paragraph\">Při osobní koupi ne. Čtrnáctidenní lhůta platí pro spotřebitele u smluv uzavřených na dálku nebo mimo obchodní prostory podnikatele, ne při prodeji mezi soukromými osobami.</p><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Musí být podpisy na kupní smlouvě na auto ověřené?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ne. Ověřený podpis zákon vyžaduje na plné moci k přepisu, ne na kupní smlouvě. Dobrovolné ověření ale může pomoct, kdyby se někdo později hádal o datum nebo pravost podpisu.\"}}, {\"@type\": \"Question\", \"name\": \"Platí kupní smlouva na auto psaná rukou?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ano. Důležité je, aby byla čitelná, měla údaje obou stran, VIN, cenu a podpisy.\"}}, {\"@type\": \"Question\", \"name\": \"Stačí jednoduchá kupní smlouva na jednu stránku?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ano, pokud obsahuje strany, vozidlo s VIN, cenu, tachometr, známé vady a čas předání. Délka smlouvy nikoho nechrání, chrání konkrétní údaje.\"}}, {\"@type\": \"Question\", \"name\": \"Můžu auto vrátit do 14 dnů?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Při osobní koupi ne. Čtrnáctidenní lhůta platí pro spotřebitele u smluv uzavřených na dálku nebo mimo obchodní prostory podnikatele, ne při prodeji mezi soukromými osobami.\"}}]}</script><p class=\"wp-block-paragraph\"><em>Foto: Antoni Shkraba, <a href=\"https://www.pexels.com/photo/a-person-giving-a-car-key-to-another-person-while-shaking-his-hands-7144207/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p><p class=\"wp-block-paragraph\"><strong>Souvisí s penězi:</strong> Než si na auto půjčíte, spočítejte si splátku v <a href=\"/kalkulacka-pujcky/\">kalkulačce půjčky</a>.</p></article></div>",
+ "wp": {
+  "type": "posts",
+  "id": 96048,
+  "slug": "kupni-smlouva-na-auto",
+  "date": "2026-12-28T09:00:00",
+  "modified": "2026-12-28T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Kupní smlouva na auto: vzor a na co si dát pozor",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg",
+   "alt": "Prodávající předává kupujícímu klíče od auta a podávají si ruce",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2026/12/kupni-smlouva-na-auto-768x512.jpg"
+   }
+  }
+ }
+}

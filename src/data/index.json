@@ -3708,5 +3708,25 @@
 "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "modified": "2026-12-25T09:00:00+01:00",
 "date": "2026-12-25T09:00:00+01:00"
+},
+{
+"path": "/plna-moc-k-prepisu-vozidla/",
+"file": "plna-moc-k-prepisu-vozidla.json",
+"kind": "post",
+"title": "Plná moc k přepisu vozidla: vzor 2027 | Úvěrko",
+"h1": "Plná moc k přepisu vozidla: vzor a ověření podpisu",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-28T09:00:00+01:00",
+"date": "2026-12-28T09:00:00+01:00"
+},
+{
+"path": "/kupni-smlouva-na-auto/",
+"file": "kupni-smlouva-na-auto.json",
+"kind": "post",
+"title": "Kupní smlouva na auto: vzor pro rok 2027 | Úvěrko",
+"h1": "Kupní smlouva na auto: vzor a na co si dát pozor",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2026-12-28T09:00:00+01:00",
+"date": "2026-12-28T09:00:00+01:00"
 }
 ]
