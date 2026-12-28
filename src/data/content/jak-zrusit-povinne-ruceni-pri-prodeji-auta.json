@@ -1,0 +1,8 @@
+{
+ "replace": [
+  {
+   "find": "Kupní smlouva je základním dokladem, který potvrzuje,",
+   "html": "<a href=\"/kupni-smlouva-na-auto/\">Kupní smlouva na auto</a> je základním dokladem, který potvrzuje,"
+  }
+ ]
+}
