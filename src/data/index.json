@@ -3728,5 +3728,15 @@
 "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "modified": "2026-12-28T09:00:00+01:00",
 "date": "2026-12-28T09:00:00+01:00"
+},
+{
+"path": "/cestovni-nahrady-2027/",
+"file": "cestovni-nahrady-2027.json",
+"kind": "post",
+"title": "Cestovní náhrady 2027: kalkulačka, stravné a 6 Kč za km | Úvěrko",
+"h1": "Cestovní náhrady 2027: kalkulačka, stravné a sazba 6 Kč za km",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"modified": "2027-01-01T09:00:00+01:00",
+"date": "2027-01-01T09:00:00+01:00"
 }
 ]

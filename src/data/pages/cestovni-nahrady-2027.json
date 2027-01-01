@@ -1,0 +1,310 @@
+{
+ "path": "/cestovni-nahrady-2027/",
+ "kind": "post",
+ "title": "Cestovní náhrady 2027: kalkulačka, stravné a 6 Kč za km | Úvěrko",
+ "description": "Cestovní náhrady 2027 podle vyhlášky 301/2026 Sb.: sazba 6 Kč za km, stravné 162–385 Kč, benzín 39,70 Kč, nafta 44,90 Kč. Kalkulačka pracovní cesty autem.",
+ "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+ "canonical": "/cestovni-nahrady-2027/",
+ "og_image": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg",
+ "og_type": "article",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://uverko.cz/#organization",
+     "name": "Úvěrko",
+     "url": "https://uverko.cz",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/#logo",
+      "url": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "contentUrl": "https://uverko.cz/wp-content/uploads/2026/06/uverko-logo-dark.png",
+      "caption": "Úvěrko",
+      "inLanguage": "cs",
+      "width": "558",
+      "height": "200"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://uverko.cz/#website",
+     "url": "https://uverko.cz",
+     "name": "Úvěrko",
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg",
+     "url": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg",
+     "width": "1024",
+     "height": "683",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://uverko.cz/cestovni-nahrady-2027/#webpage",
+     "url": "https://uverko.cz/cestovni-nahrady-2027/",
+     "name": "Cestovní náhrady 2027: kalkulačka, stravné a 6 Kč za km | Úvěrko",
+     "datePublished": "2027-01-01T09:00:00+01:00",
+     "dateModified": "2027-01-01T09:00:00+01:00",
+     "isPartOf": {
+      "@id": "https://uverko.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://uverko.cz/author/admin/",
+     "name": "Jan",
+     "url": "https://uverko.cz/author/admin/",
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "url": "https://uverko.cz/wp-content/uploads/2024/12/Jan-100x100.jpg",
+      "caption": "Jan",
+      "inLanguage": "cs"
+     },
+     "sameAs": [
+      "https://uverko.cz"
+     ],
+     "worksFor": {
+      "@id": "https://uverko.cz/#organization"
+     }
+    },
+    {
+     "@type": "BlogPosting",
+     "headline": "Cestovní náhrady 2027: kalkulačka, stravné a 6 Kč za km | Úvěrko",
+     "keywords": "Cestovní náhrady 2027: kalkulačka, stravné a sazba 6 Kč za km",
+     "datePublished": "2027-01-01T09:00:00+01:00",
+     "dateModified": "2027-01-01T09:00:00+01:00",
+     "articleSection": "Kalkulačka",
+     "author": {
+      "@id": "https://uverko.cz/author/admin/",
+      "name": "Jan"
+     },
+     "publisher": {
+      "@id": "https://uverko.cz/#organization"
+     },
+     "description": "Cestovní náhrady 2027 podle vyhlášky 301/2026 Sb.: sazba 6 Kč za km, stravné 162–385 Kč, benzín 39,70 Kč, nafta 44,90 Kč. Kalkulačka pracovní cesty autem.",
+     "name": "Cestovní náhrady 2027: kalkulačka, stravné a 6 Kč za km | Úvěrko",
+     "@id": "https://uverko.cz/cestovni-nahrady-2027/#richSnippet",
+     "isPartOf": {
+      "@id": "https://uverko.cz/cestovni-nahrady-2027/#webpage"
+     },
+     "image": {
+      "@id": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg"
+     },
+     "inLanguage": "cs",
+     "mainEntityOfPage": {
+      "@id": "https://uverko.cz/cestovni-nahrady-2027/#webpage"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Úvod",
+     "item": "https://uverko.cz/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Novinky",
+     "item": "https://uverko.cz/novinky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cestovní náhrady 2027: kalkulačka, stravné a sazba 6 Kč za km",
+     "item": "https://uverko.cz/cestovni-nahrady-2027/"
+    }
+   ]
+  }
+ ],
+ "published_time": "2027-01-01T09:00:00+01:00",
+ "modified_time": "2027-01-01T09:00:00+01:00",
+ "updated_time": "2027-01-01T09:00:00+01:00",
+ "social": [
+  [
+   "property",
+   "og:locale",
+   "cs_CZ"
+  ],
+  [
+   "property",
+   "og:type",
+   "article"
+  ],
+  [
+   "property",
+   "og:title",
+   "Cestovní náhrady 2027: kalkulačka, stravné a 6 Kč za km | Úvěrko"
+  ],
+  [
+   "property",
+   "og:description",
+   "Cestovní náhrady 2027 podle vyhlášky 301/2026 Sb.: sazba 6 Kč za km, stravné 162–385 Kč, benzín 39,70 Kč, nafta 44,90 Kč. Kalkulačka pracovní cesty autem."
+  ],
+  [
+   "property",
+   "og:url",
+   "https://uverko.cz/cestovni-nahrady-2027/"
+  ],
+  [
+   "property",
+   "og:site_name",
+   "Úvěrko"
+  ],
+  [
+   "property",
+   "article:section",
+   "Kalkulačka"
+  ],
+  [
+   "property",
+   "og:updated_time",
+   "2027-01-01T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "og:image",
+   "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:secure_url",
+   "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg"
+  ],
+  [
+   "property",
+   "og:image:width",
+   "1024"
+  ],
+  [
+   "property",
+   "og:image:height",
+   "683"
+  ],
+  [
+   "property",
+   "og:image:alt",
+   "Cestovní náhrady 2027: kalkulačka, stravné a sazba 6 Kč za km"
+  ],
+  [
+   "property",
+   "og:image:type",
+   "image/jpeg"
+  ],
+  [
+   "property",
+   "article:published_time",
+   "2027-01-01T09:00:00+01:00"
+  ],
+  [
+   "property",
+   "article:modified_time",
+   "2027-01-01T09:00:00+01:00"
+  ],
+  [
+   "name",
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "name",
+   "twitter:title",
+   "Cestovní náhrady 2027: kalkulačka, stravné a 6 Kč za km | Úvěrko"
+  ],
+  [
+   "name",
+   "twitter:description",
+   "Cestovní náhrady 2027 podle vyhlášky 301/2026 Sb.: sazba 6 Kč za km, stravné 162–385 Kč, benzín 39,70 Kč, nafta 44,90 Kč. Kalkulačka pracovní cesty autem."
+  ],
+  [
+   "name",
+   "twitter:image",
+   "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg"
+  ],
+  [
+   "name",
+   "twitter:label1",
+   "Napsal/a"
+  ],
+  [
+   "name",
+   "twitter:data1",
+   "Jan"
+  ],
+  [
+   "name",
+   "twitter:label2",
+   "Doba čtení"
+  ],
+  [
+   "name",
+   "twitter:data2",
+   "3 minuty"
+  ]
+ ],
+ "scripts": [],
+ "hero": {
+  "kicker": "Kalkulačka",
+  "kicker_href": "/category/kalkulacka/",
+  "h1_html": "Cestovní náhrady 2027: kalkulačka, stravné a sazba 6 Kč za km",
+  "h1": "Cestovní náhrady 2027: kalkulačka, stravné a sazba 6 Kč za km",
+  "perex_html": "",
+  "facts": [],
+  "meta_html": "<span>Aktualizováno <time datetime=\"2027-01-01T09:00:00+01:00\">1. 1. 2027</time></span><span>Autor <a href=\"/author/admin/\" rel=\"author\">Jan</a></span><span>4 min čtení</span>",
+  "extra_html": "",
+  "variant": "v5-pas--clanek"
+ },
+ "has_comments": false,
+ "featured": {
+  "src": "/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg",
+  "srcset": "/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg 1024w, /wp-content/uploads/2027/01/cestovni-nahrady-2027-768x512.jpg 768w, /wp-content/uploads/2027/01/cestovni-nahrady-2027-300x200.jpg 300w",
+  "width": "1024",
+  "height": "683",
+  "alt": "Muž v bílé košili řídí auto"
+ },
+ "sidebar_html": "<aside aria-labelledby=\"v4-bok-nadpis\" class=\"v4-bok\"><div class=\"v4-bok-top\"><h2 id=\"v4-bok-nadpis\">Nejnižší RPSN právě teď</h2><ol><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/moneta-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/moneta-pujcka/\">MONETA</a><small>RPSN 4,99 %</small></span><a class=\"uverko-btn-green\" href=\"/moneta-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/raiffeisenbank-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/raiffeisenbank-pujcka/\">Raiffeisenbank</a><small>RPSN 5,00 %</small></span><a class=\"uverko-btn-green\" href=\"/raiffeisenbank-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/komercni-banka-pujcka.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/komercni-banka-pujcka/\">Komerční banka</a><small>RPSN 5,13 %</small></span><a class=\"uverko-btn-green\" href=\"/kb\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li><li><img alt=\"\" height=\"32\" loading=\"lazy\" src=\"/img/loga/zonky.webp\" width=\"80\"/><span class=\"v4-bok-jmeno\"><a href=\"/pujcky/zonky/\">Zonky</a><small>RPSN 7,25 %</small></span><a class=\"uverko-btn-green\" href=\"/zonky-cz\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Přejít<svg aria-hidden=\"true\" class=\"uv-i\" focusable=\"false\"><use href=\"#uv-sipka-vpravo\"></use></svg></a></li></ol><a class=\"v4-odkaz-sipka\" href=\"/srovnani-pujcek/\">Celé srovnání</a></div><div class=\"v4-bok-banner\"><span>Reklama</span><a href=\"/rb-chytry-ucet\" target=\"_top\"><img alt=\"\" height=\"250\" loading=\"lazy\" src=\"https://doc.ehub.cz/b/dbec5fd9/d67b617a.jpg\" title=\"\" width=\"300\"/></a><img alt=\"\" height=\"1\" src=\"https://ehub.cz/system/scripts/imp.php?a_aid=052443b7&amp;a_bid=d67b617a\" style=\"border:0\" width=\"1\"/></div></aside>",
+ "body_html": "<div class=\"uverko-overeno\" style=\"border-left:3px solid #2b6cb0;background:#f4f8ff;padding:10px 14px;margin:0 0 18px;font-size:.9em;color:#2d3748;border-radius:4px\"><strong>Ověřeno 1. 1. 2027</strong> proti zákoníku práce (§ 157, 158, 163 a 176), zákonu o daních z příjmů (§ 6 odst. 7) a vyhlášce MPSV č. 301/2026 Sb. o cestovních náhradách pro rok 2027, účinné od 1. 1. 2027.</div><p class=\"wp-block-paragraph\">Cestovní náhrady jsou peníze, které zaměstnavatel platí za pracovní cestu: jízdné nebo jízdu vlastním autem, stravné a další výdaje. Od 1. ledna 2027 platí nové sazby: <strong>6 Kč za kilometr</strong> jízdy osobním autem, stravné <strong>162, 245 nebo 385 Kč</strong> za den podle délky cesty a nové průměrné ceny pohonných hmot. Kalkulačka spočítá, kolik vám má zaměstnavatel za cestu proplatit.</p><div class=\"hyk\"><div class=\"hyk-form\"><div class=\"hyk-row\"><label for=\"k10c-km\">Ujeté kilometry<small>celkem tam i zpět; bez auta nechte prázdné</small></label><input id=\"k10c-km\" inputmode=\"decimal\" placeholder=\"např. 200\"></div><div class=\"hyk-row\"><label for=\"k10c-spotreba\">Spotřeba vozidla<small>l/100 km (u elektromobilu kWh/100 km), podle technického průkazu</small></label><input id=\"k10c-spotreba\" inputmode=\"decimal\" placeholder=\"např. 6,5\"></div><div class=\"hyk-row\"><label for=\"k10c-palivo\">Palivo</label><select id=\"k10c-palivo\"><option value=\"b95\">benzín 95</option><option value=\"b98\">benzín 98</option><option value=\"nafta\">nafta</option><option value=\"el\">elektřina</option></select></div><div class=\"hyk-row\"><label for=\"k10c-cena\">Vaše cena paliva (Kč)<small>podle dokladu o nákupu; prázdné = průměrná cena z vyhlášky</small></label><input id=\"k10c-cena\" inputmode=\"decimal\" placeholder=\"volitelné\"></div><div class=\"hyk-row\"><label for=\"k10c-dny\">Počet dnů cesty<small>kalendářní dny, za které vzniká stravné</small></label><input id=\"k10c-dny\" inputmode=\"numeric\" value=\"1\"></div><div class=\"hyk-row\"><label for=\"k10c-pasmo\">Délka cesty za den</label><select id=\"k10c-pasmo\"><option value=\"0\">5 až 12 hodin</option><option value=\"1\">více než 12 do 18 hodin</option><option value=\"2\">více než 18 hodin</option></select></div><div class=\"hyk-row\"><label for=\"k10c-jidla\">Jídla zdarma za den<small>snídaně, oběd, večeře, na které nepřispíváte</small></label><select id=\"k10c-jidla\"><option value=\"0\">žádné</option><option value=\"1\">1 jídlo</option><option value=\"2\">2 jídla</option><option value=\"3\">3 jídla</option></select></div><div class=\"hyk-row\"><label for=\"k10c-rok\">Rok</label><select id=\"k10c-rok\"><option value=\"2027\">2027</option><option value=\"2026\">2026</option></select></div> <button id=\"k10c-go\" class=\"uverko-btn-green\" type=\"button\">Spočítat náhrady</button></div><div id=\"k10c-out\" class=\"hyk-out\" hidden> <span class=\"hyk-label\">Celkem k proplacení</span><strong id=\"k10c-val\"></strong><div id=\"k10c-grid\" class=\"hyk-grid\"></div><div id=\"k10c-hlas\" class=\"hyk-hlas\"></div><div id=\"k10c-err\" class=\"hyk-err\"></div></div></div><script defer src=\"/js/kalk-2027.js?v=9\"></script><h2 class=\"wp-block-heading\" id=\"sazby-2027\">Sazby cestovních náhrad v roce 2027</h2><div class=\"v4-tabulka-obal\"><table><thead><tr><th>Položka</th><th>2026</th><th>2027</th></tr></thead><tbody><tr><td>Základní náhrada za 1 km, osobní auto</td><td>5,90 Kč</td><td><strong>6,00 Kč</strong></td></tr><tr><td>Základní náhrada za 1 km, motocykl a tříkolka</td><td>1,60 Kč</td><td>1,60 Kč</td></tr><tr><td>Stravné, cesta 5 až 12 hodin <small>(nejméně / nejvýš bez daně)</small></td><td>155 / 185 Kč</td><td><strong>162 / 192 Kč</strong></td></tr><tr><td>Stravné, cesta nad 12 do 18 hodin</td><td>236 / 284 Kč</td><td><strong>245 / 296 Kč</strong></td></tr><tr><td>Stravné, cesta nad 18 hodin</td><td>370 / 442 Kč</td><td><strong>385 / 460 Kč</strong></td></tr><tr><td>Benzín 95, průměrná cena za litr</td><td>41,80 Kč</td><td><strong>39,70 Kč</strong></td></tr><tr><td>Benzín 98, průměrná cena za litr</td><td>39,00 Kč</td><td><strong>43,30 Kč</strong></td></tr><tr><td>Nafta, průměrná cena za litr</td><td>44,50 Kč</td><td><strong>44,90 Kč</strong></td></tr><tr><td>Elektřina, průměrná cena za kWh</td><td>7,20 Kč</td><td><strong>6,50 Kč</strong></td></tr></tbody></table></div><p class=\"wp-block-paragraph\">Sazby každý rok stanoví vyhláška Ministerstva práce a sociálních věcí; pro rok 2027 je to vyhláška č. 301/2026 Sb. ze dne 22. 12. 2026. V roce 2026 se ceny pohonných hmot měnily i během roku (nafta od 1. 6., benzín 95 od 1. 10. 2026, vyhlášky č. 78/2026 a 175/2026 Sb.), proto je u roku 2026 poslední platná hodnota. Stravné „nejméně“ je zákonné minimum (§ 163 zákoníku práce), stravné „nejvýš bez daně“ je horní hranice podle § 176.</p><h2 class=\"wp-block-heading\" id=\"jizda-vlastnim-autem\">Jak se počítá jízda vlastním autem</h2><p class=\"wp-block-paragraph\">Když zaměstnanec na žádost zaměstnavatele použije vlastní auto, má za každý kilometr nárok na dvě věci: <strong>základní náhradu</strong> (nejméně 6 Kč u osobního auta) a <strong>náhradu za spotřebované pohonné hmoty</strong> (§ 157 zákoníku práce).</p><ul class=\"wp-block-list\"><li>Spotřebu vezme zaměstnavatel z technického průkazu nebo osvědčení o registraci, a to pro kombinovaný provoz.</li><li>Cenu paliva prokážete dokladem o nákupu, který souvisí s cestou. Jen když ji neprokážete, použije se průměrná cena z vyhlášky.</li><li>Při jízdě s přívěsem se základní náhrada zvyšuje nejméně o 15 %, u nákladních aut, autobusů a traktorů je nejméně dvojnásobná.</li><li>Za služební auto od zaměstnavatele se základní náhrada ani náhrada za palivo neplatí.</li><li>Použijete-li vlastní auto jen se souhlasem zaměstnavatele místo hromadné dopravy (ne na jeho žádost), proplatí se jen cena jízdenky.</li></ul><h3 class=\"wp-block-heading\">Příklad</h3><p class=\"wp-block-paragraph\">Cesta vlastním autem na 200 km, spotřeba 6,5 l/100 km, benzín 95 s průměrnou cenou 39,70 Kč. Základní náhrada: 200 × 6 = 1 200 Kč. Palivo: 13 l × 39,70 Kč = 516,10 Kč. Za jízdu dostanete <strong>1 716,10 Kč</strong>. Jedete-li na jeden den déle než 12 hodin, přidá se stravné nejméně 245 Kč a celkem je to <strong>1 961,10 Kč</strong>.</p><h2 class=\"wp-block-heading\" id=\"stravne\">Stravné na pracovní cestě</h2><p class=\"wp-block-paragraph\">Stravné náleží za každý kalendářní den pracovní cesty podle toho, jak dlouho cesta trvá. Zaměstnavatel nesmí dát méně než zákonné minimum. Může dát víc, ale <strong>bez daně jen do horní hranice</strong>; vyšší náhrady, než umožňuje zákoník práce, jsou pro zaměstnance zdanitelný příjem (§ 6 odst. 7 zákona o daních z příjmů).</p><ul class=\"wp-block-list\"><li><strong>Jídlo zdarma:</strong> dostanete-li během cesty snídani, oběd nebo večeři, na kterou nepřispíváte, stravné se za každé takové jídlo snižuje až o 70 % (cesta 5 až 12 hodin), o 35 % (nad 12 do 18 hodin) nebo o 25 % (nad 18 hodin).</li><li><strong>Cesta přes půlnoc:</strong> spadá-li cesta do dvou kalendářních dnů, posuzuje se podle toho, co je pro vás výhodnější (§ 163 zákoníku práce).</li></ul><p class=\"wp-block-paragraph\">Stravenkový paušál na běžné pracovní dny je něco jiného: řeší ho <a href=\"/stravenkovy-pausal/\">samostatná kalkulačka</a> a za jednu směnu se nedá kombinovat se stravným z pracovní cesty.</p><p class=\"wp-block-paragraph\"><em>Kalkulačka je orientační: počítá zákonná minima a hranice pro zaměstnance v soukromé sféře. Skutečnou výši určuje cestovní příkaz a vnitřní předpis zaměstnavatele.</em></p><p class=\"wp-block-paragraph\"><em>Foto: cottonbro studio, <a href=\"https://www.pexels.com/photo/4606350/\" rel=\"nofollow noopener\" target=\"_blank\">Pexels</a>.</em></p><div class=\"uverko-section\"><h2 id=\"caste-dotazy\">Časté dotazy</h2><div class=\"uverko-faq\"><details class=\"uverko-faq-item\"><summary>Kolik je sazba za km při cestě vlastním autem v roce 2027?</summary><p>Nejméně 6 Kč za kilometr u osobního auta (v roce 2026 5,90 Kč) a 1,60 Kč u motocyklu a tříkolky. K tomu se připočítává náhrada za spotřebované pohonné hmoty.</p></details><details class=\"uverko-faq-item\"><summary>Kolik je stravné na pracovní cestě v roce 2027?</summary><p>Nejméně 162 Kč při cestě 5 až 12 hodin, 245 Kč při cestě nad 12 do 18 hodin a 385 Kč při cestě nad 18 hodin. Bez daně lze dát nejvýš 192, 296 a 460 Kč. Stravné se počítá za každý kalendářní den.</p></details><details class=\"uverko-faq-item\"><summary>Jakou cenu benzínu a nafty zaměstnavatel použije?</summary><p>Cenu paliva prokazujete dokladem o nákupu. Jen když ji neprokážete, použije zaměstnavatel průměrnou cenu z vyhlášky pro rok 2027: benzín 95 39,70 Kč, benzín 98 43,30 Kč, nafta 44,90 Kč za litr a elektřina 6,50 Kč za kWh.</p></details><details class=\"uverko-faq-item\"><summary>Krátí se stravné, když mi zaměstnavatel dá jídlo zdarma?</summary><p>Ano. Za každé bezplatné jídlo (snídani, oběd, večeři) se stravné snižuje až o 70 % při cestě 5 až 12 hodin, o 35 % při cestě nad 12 do 18 hodin a o 25 % při cestě nad 18 hodin.</p></details><details class=\"uverko-faq-item\"><summary>Od kdy platí nové sazby cestovních náhrad?</summary><p>Od 1. ledna 2027. Vyhláška č. 301/2026 Sb. byla vyhlášena 22. prosince 2026 a nahrazuje sazby pro rok 2026.</p></details></div></div><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Kolik je sazba za km při cestě vlastním autem v roce 2027?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nejméně 6 Kč za kilometr u osobního auta (v roce 2026 5,90 Kč) a 1,60 Kč u motocyklu a tříkolky. K tomu se připočítává náhrada za spotřebované pohonné hmoty.\"}}, {\"@type\": \"Question\", \"name\": \"Kolik je stravné na pracovní cestě v roce 2027?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nejméně 162 Kč při cestě 5 až 12 hodin, 245 Kč při cestě nad 12 do 18 hodin a 385 Kč při cestě nad 18 hodin. Bez daně lze dát nejvýš 192, 296 a 460 Kč. Stravné se počítá za každý kalendářní den.\"}}, {\"@type\": \"Question\", \"name\": \"Jakou cenu benzínu a nafty zaměstnavatel použije?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cenu paliva prokazujete dokladem o nákupu. Jen když ji neprokážete, použije zaměstnavatel průměrnou cenu z vyhlášky pro rok 2027: benzín 95 39,70 Kč, benzín 98 43,30 Kč, nafta 44,90 Kč za litr a elektřina 6,50 Kč za kWh.\"}}, {\"@type\": \"Question\", \"name\": \"Krátí se stravné, když mi zaměstnavatel dá jídlo zdarma?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ano. Za každé bezplatné jídlo (snídani, oběd, večeři) se stravné snižuje až o 70 % při cestě 5 až 12 hodin, o 35 % při cestě nad 12 do 18 hodin a o 25 % při cestě nad 18 hodin.\"}}, {\"@type\": \"Question\", \"name\": \"Od kdy platí nové sazby cestovních náhrad?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Od 1. ledna 2027. Vyhláška č. 301/2026 Sb. byla vyhlášena 22. prosince 2026 a nahrazuje sazby pro rok 2026.\"}}]}</script>",
+ "wp": {
+  "type": "posts",
+  "id": 96049,
+  "slug": "cestovni-nahrady-2027",
+  "date": "2027-01-01T09:00:00",
+  "modified": "2027-01-01T09:00:00",
+  "parent": null,
+  "template": "",
+  "title": "Cestovní náhrady 2027: kalkulačka, stravné a sazba 6 Kč za km",
+  "categories": [
+   130
+  ],
+  "casino_category": null,
+  "excerpt": "",
+  "featured_media": {
+   "src": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg",
+   "alt": "Muž v bílé košili řídí auto",
+   "w": 1024,
+   "h": 683,
+   "sizes": {
+    "medium": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-300x200.jpg",
+    "large": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-1024x683.jpg",
+    "medium_large": "https://uverko.cz/wp-content/uploads/2027/01/cestovni-nahrady-2027-768x512.jpg"
+   }
+  }
+ }
+}
