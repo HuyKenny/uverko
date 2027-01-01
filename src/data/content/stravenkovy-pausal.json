@@ -2,7 +2,30 @@
  "insert": [
   {
    "before": "</ul><p class=\"uverko-sub\">",
-   "html": "<li><a href=\"/minimalni-mzda-2027/\">Minimální mzda 2027: 24 900 Kč a kolik je čistého</a></li>"
+   "html": "<li><a href=\"/minimalni-mzda-2027/\">Minimální mzda 2027: 24 900 Kč a kolik je čistého</a></li><li><a href=\"/cestovni-nahrady-2027/\">Cestovní náhrady 2027: kalkulačka, stravné a sazba 6 Kč za km</a></li>"
+  }
+ ],
+ "modified": "2027-01-01",
+ "subst": [
+  {
+   "from": "<strong>Ověřeno 13. 12. 2026</strong> proti zákonu o daních z příjmů (§ 6 odst. 9 písm. b) zákona č. 586/1992 Sb.), zákoníku práce (§ 176) a vyhlášce MPSV č. 573/2025 Sb. o stravném.",
+   "to": "<strong>Ověřeno 1. 1. 2027</strong> proti zákonu o daních z příjmů (§ 6 odst. 9 písm. b) zákona č. 586/1992 Sb.), zákoníku práce (§ 176) a vyhlášce MPSV č. 301/2026 Sb. o stravném pro rok 2027."
+  },
+  {
+   "from": "<tr><td>2027</td><td>vyhláška zatím nevyšla</td><td>129,50 Kč do vydání vyhlášky</td><td>2 590 Kč</td></tr>",
+   "to": "<tr><td>2027</td><td>192 Kč</td><td>134,40 Kč</td><td>2 688 Kč</td></tr>"
+  },
+  {
+   "from": "obvykle v prosinci. K 13. 12. 2026 vyhláška pro rok 2027 ještě nevyšla, proto kalkulačka počítá s limitem 129,50 Kč. Jakmile ministerstvo sazby zveřejní, částku upravíme.",
+   "to": "obvykle v prosinci. Sazby pro rok 2027 stanovila vyhláška č. 301/2026 Sb. ze dne 22. 12. 2026, účinná od 1. 1. 2027: stravné za 5 až 12 hodin je 162 až 192 Kč, limit paušálu je tedy 70 % ze 192 Kč, to je 134,40 Kč za směnu (o 4,90 Kč víc než v roce 2026). Při 20 směnách v měsíci to dělá 98 Kč navíc bez daně a odvodů."
+  },
+  {
+   "from": "Limit 129,50 Kč × 20 = 2 590 Kč je bez daně. Zbylých 410 Kč se zdaní, na účet z nich přijde asi 312 Kč. Celkem dostanete přibližně <strong>2 902 Kč</strong>.",
+   "to": "Limit 134,40 Kč × 20 = 2 688 Kč je bez daně. Zbylých 312 Kč se zdaní, na účet z nich přijde asi 229 Kč. Celkem dostanete přibližně <strong>2 917 Kč</strong>."
+  },
+  {
+   "from": "Do vydání vyhlášky o stravném pro rok 2027 platí limit 129,50 Kč za směnu, tedy 70 % ze 185 Kč. Nová hranice bude 70 % horní hranice stravného 5–12 hodin podle vyhlášky MPSV.",
+   "to": "V roce 2027 je limit 134,40 Kč za směnu, tedy 70 % ze 192 Kč (horní hranice stravného za 5 až 12 hodin podle vyhlášky MPSV č. 301/2026 Sb.). V roce 2026 to bylo 129,50 Kč."
   }
  ]
 }

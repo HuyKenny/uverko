@@ -1,0 +1,25 @@
+{
+ "modified": "2027-01-01",
+ "subst": [
+  {
+   "from": "která je pro rok 2026 <strong>14 102 Kč</strong> na dlužníka a 3 526 Kč",
+   "to": "která je pro rok 2027 <strong>14 778 Kč</strong> na dlužníka a 3 695 Kč"
+  },
+  {
+   "from": "Pro rok 2026 je to <strong>14 102 Kč</strong> na dlužníka a <strong>3 526 Kč</strong> na každou",
+   "to": "Pro rok 2027 je to <strong>14 778 Kč</strong> na dlužníka a <strong>3 695 Kč</strong> na každou"
+  },
+  {
+   "from": "Pro rok 2026 je to 14 102 Kč na dlužníka a 3 526 Kč na každou",
+   "to": "Pro rok 2027 je to 14 778 Kč na dlužníka a 3 695 Kč na každou"
+  },
+  {
+   "from": "Počítá se jako 85 % ze součtu",
+   "to": "Počítá se jako 90 % ze součtu"
+  },
+  {
+   "from": "Příjem nad 31 521 Kč měsíčně se sráží celý.",
+   "to": "Příjem nad 32 840 Kč měsíčně se sráží celý."
+  }
+ ]
+}

@@ -243,7 +243,8 @@
 		"title": "Pojištění.cz Recenze 2027 | Úvěrko"
 	},
 	"/rakouska-dalnicni-znamka-2026-kompletni-pruvodce-pro-ridice/": {
-		"description": "Rakouská dálniční známka 2026: ceny, digitální známka, platnost, kde ji koupit a pokuty. Vše, co potřebujete před cestou do Rakouska."
+		"title": "Rakouská dálniční známka 2027: ceny, digitální známka a platnost | Úvěrko",
+		"description": "Rakouská dálniční známka 2027 je jen digitální: roční 108,90 €, 10 dní 13,00 €, 1 den 9,80 €. Platnost, 18denní lhůta a pokuty."
 	},
 	"/vseobecne-obchodni-podminky/": {
 		"description": "Všeobecné obchodní podmínky webu Úvěrko.cz: práva a povinnosti provozovatele a uživatelů, odpovědnost za informace a odkazy na partnery."
@@ -388,7 +389,7 @@
 	},
 	"/kalkulacka-podpory-v-nezamestnanosti/": {
 		"title": "Podpora v nezaměstnanosti 2027: kalkulačka a výše | Úvěrko",
-		"description": "Kalkulačka podpory v nezaměstnanosti 2027: 80 % čistého výdělku první měsíce, pak 50 a 40 %, strop zhruba 40 306 Kč. Podpůrčí doba 5, 8 nebo 11 měsíců."
+		"description": "Kalkulačka podpory v nezaměstnanosti 2027: 80 % čistého výdělku první měsíce, pak 50 a 40 %, strop 40 307 Kč. Podpůrčí doba 5, 8 nebo 11 měsíců."
 	},
 	"/kalkulacka-invalidniho-duchodu/": {
 		"title": "Kalkulačka invalidního důchodu 2027: výpočet | Úvěrko",
@@ -404,7 +405,7 @@
 	},
 	"/nezabavitelna-castka/": {
 		"title": "Nezabavitelná částka 2027: kalkulačka a kolik vám musí zůstat | Úvěrko",
-		"description": "Nezabavitelná částka 2027 vychází orientačně na 14 646 Kč na dlužníka a 3 662 Kč na vyživovanou osobu (2026: 14 102 Kč). Kalkulačka srážek ze mzdy."
+		"description": "Nezabavitelná částka 2027 je 14 778 Kč na dlužníka a 3 695 Kč na vyživovanou osobu (2026: 14 102 Kč). Od ledna se počítá z 90 %. Kalkulačka srážek ze mzdy."
 	},
 	"/insolvencni-kalkulacka/": {
 		"title": "Insolvenční kalkulačka 2027: splátka v oddlužení | Úvěrko",
@@ -756,8 +757,12 @@
 		"title": "Revolvingový úvěr 2027: jak funguje a na co si dát pozor | Úvěrko",
 		"description": "Revolvingový úvěr: opakovaně čerpatelný úvěrový rámec a kreditní karta. Jak funguje, bezúročné období, rizika minimální splátky a kdy se vyplatí. Srovnání 2027."
 	},
+	"/stravenkovy-pausal/": {
+		"description": "Stravenkový paušál 2027: kolik může zaměstnavatel dát bez daně a odvodů, kdy na něj máte nárok a kolik dostanete za měsíc. Limit 134,40 Kč na směnu."
+	},
 	"/slovnik/": {
-		"title": "Finanční slovník 2027: pojmy o půjčkách a dluzích | Úvěrko"
+		"title": "Finanční slovník 2027: pojmy o půjčkách a dluzích | Úvěrko",
+		"description": "49 finančních pojmů vysvětlených tak, aby se podle nich dalo rozhodnout — RPSN, anuita, bonita, exekuce, LTV, zástavní právo. Částky pro rok 2027."
 	},
 	"/sporeni-pro-deti/": {
 		"title": "Spoření pro děti 2027: jak našetřit dítěti na start | Úvěrko"

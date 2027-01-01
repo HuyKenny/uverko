@@ -4,7 +4,7 @@
 //
 // New content since the migration lives apart from the snapshot, in src/data/content/<same name>.json:
 //   { "modified": "2026-12-10", "insert": [{ "before" | "after": "<exact HTML anchor>", "html": "…" }],
-//     "replace": [{ "find": "<exact HTML>", "html": "…" }], "faq": [{ "q": "…", "a": "…" }] }
+//     "replace": [{ "find": "<exact HTML>", "html": "…" }], "subst": [{ "from": "text", "to": "text" }], "faq": [{ "q": "…", "a": "…" }] }
 // Anchors and "find" strings must occur exactly once (the build fails otherwise); "replace" is for contextual
 // links (wrap a phrase of an existing paragraph in <a>) and small corrections. FAQ items go to the visible
 // accordion and to the page's inline FAQPage JSON-LD. "modified" may be omitted for link-only changes.
@@ -24,6 +24,7 @@ interface Content {
 	modified?: string;
 	insert?: { before?: string; after?: string; html: string }[];
 	replace?: { find: string; html: string }[];
+	subst?: { from: string; to: string }[]; // every occurrence (also the \u-escaped JSON-LD copies); must occur at least once
 	faq?: { q: string; a: string }[];
 }
 
@@ -81,6 +82,12 @@ function applyContent(main: string, c: Content, where: string): string {
 		const ld = JSON.parse(m[1]);
 		for (const f of c.faq) ld.mainEntity.push({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } });
 		main = main.slice(0, m.index) + `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` + main.slice(m.index + m[0].length);
+	}
+	for (const r of c.subst || []) {
+		if (!main.includes(r.from)) throw new Error(`content subst not found in ${where}: ${r.from.slice(0, 80)}`);
+		main = main.split(r.from).join(r.to);
+		const ef = jsonEsc(r.from);
+		if (ef !== r.from) main = main.split(ef).join(jsonEsc(r.to));
 	}
 	if (c.modified) {
 		// the visible "Aktualizováno" line of articles follows the real change date

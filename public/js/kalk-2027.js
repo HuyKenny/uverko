@@ -1,5 +1,5 @@
 /* Úvěrko — kalkulačky dávek, daní a srážek pro roky 2026 a 2027 (vlastní, bez externích widgetů).
-   Parametry ověřeny 13. 12. 2026: ČSSZ „Přehled nejdůležitějších údajů … v roce 2027“ (9. 12. 2026),
+   Parametry ověřeny 13. 12. 2026, nezabavitelná částka, stravné a podpora doplněny 1. 1. 2027 (NV 595/2006 Sb. ve znění platném od 2027, sdělení MPSV 284/2026 Sb., vyhláška 301/2026 Sb.): ČSSZ „Přehled nejdůležitějších údajů … v roce 2027“ (9. 12. 2026),
    Finanční správa (paušální daň 2027, 3. 12. 2026), vláda (minimální mzda 2027), ČSÚ (průměrná mzda
    1.–3. čtvrtletí 2026), zákony 586/1992, 589/1992, 155/1995, 117/1995, 435/2004, 110/2006 Sb. a NV 595/2006 Sb. */
 (function () {
@@ -8,18 +8,18 @@
 		2026: {
 			prumer: 48967, minMzda: 22400, hranice: [1633, 2449, 4897], zakl: 4900,
 			sleva: 2570, student: 0, inv12: 210, inv3: 420, ztpp: 1345, deti: [1267, 1860, 2320],
-			nzBase: 16590, nzNote: ''
+			nzBase: 16590, nzKoef: 0.85, nzHor: 1.9, nzNote: ''
 		},
 		2027: {
 			prumer: 51663, minMzda: 24900, hranice: [1723, 2584, 5167], zakl: 5170,
 			sleva: 2570, student: 335, inv12: 210, inv3: 420, ztpp: 1345, deti: [1267, 1860, 2320],
-			// 85 % / 1,9× ze součtu: životní minimum 5 500 + normativní nájemné 9 430 (na rok 2027 zatím nevyhlášeno) + energetický paušál 2 300
-			nzBase: 17230, nzNote: 'Rok 2027 je orientační: normativní nájemné na rok 2027 ministerstvo zatím nevyhlásilo, počítáme s dosavadními 9 430 Kč.'
+			// 90 % / 2× ze součtu (NV 595/2006 Sb. od 1. 1. 2027): životní minimum 5 500 + normativní nájemné 8 620 (průměr 77 okresů, sdělení MPSV 284/2026 Sb.) + energetický paušál 2 300
+			nzBase: 16420, nzKoef: 0.9, nzHor: 2, nzNote: ''
 		}
 	};
 	// 2027 only
 	var DUCH = { zakl: 5170, h1: 22732, h2: 206652, k1: 0.98, k2: 0.26, sazba: 0.0149, valorizace: 1.002, zakl2026: 4900 };
-	var PODPORA_MAX = 40306; // 0,8 × 50 383 Kč (průměrná mzda 1.–3. čtvrtletí 2026, ČSÚ); MPSV ji vyhlásí sdělením
+	var PODPORA_MAX = 40307; // 0,8 × 50 383 Kč = 40 306,4 → nahoru (průměrná mzda 1.–3. čtvrtletí 2026, ČSÚ); platí od 1. 1. 2027, novela snižující strop na 60 % zatím není v účinnosti
 	var PAUSAL = { 1: [9661, 100, 6073, 3488], 2: [16745, 4963, 8191, 3591], 3: [27139, 9320, 12527, 5292] };
 	var EETOFF = 1400;
 	var ZM = { prvni: 5000, dalsi: 3750, d15: 3490, d6: 3050, d0: 2480 };
@@ -241,7 +241,7 @@
 
 	// ── nezabavitelná částka a insolvence ──
 	function srazka(p, net, dep, tretin) {
-		var nc = up(p.nzBase * 0.85 + dep * p.nzBase * 0.85 / 4), hr = up(p.nzBase * 1.9), s = 0;
+		var nc = up(p.nzBase * p.nzKoef + dep * p.nzBase * p.nzKoef / 4), hr = up(p.nzBase * p.nzHor), s = 0;
 		if (net > nc) {
 			var above = net > hr ? net - hr : 0, band = Math.max(0, Math.min(net, hr) - nc);
 			s = above + (Math.floor(band / 3) * 3 / 3) * tretin;
@@ -254,7 +254,7 @@
 		if (!(dep >= 0)) dep = 0;
 		var r = srazka(p, net, Math.floor(dep), tr);
 		show(pre, kc(net - r.s) + ' / měsíc', [['Nezabavitelná částka', kc(r.nc)], ['Sráží se', kc(r.s)], ['Nad touto částkou se sráží vše', kc(r.hr)]],
-			(net > r.hr ? 'Příjem nad ' + kc(r.hr) + ' se sráží celý. ' : '') + (p.nzNote || 'Hodnoty platné pro rok 2026.'));
+			(net > r.hr ? 'Příjem nad ' + kc(r.hr) + ' se sráží celý. ' : '') + (p.nzNote || 'Hodnoty platné pro rok ' + y + '.'));
 	};
 	C.k7s = function (pre) {
 		var y = rok(pre), p = P[y], net = num(pre + '-net'), dep = num(pre + '-dep');
@@ -264,7 +264,7 @@
 		if (r.s < 2 * spr) return show(pre, kc(r.s) + ' / měsíc', [['Nezabavitelná částka', kc(r.nc)], ['Potřebné minimum', kc(2 * spr)]],
 			'Zabavitelná částka je nízká. Pro oddlužení splátkovým kalendářem je obvykle potřeba měsíčně alespoň ' + kc(2 * spr) + ' (odměna správce a stejně tolik věřitelům). Poraďte se v bezplatné dluhové poradně.', false);
 		show(pre, kc(r.s) + ' / měsíc', [['Odměna správce', kc(spr)], ['Věřitelům měsíčně', kc(ver)], ['Věřitelům za 5 let', kc(ver * 60)], ['Nezabavitelná částka', kc(r.nc)]],
-			p.nzNote || 'Hodnoty platné pro rok 2026.');
+			p.nzNote || 'Hodnoty platné pro rok ' + y + '.');
 	};
 
 	// ══ nové kalkulačky (13. 12. 2026) ══
@@ -479,8 +479,8 @@
 	};
 
 	// ══ kolo 3 (13. 12. 2026): stravenkový paušál, inflace, náhrada mzdy ══
-	// § 6 odst. 9 písm. b) ZDP: 70 % horní hranice stravného 5–12 h (§ 176 ZP, vyhláška MPSV); 2027 = 2026, dokud MPSV nevydá novou vyhlášku
-	var STRAV = { 2026: 185, 2027: 185 };
+	// § 6 odst. 9 písm. b) ZDP: 70 % horní hranice stravného 5–12 h (§ 176 ZP, vyhláška MPSV); 2027 = 192 Kč podle vyhlášky 301/2026 Sb.
+	var STRAV = { 2026: 185, 2027: 192 };
 	C.k8s = function (pre) {
 		var dny = num(pre + '-dny'), dl = num(pre + '-dlouhe'), c = num(pre + '-castka'), rok = val(pre + '-rok') || '2027';
 		var lim = Math.round(STRAV[rok] * 0.7 * 100) / 100;
@@ -492,7 +492,7 @@
 		var cisty = osv + nad * (1 - 0.15 - 0.071 - 0.045);
 		show(pre, kc2(Math.round(cisty * 100) / 100), [['Limit na den', kc2(lim)], ['Od daně osvobozeno', kc2(osv)], ['Zdaněná část', kc2(nad)], ['Příspěvek celkem', kc2(celkem)]],
 			(nad > 0 ? 'Část nad limit ' + kc2(lim) + ' za den se daní a platí se z ní pojistné jako ze mzdy (odhad 15 % daň, 7,1 % sociální a 4,5 % zdravotní). ' : 'Celý příspěvek je bez daně a pojistného. ') +
-			'Nárok je jen za dny, kdy jste odpracovali aspoň 3 hodiny a nedostali stravné z pracovní cesty.' + (rok === '2027' ? ' Limit pro rok 2027 počítá s 185 Kč, dokud MPSV nevydá vyhlášku o stravném na rok 2027.' : ''));
+			'Nárok je jen za dny, kdy jste odpracovali aspoň 3 hodiny a nedostali stravné z pracovní cesty.' + (rok === '2027' ? ' Limit pro rok 2027 je 70 % z horní hranice stravného 192 Kč (vyhláška 301/2026 Sb.).' : ''));
 	};
 
 	// průměrná roční míra inflace ČSÚ (12měsíční klouzavý průměr k prosinci); 2026 = údaj za listopad 2026
@@ -689,6 +689,26 @@
 		var u1 = uroky(P, r1, n, m), u2 = uroky(P, r2, n, m), cist = u1 - u2 - pop, d = a1 - a2;
 		show(pre, (d >= 0 ? '−' : '+') + kc(Math.abs(d)), [['Současná splátka', kc(a1)], ['Nová splátka', kc(a2)], ['Úspora na úrocích za ' + fx + ' let', kc(u1 - u2)], ['Po odečtení poplatků', kc(cist)], ['Poplatky se vrátí za', d > 0 && pop > 0 ? Math.ceil(pop / d) + ' měs.' : '—']],
 			cist > 0 ? 'Refinancování se vyplatí: za dobu nové fixace ušetříte na úrocích víc, než zaplatíte za převod. Splatnost zůstává stejná.' : 'Při těchto sazbách a poplatcích se refinancování nevyplatí. Zkuste vyjednat lepší sazbu u současné banky.');
+	};
+	// ══ kolo 6 (1. 1. 2027): cestovní náhrady ══
+	// 2027: vyhláška MPSV č. 301/2026 Sb.; 2026: vyhláška č. 573/2025 Sb. ve znění 78/2026 Sb. (nafta od 1. 6.) a 175/2026 Sb. (benzín 95 od 1. 10.).
+	// str = [nejméně podle § 163 ZP, horní hranice podle § 176 ZP = nejvýš bez daně] za 5–12 h, 12–18 h, nad 18 h
+	var CESTA = {
+		2026: { km: 5.9, phm: { b95: 41.8, b98: 39, nafta: 44.5, el: 7.2 }, str: [[155, 185], [236, 284], [370, 442]] },
+		2027: { km: 6, phm: { b95: 39.7, b98: 43.3, nafta: 44.9, el: 6.5 }, str: [[162, 192], [245, 296], [385, 460]] }
+	};
+	var JIDLO = [0.7, 0.35, 0.25]; // § 163 odst. 2 ZP: za každé bezplatné jídlo se stravné snižuje nejvýš o 70 / 35 / 25 %
+	C.k10c = function (pre) {
+		var y = rok(pre), p = CESTA[y], km = num(pre + '-km'), sp = num(pre + '-spotreba'), dny = num(pre + '-dny'), own = num(pre + '-cena');
+		var band = +val(pre + '-pasmo') || 0, jidla = +val(pre + '-jidla') || 0, fuel = val(pre + '-palivo') || 'b95';
+		km = km > 0 ? km : 0; dny = dny > 0 ? Math.floor(dny) : 0;
+		if (!km && !dny) return fail(pre, 'Zadejte ujeté kilometry nebo počet dnů pracovní cesty.');
+		if (km && !(sp > 0)) return fail(pre, 'Zadejte spotřebu vozidla podle technického průkazu.');
+		var cena = own > 0 ? own : p.phm[fuel], el = fuel === 'el';
+		var zakl = km * p.km, phm = km * (sp || 0) / 100 * cena, f = Math.max(0, 1 - jidla * JIDLO[band]);
+		var smin = dny * p.str[band][0] * f, smax = dny * p.str[band][1] * f;
+		show(pre, kc2(zakl + phm + smin), [['Základní náhrada za km', kc2(zakl)], [el ? 'Náhrada za elektřinu' : 'Náhrada za pohonné hmoty', kc2(phm)], ['Stravné (zákonné minimum)', kc2(smin)], ['Stravné nejvýš bez daně', kc2(smax)]],
+			'Sazba ' + kc2(p.km) + ' za km, ' + (own > 0 ? 'vaše cena ' : 'průměrná cena podle vyhlášky ') + kc2(cena) + (el ? ' za kWh' : ' za litr') + '. Zaměstnavatel může dát víc, ale částka nad zákonné hodnoty je pro vás zdanitelný příjem. Výsledek je orientační, rozhoduje cestovní příkaz.');
 	};
 	Object.keys(C).forEach(function (pre) {
 		var b = $(pre + '-go');
