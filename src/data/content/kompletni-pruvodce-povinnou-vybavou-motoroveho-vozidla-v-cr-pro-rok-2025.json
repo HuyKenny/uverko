@@ -1,0 +1,21 @@
+{
+ "modified": "2027-01-01",
+ "replace": [
+  {
+   "find": "Pro rok 2025 zůstávají požadavky stejné",
+   "html": "Pro rok 2027 zůstávají požadavky stejné"
+  },
+  {
+   "find": "<strong>Aktuální povinná výbava motorového vozidla (2025)</strong>",
+   "html": "<strong>Aktuální povinná výbava motorového vozidla (2027)</strong>"
+  },
+  {
+   "find": ">Aktuální povinná výbava motorového vozidla (2025)</a>",
+   "html": ">Aktuální povinná výbava motorového vozidla (2027)</a>"
+  },
+  {
+   "find": "Povinná výbava motorového vozidla pro rok 2025 zajišťuje",
+   "html": "Povinná výbava motorového vozidla zajišťuje"
+  }
+ ]
+}

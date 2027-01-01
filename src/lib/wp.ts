@@ -45,7 +45,8 @@ export const relabel = (s: string) => {
 		const ea = jsonEsc(a);
 		if (ea !== a) s = s.split(ea).join(jsonEsc(b));
 	}
-	return s;
+	// footer copyright follows the clock, the snapshot has 2026 baked in
+	return s.replace(/© 20\d\d Úvěrko/g, `© ${new Date().getFullYear()} Úvěrko`);
 };
 
 export const wpHeader: string = relabel(read('_header.json').html);

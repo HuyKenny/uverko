@@ -1,0 +1,17 @@
+{
+ "modified": "2027-01-01",
+ "replace": [
+  {
+   "find": "V roce 2025 Švýcarsko stále používá systém jedné univerzální roční známky",
+   "html": "I v roce 2027 Švýcarsko používá systém jedné univerzální roční známky"
+  },
+  {
+   "find": "Cena švýcarské dálniční známky pro rok 2025 zůstává stejná jako v předchozích letech:",
+   "html": "Cena švýcarské dálniční známky pro rok 2027 zůstává stejná jako v předchozích letech:"
+  },
+  {
+   "find": "Známka pro rok 2025 je platná od <strong>1. prosince 2024 do 31. ledna 2026</strong>",
+   "html": "Známka pro rok 2027 je platná od <strong>1. prosince 2026 do 31. ledna 2028</strong>. Známka pro rok 2026 platí ještě do 31. ledna 2027"
+  }
+ ]
+}
