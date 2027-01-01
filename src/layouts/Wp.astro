@@ -27,7 +27,7 @@ const social = (page.social || []).map(([a, k, v]) => {
 // Pagefind indexes only what Google may index
 const indexable = !/noindex/i.test(page.robots || '');
 const mainHtml = (main ?? shell.main).replace(/^<main\b/, indexable ? '<main data-pagefind-body' : '<main');
-const body = wpHeader + mainHtml + shell.tail;
+const body = wpHeader + mainHtml + relabel(shell.tail);
 // page.ld is every JSON-LD block of the live page, head and body; the body ones are already inside `body`.
 // Printing them again in <head> doubled BreadcrumbList/FAQPage on ~100 pages — keep only what the body lacks.
 const ldTypes = (x: any) => (x['@graph'] || [x]).map((g: any) => [].concat(g['@type']).join('+'));
